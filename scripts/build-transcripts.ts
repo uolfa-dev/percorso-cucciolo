@@ -4,6 +4,9 @@ import { formatTimestamp, json3ToParagraphs, type Json3 } from './lib/json3.ts'
 import { RAW_VIDEOS, TRANSCRIPTS } from './lib/paths.ts'
 import type { VideoInfo } from './lib/video-info.ts'
 
+// Paragrafi brevi: i minutaggi delle lezioni puntano all'inizio di un paragrafo
+const PARAGRAPH_SECONDS = 10
+
 function readJson<T>(file: string): T {
   return JSON.parse(readFileSync(join(RAW_VIDEOS, file), 'utf8')) as T
 }
@@ -23,7 +26,7 @@ for (const infoFile of files.filter((name) => name.endsWith('.info.json'))) {
     .map((name) => name.slice(info.id.length + 1, -'.json3'.length))
     .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))
 
-  const paragraphs = lang ? json3ToParagraphs(readJson<Json3>(`${info.id}.${lang}.json3`)) : []
+  const paragraphs = lang ? json3ToParagraphs(readJson<Json3>(`${info.id}.${lang}.json3`), PARAGRAPH_SECONDS) : []
   if (paragraphs.length === 0) {
     withoutSubtitles.push(info.id)
     continue

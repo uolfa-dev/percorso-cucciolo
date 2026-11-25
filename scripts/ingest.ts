@@ -1,5 +1,5 @@
 import { spawnSync } from 'node:child_process'
-import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { parseArgs } from 'node:util'
@@ -38,8 +38,13 @@ const [executable, ...baseArgs] = [
   ...extraYtDlpArgs,
 ]
 
+// Il download dei sottotitoli (curl) ignora --proxy "" e legge il proxy dall'ambiente
+const env = options.direct
+  ? Object.fromEntries(Object.entries(process.env).filter(([name]) => !/^(https?|all)_proxy$/i.test(name)))
+  : process.env
+
 function ytDlp(args: string[], stdout: 'inherit' | number = 'inherit'): boolean {
-  const result = spawnSync(executable, [...baseArgs, ...args], { stdio: ['ignore', stdout, 'inherit'] })
+  const result = spawnSync(executable, [...baseArgs, ...args], { stdio: ['ignore', stdout, 'inherit'], env })
   if (result.error) throw result.error
   return result.status === 0
 }
@@ -141,6 +146,8 @@ for (const [index, id] of pending.entries()) {
     succeeded += 1
     consecutiveFailures = 0
   } else {
+    // Dopo certi errori yt-dlp scrive comunque il file info: senza toglierlo il video sembrerebbe completo
+    rmSync(infoFile, { force: true })
     failed.push(id)
     consecutiveFailures += 1
     if (consecutiveFailures >= MAX_CONSECUTIVE_FAILURES) {
