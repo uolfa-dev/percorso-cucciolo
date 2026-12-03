@@ -1,6 +1,6 @@
 [
   { "en": "marker (click, \"yes\")", "it": "marcatore", "note": "Suono o parola che segnala l'istante esatto del comportamento giusto ed è seguito dal rinforzo. Il clicker è un marcatore." },
-  { "en": "calm marker", "it": "marcatore calmo", "note": "Marcatore dato con voce bassa e lenta, per non aumentare l'eccitazione." },
+  { "en": "calm marker", "it": "marcatore calmo", "note": "Parola che annuncia un rinforzo portato al cane con lentezza: lo calma invece di eccitarlo." },
   { "en": "reinforcement, treat", "it": "rinforzo, bocconcino", "note": "Rinforzo è ciò che il cane desidera in quel momento (cibo, gioco, attenzione); bocconcino quando si parla di cibo." },
   { "en": "high-value, low-value treat", "it": "bocconcino molto gradito, poco gradito" },
   { "en": "cue", "it": "segnale", "note": "Parola o gesto che chiede un comportamento. Mai «comando» o «ordine»." },
@@ -18,6 +18,7 @@
   { "en": "proofing", "it": "mettere alla prova", "note": "Rendere affidabile un comportamento aumentando per gradi durata, distanza e distrazioni." },
   { "en": "duration, distance, distraction", "it": "durata, distanza, distrazioni", "note": "Le tre difficoltà da aumentare una alla volta." },
   { "en": "leave it", "it": "lascia", "note": "Rinunciare a qualcosa senza toccarlo." },
+  { "en": "default leave it", "it": "lascia spontaneo", "note": "Il cane lascia stare qualcosa senza che gli venga detto: a fargli da segnale è la situazione." },
   { "en": "drop it", "it": "molla", "note": "Lasciare andare ciò che ha in bocca. Non «lascia», che è leave it." },
   { "en": "settle", "it": "relax", "note": "Sdraiarsi e rilassarsi davvero, non restare fermo in tensione." },
   { "en": "sit, down, stand", "it": "«seduto», «terra», «in piedi»" },
@@ -35,9 +36,18 @@
   { "en": "counter conditioning", "it": "controcondizionamento", "note": "Cambiare l'emozione verso uno stimolo associandolo a qualcosa di piacevole." },
   { "en": "threshold", "it": "soglia", "note": "Distanza o intensità oltre la quale il cane non riesce più a restare calmo e a imparare." },
   { "en": "arousal", "it": "eccitazione", "note": "Livello di attivazione del cane." },
+  { "en": "trigger", "it": "stimolo", "note": "Ciò che fa scattare la reazione del cane: un'auto, un altro cane, un rumore." },
+  { "en": "eye contact", "it": "contatto visivo" },
+  { "en": "kissy noise", "it": "schiocco con le labbra" },
   { "en": "impulse control", "it": "autocontrollo" },
   { "en": "resource guarding", "it": "difesa delle risorse", "note": "Difendere cibo, giochi, posti o persone." },
   { "en": "handling", "it": "manipolazione", "note": "Farsi toccare e maneggiare: zampe, orecchie, bocca." },
   { "en": "crate", "it": "trasportino" },
-  { "en": "pen", "it": "recinto" }
+  { "en": "pen", "it": "recinto" },
+  { "en": "harness", "it": "pettorina" },
+  { "en": "muzzle", "it": "museruola" },
+  { "en": "treat bag, treat pouch", "it": "marsupio" },
+  { "en": "chew", "it": "masticativo" },
+  { "en": "tug", "it": "tira e molla" },
+  { "en": "helper", "it": "aiutante" }
 ]

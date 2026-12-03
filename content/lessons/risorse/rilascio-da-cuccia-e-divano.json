@@ -1,38 +1,45 @@
 {
   "id": "rilascio-da-cuccia-e-divano",
   "moduleId": "risorse",
-  "title": "Scendere da cuccia e divano a comando",
-  "summary": "Una tecnica per far sì che il cane voglia spostarsi da cuccia, divano o trasportino, utile quando difende il posto. Si basa su un segnale di rilascio costruito lontano dalle situazioni difficili.",
-  "goal": "Il cane lascia volentieri cuccia, divano o trasportino quando sente il segnale di rilascio.",
-  "prerequisites": ["segnale-di-rilascio"],
-  "equipment": [],
+  "title": "Scendere da cuccia e divano al segnale",
+  "summary": "Per il cane che difende cuccia, divano o trasportino: chi difende un posto vuole restarci, e farlo spostare può creare un conflitto. Qui il segnale di rilascio viene legato a un'emozione positiva lontano da quei posti, finché il cane scende volentieri quando lo sente.",
+  "goal": "Il cane lascia volentieri cuccia, divano o trasportino appena sente il segnale di rilascio.",
+  "prerequisites": ["resta", "vai-a-cuccia"],
+  "equipment": [
+    "Bocconcini",
+    "Una cuccia nuova, un tappetino o una coperta piegata, che il cane non ha ancora motivo di difendere"
+  ],
   "steps": [
     {
-      "text": "Insegna il segnale di rilascio lontano dalle situazioni in cui il cane difende il posto.",
+      "text": "Insegna il segnale di rilascio in un posto neutro, lontano da cucce e divani: chiedi al cane di restare, di' «libero», usa il marcatore e premialo perché viene verso di te.",
       "videoId": "n1wUoUrWXdg",
-      "startSec": 0
+      "startSec": 85
     },
     {
-      "text": "Rendilo forte e affidabile, legato a un'emozione positiva, come faresti con il richiamo."
+      "text": "Quando si libera bene da posizioni diverse, dove non ha nulla da difendere, passa a oggetti neutri: una cuccia nuova, un tappetino nuovo, una coperta piegata. Solo dopo lavora sulla sua cuccia.",
+      "videoId": "n1wUoUrWXdg",
+      "startSec": 141
     },
     {
-      "text": "Chiedi il rilascio in situazioni via via più difficili."
+      "text": "Esercitati in situazioni di ogni tipo, per esempio con la cuccia appoggiata sul divano.",
+      "videoId": "n1wUoUrWXdg",
+      "startSec": 161
     },
     {
-      "text": "Quando regge anche lì, usalo nelle situazioni reali in cui serve."
+      "text": "Comincia dalle situazioni facili. Se il cane difende di più un posto dopo esserci rimasto a lungo, per esempio mezz'ora, non allenarlo in quel momento: fallo salire sulla cuccia e chiedigli subito di scendere.",
+      "videoId": "n1wUoUrWXdg",
+      "startSec": 204
     },
     {
-      "text": "Se ti è utile, insegna anche un segnale per spostarsi in un altro posto."
+      "text": "Se non vuoi che venga verso di te, soprattutto quando è teso, invece di «libero» mandalo altrove con «vai a cuccia» o «vai nel trasportino»: così ti tieni lontano da ciò che potrebbe difendere.",
+      "videoId": "n1wUoUrWXdg",
+      "startSec": 225
     }
   ],
-  "criteria": "Il cane risponde al segnale di rilascio in modo affidabile anche nelle situazioni reali in cui prima difendeva il posto.",
-  "mistakes": [],
-  "safetyNote": "Se il cane può diventare aggressivo, fatti aiutare da un educatore professionista che non usi intimidazione fisica o psicologica.",
-  "videos": [
-    { "videoId": "n1wUoUrWXdg" },
-    { "videoId": "tKHTYneseaw", "label": "Approfondimento: come insegnare il segnale di rilascio" },
-    { "videoId": "Z-kvwI_DmHU", "label": "Vai alla cuccia e rilascio" },
-    { "videoId": "P8yc5Y9HGY4", "label": "Entra nel trasportino e rilascio" }
+  "criteria": "Il cane lascia il posto appena sente il segnale e lo fa volentieri, anche da una cuccia comoda in cui stava dormendo e anche se non hai bocconcini con te.",
+  "mistakes": [
+    "Premiare solo il resta e dare per scontato che essere libero sia già un premio: va premiato proprio il movimento con cui il cane lascia il posto."
   ],
-  "draft": true
+  "safetyNote": "Se il problema è serio o il cane può diventare aggressivo, fatti aiutare da un professionista che non usi alcuna forma di intimidazione fisica o psicologica. Sulla difesa delle risorse l'autrice ha anche un protocollo scritto, sul sito dogmantics.com.",
+  "videos": [{ "videoId": "n1wUoUrWXdg" }]
 }

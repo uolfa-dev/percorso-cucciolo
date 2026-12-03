@@ -1,45 +1,62 @@
 {
   "id": "inseguire-le-auto",
   "moduleId": "inseguimento",
-  "title": "Auto in movimento: radunare e inseguire",
-  "summary": "Come l'autrice affronta la tendenza a radunare e inseguire le auto. Il video parte dall'eccitazione davanti allo stimolo e arriva ai rinforzi calmi.",
-  "goal": "Capire come impostare il lavoro con un cane che si eccita davanti alle auto e le insegue.",
-  "prerequisites": [],
-  "equipment": [],
+  "title": "Ignorare le auto in movimento",
+  "summary": "Come l'autrice lavora con i cani che vogliono radunare o inseguire le auto: l'auto deve annunciare qualcosa di calmo, mai qualcosa di eccitante, finché diventa parte dello sfondo. Lo stesso vale per bici, moto, skateboard e animali che corrono.",
+  "goal": "Il cane non fa più caso alle auto che passano: per lui sono come il vento tra gli alberi.",
+  "prerequisites": ["marcatore-calmo", "relax"],
+  "equipment": [
+    "Bocconcini, dopo aver lavorato perché il cibo calmi il cane invece di eccitarlo",
+    "Un tappetino",
+    "Per i casi difficili: un aiutante con un'auto, una moto, una bici o uno skateboard"
+  ],
   "steps": [
     {
-      "text": "Parti dal capire l'eccitazione che lo stimolo provoca nel cane.",
+      "text": "Prima rendi il cibo calmante: finché un bocconcino lo eccita, non usarlo davanti alle auto. Con la sua border collie, da cucciola, l'autrice ha fatto tre giorni di cattura della calma in casa, a stomaco pieno, prima di cominciare.",
       "videoId": "ByZxXel4PNw",
-      "startSec": 0
+      "startSec": 501
     },
     {
-      "text": "Segui la parte su come gestire gli ambienti in cui ti alleni.",
-      "videoId": "ByZxXel4PNw",
-      "startSec": 109
-    },
-    {
-      "text": "Segui la parte sulla costanza e sul cominciare presto.",
-      "videoId": "ByZxXel4PNw",
-      "startSec": 205
-    },
-    {
-      "text": "Guarda il caso di studio con un border collie.",
-      "videoId": "ByZxXel4PNw",
-      "startSec": 329
-    },
-    {
-      "text": "Impara a riconoscere i segnali di eccitazione.",
+      "text": "Impara a leggere il cane. Se è rigido, si lancia, non riesce a distogliere lo sguardo né ad abbassare la testa per mangiare un bocconcino da terra, e non risponde a segnali e marcatori, è troppo eccitato: così il lavoro può peggiorare il problema. Puoi lavorare quando riesce a guardarsi intorno, a girarsi verso di te e ad annusare un bocconcino posato a terra.",
       "videoId": "ByZxXel4PNw",
       "startSec": 406
     },
     {
-      "text": "Segui la parte sul condizionamento di rinforzi calmi.",
+      "text": "Spezza lo stimolo perché sia meno eccitante. Se lo agita la singola auto su una strada di campagna, vai dove le auto scorrono in un flusso continuo e mettiti abbastanza lontano, per esempio in mezzo a un parco: lì fallo rilassare sul tappetino e prendere i bocconcini con calma.",
       "videoId": "ByZxXel4PNw",
-      "startSec": 501
+      "startSec": 112
+    },
+    {
+      "text": "Nei casi difficili prepara una situazione in cui controlli tutto: chiedi a qualcuno che conosci di guidare l'auto, la moto, la bici o lo skateboard. Prima il mezzo è fermo e il cane impara a starci accanto tranquillo; poi si muove appena, e quel movimento deve annunciare calma e bocconcini mangiati con calma. Prosegui quando non fa più caso ai piccoli movimenti.",
+      "videoId": "ByZxXel4PNw",
+      "startSec": 157
+    },
+    {
+      "text": "Con un cucciolo di razza da pastore gioca d'anticipo: le prime volte che nota auto, bici, skateboard o animali che corrono, di' il marcatore calmo e portagli lentamente un bocconcino in modo che si giri dall'altra parte. Premia il guardare senza fare nulla, fino a quando non guarda più.",
+      "videoId": "ByZxXel4PNw",
+      "startSec": 291
+    },
+    {
+      "text": "Tra una sessione e l'altra evita il più possibile che veda auto e ripeta il comportamento. Se non puoi, per esempio perché abiti in un appartamento e deve uscire per i bisogni, fai di questo lavoro la tua priorità, così non torni indietro di continuo.",
+      "videoId": "ByZxXel4PNw",
+      "startSec": 247
+    },
+    {
+      "text": "Dagli qualcosa da radunare che puoi controllare tu, come un frisbee, ma in situazioni del tutto diverse, dove non ci sono auto. Davanti alle auto usa solo bocconcini portati lentamente, voce calma e, a volte, carezze e massaggi lenti.",
+      "videoId": "ByZxXel4PNw",
+      "startSec": 345
+    },
+    {
+      "text": "Aumenta la difficoltà per gradi: il cibo calmante non può funzionare subito dove il cane è molto eccitato. Parti dalle situazioni facili e costruisci fino alle più difficili, come stare accanto a una strada a scorrimento veloce o veder passare una sola auto su una strada di campagna.",
+      "videoId": "ByZxXel4PNw",
+      "startSec": 567
     }
   ],
-  "criteria": "Riconosci i segnali di eccitazione del tuo cane davanti alle auto e sai come organizzare l'ambiente di allenamento.",
-  "mistakes": [],
-  "videos": [{ "videoId": "ByZxXel4PNw" }],
-  "draft": true
+  "criteria": "Il cane non guarda nemmeno le auto in movimento, anche accanto a una strada trafficata e anche quando passa un'auto sola.",
+  "mistakes": [
+    "Far seguire all'auto qualcosa di eccitante, come un gioco o del cibo che lo agita: l'auto finisce per annunciare eccitazione.",
+    "Punirlo: per l'autrice anche lo spavento e il dolore sono eventi eccitanti, e rendono più difficile insegnargli a non fare caso alle auto.",
+    "Giudicare dalla scena: i cani che fanno di più non sono sempre i più difficili. Conta quanto il cane è eccitato, e alcuni lo sono molto pur facendo poco."
+  ],
+  "videos": [{ "videoId": "ByZxXel4PNw" }]
 }
