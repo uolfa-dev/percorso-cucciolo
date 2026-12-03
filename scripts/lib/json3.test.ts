@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatTimestamp, json3ToParagraphs } from './json3.ts'
+import { formatTimestamp, json3ToParagraphs, parseMarkers } from './json3.ts'
 
 describe('json3ToParagraphs', () => {
   it('unisce i segmenti e raggruppa per finestra temporale', () => {
@@ -41,5 +41,22 @@ describe('formatTimestamp', () => {
     expect(formatTimestamp(0)).toBe('00:00')
     expect(formatTimestamp(83)).toBe('01:23')
     expect(formatTimestamp(3723)).toBe('1:02:03')
+  })
+})
+
+describe('parseMarkers', () => {
+  it('legge i marcatori di capitoli e paragrafi, non quelli in mezzo al testo', () => {
+    const transcript = [
+      '## Capitoli',
+      '',
+      '- [00:58] Teaching default calm',
+      '',
+      '## Trascrizione',
+      '',
+      '[00:05] testo con [09:09] in mezzo',
+      '',
+      '[1:02:03] fine',
+    ].join('\n')
+    expect([...parseMarkers(transcript)]).toEqual([58, 5, 3723])
   })
 })

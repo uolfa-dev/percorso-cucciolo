@@ -124,6 +124,25 @@ describe('checkContent', () => {
     expect(errors).toContain(`${V2} assegnato al modulo inesistente ignoto`)
     expect(errors).toContain(`${SHORT} non è un tutorial del catalogo`)
   })
+
+  it('con le trascrizioni locali accetta solo minutaggi che sono marcatori, oppure 0', () => {
+    const markers = new Map([[V1, new Set([10, 95])]])
+    const withStart = (startSec: number) => raw([lesson('a', { videos: [{ videoId: V1, startSec }] })], { markers })
+    expect(errorsOf(withStart(95))).toBe('')
+    expect(errorsOf(withStart(0))).toBe('')
+    expect(errorsOf(withStart(96))).toContain(`startSec 96 non è un marcatore [mm:ss] della trascrizione di ${V1}`)
+
+    const noTranscript = raw([lesson('a', { videos: [{ videoId: V1 }, { videoId: V2, startSec: 33 }] })], { markers })
+    expect(errorsOf(noTranscript)).toBe('')
+  })
+
+  it('in modalità parziale controlla le lezioni caricate senza percorso né prerequisiti', () => {
+    const content = raw([lesson('a', { prerequisites: ['non-caricata'], videos: [{ videoId: V1, startSec: 300 }] })])
+    content.path = { stages: [{ id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: ['altra'] }] }
+    expect(checkContent(content, { partial: true }).errors).toEqual([
+      `lessons/calma/a.json: startSec 300 oltre la durata di ${V1} (300 s)`,
+    ])
+  })
 })
 
 describe('computeCoverage', () => {

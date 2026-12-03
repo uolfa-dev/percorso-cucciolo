@@ -61,7 +61,9 @@ function LessonView({ lesson }: { lesson: Lesson }) {
           Obiettivo
         </h2>
         <p>{lesson.goal}</p>
-        <p className={ui.muted}>Durata consigliata: {lesson.sessionMinutes} minuti per sessione.</p>
+        {lesson.sessionMinutes !== undefined && (
+          <p className={ui.muted}>Durata consigliata: {lesson.sessionMinutes} minuti per sessione.</p>
+        )}
         {lesson.equipment.length > 0 && <p className={ui.muted}>Occorrente: {lesson.equipment.join(', ')}.</p>}
       </section>
 

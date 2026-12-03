@@ -32,3 +32,12 @@ export function formatTimestamp(totalSec: number): string {
   const seconds = Math.floor(totalSec % 60)
   return hours > 0 ? `${hours}:${pad(minutes)}:${pad(seconds)}` : `${pad(minutes)}:${pad(seconds)}`
 }
+
+// I secondi dei marcatori a inizio riga di una trascrizione: paragrafi e capitoli
+export function parseMarkers(transcript: string): Set<number> {
+  const markers = new Set<number>()
+  for (const [, hours, minutes, seconds] of transcript.matchAll(/^(?:- )?\[(?:(\d+):)?(\d{2}):(\d{2})\]/gm)) {
+    markers.add(Number(hours ?? 0) * 3600 + Number(minutes) * 60 + Number(seconds))
+  }
+  return markers
+}

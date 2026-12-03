@@ -19,6 +19,8 @@ export type RawContent = {
   assignments: unknown
   // file: percorso relativo a content/lessons, es. "calma/tappetino.json"
   lessonFiles: { file: string; json: unknown }[]
+  // Per i video con trascrizione locale: i secondi dei suoi marcatori [mm:ss]
+  markers?: ReadonlyMap<string, ReadonlySet<number>>
 }
 
 export type Content = {
@@ -29,7 +31,8 @@ export type Content = {
   lessons: Lesson[]
 }
 
-export function checkContent(raw: RawContent): { errors: string[]; content: Content | null } {
+// partial: sono caricate solo alcune lezioni, quindi saltano i controlli che le richiedono tutte
+export function checkContent(raw: RawContent, { partial = false } = {}): { errors: string[]; content: Content | null } {
   const errors: string[] = []
 
   function parse<T>(schema: z.ZodType<T>, value: unknown, label: string): T | null {
@@ -66,7 +69,7 @@ export function checkContent(raw: RawContent): { errors: string[]; content: Cont
   const stageCount = new Map<string, number>()
   for (const stage of path.stages) {
     for (const id of stage.lessonIds) {
-      if (!lessonById.has(id)) errors.push(`path.json: la tappa ${stage.id} cita la lezione inesistente ${id}`)
+      if (!partial && !lessonById.has(id)) errors.push(`path.json: la tappa ${stage.id} cita la lezione inesistente ${id}`)
       stageCount.set(id, (stageCount.get(id) ?? 0) + 1)
     }
   }
@@ -75,11 +78,11 @@ export function checkContent(raw: RawContent): { errors: string[]; content: Cont
   for (const lesson of lessons) {
     const where = `lessons/${lesson.moduleId}/${lesson.id}.json`
     if (!moduleIds.has(lesson.moduleId)) errors.push(`${where}: modulo inesistente ${lesson.moduleId}`)
-    if (stageCount.get(lesson.id) !== 1) {
+    if (!partial && stageCount.get(lesson.id) !== 1) {
       errors.push(`${where}: deve comparire in una sola tappa di path.json (trovate: ${stageCount.get(lesson.id) ?? 0})`)
     }
 
-    for (const id of lesson.prerequisites) {
+    for (const id of partial ? [] : lesson.prerequisites) {
       if (id === lesson.id || !lessonById.has(id)) errors.push(`${where}: prerequisito non valido ${id}`)
       // Altrimenti il percorso core resterebbe bloccato in attesa di una lezione extra
       else if (coreLessonIds.has(lesson.id) && !coreLessonIds.has(id)) {
@@ -96,6 +99,10 @@ export function checkContent(raw: RawContent): { errors: string[]; content: Cont
       if (video?.kind !== 'tutorial') errors.push(`${where}: ${ref.videoId} non è un tutorial del catalogo`)
       else if (ref.startSec !== undefined && video.durationSec !== null && ref.startSec >= video.durationSec) {
         errors.push(`${where}: startSec ${ref.startSec} oltre la durata di ${ref.videoId} (${video.durationSec} s)`)
+      }
+      // 0 è l'inizio del video: vale anche senza marcatore
+      else if (ref.startSec && raw.markers?.get(ref.videoId)?.has(ref.startSec) === false) {
+        errors.push(`${where}: startSec ${ref.startSec} non è un marcatore [mm:ss] della trascrizione di ${ref.videoId}`)
       }
     }
   }

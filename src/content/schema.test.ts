@@ -22,6 +22,7 @@ describe('LessonSchema', () => {
   it('accetta una lezione completa, anche in bozza e con nota di sicurezza', () => {
     expect(LessonSchema.safeParse(lesson).success).toBe(true)
     expect(LessonSchema.safeParse({ ...lesson, draft: true, safetyNote: 'Attenzione' }).success).toBe(true)
+    expect(LessonSchema.safeParse({ ...lesson, sessionMinutes: undefined }).success).toBe(true)
   })
 
   it.each([

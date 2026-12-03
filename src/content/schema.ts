@@ -59,7 +59,8 @@ export const LessonSchema = z.strictObject({
   goal: text,
   prerequisites: z.array(slug),
   equipment: z.array(text),
-  sessionMinutes: z.int().min(1).max(60),
+  // Solo se il video indica una durata
+  sessionMinutes: z.int().min(1).max(60).optional(),
   steps: z.array(StepSchema).min(3).max(8),
   criteria: text,
   mistakes: z.array(text),

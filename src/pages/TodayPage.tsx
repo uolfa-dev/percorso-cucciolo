@@ -51,7 +51,8 @@ export function TodayPage() {
               <div className={ui.row}>
                 <span className={reason === 'review' ? ui.badgeAccent : ui.badge}>{REASON_LABELS[reason]}</span>
                 <span className={ui.muted}>
-                  {modulesById.get(lesson.moduleId)?.title} · {lesson.sessionMinutes} min
+                  {modulesById.get(lesson.moduleId)?.title}
+                  {lesson.sessionMinutes !== undefined && ` · ${lesson.sessionMinutes} min`}
                 </span>
               </div>
               <Link className={ui.cardLink} to={`/lezione/${lesson.id}`}>
