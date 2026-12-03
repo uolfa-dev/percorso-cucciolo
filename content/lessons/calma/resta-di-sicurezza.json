@@ -1,0 +1,35 @@
+{
+  "id": "resta-di-sicurezza",
+  "moduleId": "calma",
+  "title": "Resta di sicurezza",
+  "summary": "Il cane impara a fermarsi e a sedersi nel punto in cui si trova, anche lontano da te. Un resta insegnato da vicino non funziona da solo a distanza: va allenato come comportamento a parte, e serve quando il cane sta per rincorrere un animale o mentre gestisci un'emergenza da cui vuoi tenerlo lontano.",
+  "goal": "Quando sente «seduto» a distanza, il cane si siede dov'è invece di correre a sedersi vicino a te.",
+  "prerequisites": [],
+  "equipment": [
+    "Bocconcini da lanciare",
+    "Clicker o una parola come marcatore",
+    "Una recinzione o un'altra barriera, se il cane continua a venirti incontro"
+  ],
+  "steps": [
+    {
+      "text": "Di' «seduto»: quando il cane si siede usa il marcatore e lancia il bocconcino lontano, dietro di lui.",
+      "videoId": "chphPHz_-b0",
+      "startSec": 110
+    },
+    {
+      "text": "Continua così anche se all'inizio corre verso di te per sedersi vicino, perché è lì che ha imparato a farlo: quando capisce che il bocconcino viene lanciato lontano, comincia ad aspettare nel punto in cui cadrà.",
+      "videoId": "chphPHz_-b0",
+      "startSec": 121
+    },
+    {
+      "text": "Se non comincia ad aspettare il lancio, usa una barriera: fai lo stesso esercizio con il cane dall'altra parte di una recinzione.",
+      "videoId": "chphPHz_-b0",
+      "startSec": 142
+    }
+  ],
+  "criteria": "Quando dici «seduto» da lontano il cane si siede dov'è e aspetta lì il bocconcino lanciato.",
+  "mistakes": [
+    "Credere che il resta insegnato da vicino basti a tenerlo al sicuro: se non lo hai allenato a distanza, il cane che corre verso una strada non si mette a terra quando sente il segnale."
+  ],
+  "videos": [{ "videoId": "chphPHz_-b0" }]
+}

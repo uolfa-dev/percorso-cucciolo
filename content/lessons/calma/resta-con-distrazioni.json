@@ -1,0 +1,68 @@
+{
+  "id": "resta-con-distrazioni",
+  "moduleId": "calma",
+  "title": "Resta con distrazioni",
+  "summary": "Il cane impara a restare in posizione mentre gli metti davanti prima del cibo e poi dei giochi, per gradi così piccoli che non gli viene nemmeno in mente di alzarsi. Impara anche a guardare te invece di fissare la distrazione.",
+  "goal": "Il cane resta a terra, seduto o in piedi mentre posi o lanci cibo e giochi, e si alza solo al segnale di rilascio.",
+  "prerequisites": ["resta"],
+  "equipment": [
+    "Bocconcini",
+    "Clicker o una parola come marcatore",
+    "Un gioco poco eccitante, o un paio di calzini vecchi, e poi un gioco che suona",
+    "Un aiutante, se il cane è fissato con i giochi"
+  ],
+  "steps": [
+    {
+      "text": "Comincia dalla posizione che al cane riesce meglio, per esempio il terra. Tieni un bocconcino in mano, lontano da lui: usa il marcatore mentre lo tieni lì e poi daglielo.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 11
+    },
+    {
+      "text": "Abbassa la mano con il bocconcino verso terra; le prime volte muovila su e giù senza arrivare in fondo. Quando resta fermo mentre il bocconcino tocca terra, posalo un attimo, riprendilo e daglielo.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 56
+    },
+    {
+      "text": "Lascia il bocconcino a terra e allontana la mano. Se il cane va a prenderlo, raccoglilo in fretta, guidalo di nuovo in posizione e torna al passo in cui lo posavi e lo riprendevi subito.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 101
+    },
+    {
+      "text": "Con il bocconcino a terra, usa il marcatore quando il cane guarda te invece di fissarlo. Se non ci pensa, fai uno schiocco con le labbra o un soffio e usa il marcatore appena si volta verso di te.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 121
+    },
+    {
+      "text": "Liberalo con il segnale di rilascio e premialo perché si alza: dopo tante distrazioni alcuni cani esitano. Se serve indietreggia e battiti le mani sulle gambe, in modo che si alzi entro 2-3 secondi dal segnale.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 158
+    },
+    {
+      "text": "Ripeti il gioco stando in piedi: per il cane la situazione è cambiata, quindi riparti dal bocconcino tenuto lontano, poi posalo a terra e infine lascialo cadere. Usa il marcatore mentre lo lanci; quando migliora, lanciane più d'uno prima del marcatore.",
+      "videoId": "5tZMyzSY4JI",
+      "startSec": 203
+    },
+    {
+      "text": "Passa ai giochi con la stessa progressione: mostra il gioco tenendolo fermo, senza renderlo eccitante, e usa il marcatore mentre lo mostri. Poi posalo più volte prima del marcatore, aspetta che il cane guardi te e infine lancialo, con il marcatore nell'istante del lancio.",
+      "videoId": "G0Z3SFT8U0g",
+      "startSec": 11
+    },
+    {
+      "text": "Con un gioco che suona, che per molti cani è tra le distrazioni più difficili, dai il bocconcino mentre lo fai suonare e solo in seguito subito dopo, tenendo il gioco con aria distratta. Poi fallo suonare a lungo muovendolo, poi stando in piedi accanto al cane e infine da più lontano.",
+      "videoId": "G0Z3SFT8U0g",
+      "startSec": 194
+    }
+  ],
+  "criteria": "Il cane non accenna ad alzarsi mentre posi o lanci cibo e giochi, anche quelli che suonano, guarda te invece della distrazione e si alza solo al segnale di rilascio.",
+  "mistakes": [
+    "Posare il bocconcino e poi dire «prendi»: il cane comincia ad aspettarsi che il cibo a terra annunci il permesso di prenderlo, e dove quel permesso non arriva si innervosisce. Porta tu la distrazione al cane, oppure premialo con quello che hai in mano.",
+    "Dargli il bocconcino perché è tornato in posizione dopo essersi alzato: guidalo giù senza darglielo, usa il marcatore mentre allontani la mano e premialo allora.",
+    "Proseguire quando si alza più volte di fila (l'autrice indica due o tre): il criterio è troppo alto. Torna a qualcosa di molto facile, per esempio il gioco tenuto fermo in modo noioso.",
+    "Passare ai giochi troppo presto: prima il cane deve restare in posizione 20-30 secondi senza distrazioni e, se vuoi allontanarti con il gioco in mano, reggere il tuo allontanarti senza gioco.",
+    "Usare un gioco troppo eccitante: se quando lo tiri fuori il cane smette di mangiare, scegline uno meno gradito oppure comincia con un paio di calzini vecchi. Se è fissato con i giochi, fai tenere il gioco a un aiutante dall'altra parte della stanza e premialo perché lo vede da lì."
+  ],
+  "videos": [
+    { "videoId": "5tZMyzSY4JI" },
+    { "videoId": "G0Z3SFT8U0g", "label": "Le distrazioni con i giochi: gioco mostrato, posato, lanciato, e il gioco che suona" }
+  ]
+}

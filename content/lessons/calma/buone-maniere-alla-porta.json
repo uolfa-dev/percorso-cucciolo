@@ -1,0 +1,68 @@
+{
+  "id": "buone-maniere-alla-porta",
+  "moduleId": "calma",
+  "title": "Buone maniere alla porta",
+  "summary": "Il cane impara che la porta che si apre è il segnale per guardarti e aspettare, non per scattare fuori, ed esce solo quando lo liberi. È un comportamento di sicurezza, utile per esempio se abiti su una strada trafficata, e vale allo stesso modo per la portiera dell'auto.",
+  "goal": "Quando apri la porta il cane ti guarda e aspetta con calma, ed esce solo al segnale di rilascio.",
+  "prerequisites": [],
+  "equipment": [
+    "Bocconcini",
+    "Clicker o una parola come marcatore",
+    "Guinzaglio e pettorina",
+    "Per le prove: bocconcini da lanciare, il sacchetto dei bocconcini, un gioco",
+    "Un aiutante, se la porta eccita molto il cane"
+  ],
+  "steps": [
+    {
+      "text": "Se al cane preme uscire, comincia nel verso più facile, cioè entrando in casa. Allunga la mano verso la maniglia e aspetta che ti guardi: usa il marcatore e dagli il bocconcino lontano dalla fessura della porta.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 31
+    },
+    {
+      "text": "Quando ti guarda mentre tocchi la maniglia, muovila e poi apri appena uno spiraglio. Se scatta verso lo spiraglio, richiudi la porta con delicatezza e aspetta che torni a guardarti.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 88
+    },
+    {
+      "text": "Quando va bene con lo spiraglio, apri la porta del tutto. Tieni il cane con guinzaglio e pettorina e, se di solito scatta fuori, legalo: se riuscisse a uscire sarebbe premiato da ciò che trova là fuori.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 193
+    },
+    {
+      "text": "Quando ti guarda e aspetta con la porta spalancata, aggiungi un segnale di rilascio tranquillo: in questo video l'autrice usa «ok», oppure «andiamo» se uscite insieme. Usa il marcatore quando esce, ma dagli il bocconcino dentro casa, così il premio migliore non è là fuori.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 276
+    },
+    {
+      "text": "Se vuoi, aggiungi un segnale vocale da usare anche con porte che il cane non conosce, a casa di amici, sul trasportino o in auto: di' «aspetta» prima di allungare la mano verso la maniglia e usa il marcatore quando ti guarda.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 411
+    },
+    {
+      "text": "Al guinzaglio usa un rilascio diverso, come «andiamo»: per i cani dell'autrice «ok» vuol dire che sono liberi di fare ciò che vogliono, mentre qui uscite legati. Usa il marcatore e premialo appena oltre la soglia, prima che pensi a correre avanti.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 473
+    },
+    {
+      "text": "Metti alla prova il comportamento con cibo, giochi e persone. Scalda il cane con qualche ripetizione senza distrazioni; poi, con pettorina e guinzaglio corto, lancia dei bocconcini oltre la porta e premialo a raffica perché ti guarda. Se è troppo difficile, allontanati dalla porta e riparti da più indietro nella stanza.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 524
+    },
+    {
+      "text": "Fai lo stesso con l'auto: avvicinati con il cane al guinzaglio, usa il marcatore perché aspetta davanti alla portiera aperta e poi mentre la apri. Fallo salire con un segnale apposito, come «salta su», diverso da quello che lo lascia libero.",
+      "videoId": "kJboalA4oi4",
+      "startSec": 741
+    }
+  ],
+  "criteria": "Quando apri la porta, anche con cibo, giochi o persone dall'altra parte, il cane ti guarda e aspetta con calma; esce solo al segnale di rilascio.",
+  "mistakes": [
+    "Sbattere la porta sul muso del cane per punirlo: richiuderla serve solo a impedirgli di uscire di corsa.",
+    "Usare come rilascio il segnale eccitante che usi nello sport o per farlo correre da te: la porta diventa un gioco di attesa e scatto, mentre uscire deve sembrargli una cosa banale.",
+    "Insistere se non riesce a staccare lo sguardo dallo spiraglio: fagli imparare il gioco su un'altra porta, per esempio quella del bagno o di un armadio, oppure lavora da più lontano con un aiutante che apre e chiude. Se non pensa a guardarti, scaldalo prima con un gioco di contatto visivo.",
+    "Liberarlo appena gli hai tolto il guinzaglio: impara che il segnale è il guinzaglio che si sgancia. Prima premialo ancora qualche volta.",
+    "Tenere il guinzaglio teso dopo averlo liberato verso i bocconcini lanciati fuori: se gli hai dato il permesso, seguilo con il guinzaglio lento.",
+    "Lasciare che «ok» diventi per lui l'annuncio di un bocconcino: se al segnale non esce più, incoraggialo ad andare."
+  ],
+  "safetyNote": "Questo esercizio non sostituisce le precauzioni: vicino a una strada trafficata servono comunque un doppio cancello o il guinzaglio a porta aperta, perché un imprevisto può sempre capitare. In auto tieni il guinzaglio abbastanza corto da impedire al cane di saltare a metà e cadere all'indietro. L'autrice non fa scendere i cani dall'auto con un salto, che affatica le articolazioni: aspettano dentro che lei li prenda e li faccia scendere.",
+  "videos": [{ "videoId": "kJboalA4oi4" }]
+}

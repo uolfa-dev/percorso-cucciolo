@@ -55,6 +55,7 @@
   "criteria": "Il cane aspetta in posizione il segnale di rilascio anche senza il piattino, e resta fermo mentre fai un giro completo attorno a lui.",
   "mistakes": [
     "Fare il gioco del piattino con la cena del cane: può portarlo a mangiare più in fretta del solito.",
+    "Insistere a lungo con il cibo a terra: il gioco serve solo a far capire al cane che la posizione finisce al segnale. Capito questo, la durata si aggiunge senza la tentazione davanti, che per lui è molto più facile.",
     "Posare il cibo e premiarlo solo quando si alza per prenderlo: l'attesa lo eccita troppo. Il gioco funziona perché riceve molti rinforzi mentre aspetta.",
     "Girargli attorno senza preparazione: quasi tutti i cani si alzano per vedere dove sei finito.",
     "Dire «no» quando si alza: guidalo di nuovo in posizione senza premiarlo subito, rendi il passo più facile e premia quello.",
@@ -62,6 +63,10 @@
   ],
   "videos": [
     { "videoId": "0hcRZEYSARs" },
-    { "videoId": "BIhJj8YvG7A", "label": "Il secondo gioco: girare attorno al cane mentre resta fermo" }
+    { "videoId": "BIhJj8YvG7A", "label": "Il secondo gioco: girare attorno al cane mentre resta fermo" },
+    {
+      "videoId": "O8qrhpadPrc",
+      "label": "Il gioco del piattino in tempo reale con un cane di 6 mesi, dal terra alla posizione in piedi"
+    }
   ]
 }

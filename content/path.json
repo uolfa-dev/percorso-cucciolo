@@ -12,7 +12,7 @@
       "title": "Calma in casa",
       "description": "Tappetino e relax, lascia di base, saluti senza saltare, mordicchiare e masticazione.",
       "kind": "core",
-      "lessonIds": ["relax", "calma-in-casa", "vai-a-cuccia", "lascia", "lascia-il-cibo-caduto"]
+      "lessonIds": ["relax", "calma-in-casa", "vai-a-cuccia", "lascia", "lascia-il-cibo-caduto", "buone-maniere-alla-porta"]
     },
     {
       "id": "fuori-insieme",
@@ -26,7 +26,7 @@
       "title": "Autocontrollo in movimento",
       "description": "Lascia avanzato, resta con distrazioni, richiamo con distrazioni, protocollo per l'inseguimento.",
       "kind": "core",
-      "lessonIds": ["gioco-del-resta", "aspetta", "lascia-in-passeggiata", "lascia-cani-e-persone"]
+      "lessonIds": ["gioco-del-resta", "resta-con-distrazioni", "aspetta", "lascia-in-passeggiata", "lascia-cani-e-persone"]
     },
     {
       "id": "da-solo-e-tranquillo",
@@ -40,7 +40,7 @@
       "title": "Mondo reale",
       "description": "Reattività verso cani e persone, guinzaglio in ambienti difficili, richiamo d'emergenza.",
       "kind": "core",
-      "lessonIds": []
+      "lessonIds": ["resta-di-sicurezza"]
     },
     {
       "id": "extra-fondamenta",
