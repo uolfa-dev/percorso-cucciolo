@@ -1,0 +1,42 @@
+{
+  "id": "calma-con-i-giochi",
+  "moduleId": "calma",
+  "title": "Calma con i giochi",
+  "summary": "Per il cane che chiede di giocare in continuazione e non si riposa abbastanza: il gioco comincia quando è calmo e non ci sta pensando, invece che quando insiste. Non si tratta di farlo giocare meno, ma di legare il gioco alla calma.",
+  "goal": "Il cane smette di assillarti per giocare e riceve il gioco con calma.",
+  "prerequisites": ["marcatore-calmo"],
+  "equipment": ["Il gioco preferito del cane, per esempio un frisbee", "Due giochi poco graditi"],
+  "steps": [
+    {
+      "text": "In casa aspetta un momento in cui il cane è rilassato e non sta pensando a giocare, e proponigli tu il gioco: chiedigli se vuole giocare e vai a prendere il frisbee dal cassetto.",
+      "videoId": "zWZn--78JDM",
+      "startSec": 86
+    },
+    {
+      "text": "Fallo anche in altri momenti tranquilli della giornata, per esempio quando rientra con passo calmo dopo i bisogni: proponi il gioco senza usare una voce eccitante, oppure tira fuori il frisbee dalla tasca all'improvviso.",
+      "videoId": "zWZn--78JDM",
+      "startSec": 120
+    },
+    {
+      "text": "Insegnagli a ricevere il gioco con calma: tieni un gioco poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando ti guarda negli occhi, di' il marcatore calmo e portagliene lentamente uno.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 153
+    },
+    {
+      "text": "Se i giochi lo eccitano, limitati a dargli il gioco, senza fare tira e molla.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 184
+    }
+  ],
+  "criteria": "Il cane non ti assilla più per giocare e si riposa durante la giornata; quando gli porti il gioco lo aspetta con calma.",
+  "mistakes": [
+    "Giocare ogni volta che te lo chiede, se è un cane portato a fissarsi: può arrivare a voler giocare sempre e ad agitarsi quando non puoi. Con un cane tranquillo, che lo chiede di rado, non è un problema.",
+    "Ignorarlo quando è calmo e dargli retta quando insiste, agitato: così il gioco finisce per dipendere dall'eccitazione.",
+    "Ridurre di colpo movimento e gioco: lo scopo non è farlo giocare meno, ma far dipendere il gioco dalla calma.",
+    "Usare il marcatore calmo con i giochi troppo presto: se i giochi lo eccitano, l'autrice consiglia prima almeno 12 sessioni con il cibo."
+  ],
+  "videos": [
+    { "videoId": "zWZn--78JDM" },
+    { "videoId": "zmEzQpyJosY", "startSec": 153, "label": "Dalla raccolta del 2021: il marcatore calmo usato con i giochi" }
+  ]
+}

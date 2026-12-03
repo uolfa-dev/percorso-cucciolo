@@ -1,0 +1,75 @@
+{
+  "id": "calma-davanti-al-cibo",
+  "moduleId": "calma",
+  "title": "Calma davanti al cibo",
+  "summary": "Per il cane che si agita appena compaiono i bocconcini: prima di usarli per insegnargli altro, si lavora sulla sua eccitazione. Il cibo è poco gradito, arriva quando non se lo aspetta e gli viene portato lentamente.",
+  "goal": "Il cane resta calmo quando hai del cibo con te e lo prende con tranquillità, così puoi usarlo per insegnargli altro.",
+  "prerequisites": ["cattura-della-calma"],
+  "equipment": [
+    "Bocconcini poco graditi: per molti cani le loro crocchette, o qualcosa di secco e poco saporito",
+    "Un marsupio per i bocconcini",
+    "Un barattolo in cui tenere il cibo"
+  ],
+  "steps": [
+    {
+      "text": "Scegli bocconcini poco graditi: per molti cani sono le loro crocchette, oppure qualcosa di secco e poco saporito. Non esagerare con il cibo che non fa parte della sua dieta.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1339
+    },
+    {
+      "text": "Per cinque giorni gira per casa con il marsupio pieno di quei bocconcini e fai la cattura della calma: quando il cane è rilassato e non pensa al cibo, avvicinati con calma e posagliene uno tra le zampe. Quando va bene, passa a bocconcini più graditi.",
+      "videoId": "DR831Q2fv-U",
+      "startSec": 71
+    },
+    {
+      "text": "Togli l'attesa, che è ciò che lo agita: tieni il cibo in un barattolo, dagli un solo bocconcino quando si rilassa e poi mostragli che non ne hai altri.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1426
+    },
+    {
+      "text": "Fai lo stesso con i pasti: prepara la ciotola quando non può accorgersene, per esempio mentre qualcuno lo porta fuori, e dagliela quando non ci sta pensando, anche una ventina di minuti prima del solito.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1469
+    },
+    {
+      "text": "In passeggiata dagli un bocconcino quando non lo aspetta, per esempio quando nota qualcosa intorno o va ad annusare un cespuglio. Se poi resta a fissarti, diglielo con un segnale come «finito, vai ad annusare» e mostragli che non ne hai altri.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1520
+    },
+    {
+      "text": "Cura il modo in cui gli dai il bocconcino: niente mano veloce, niente bocconcini agitati o lanciati. Portaglielo lentamente; se lo strappa di mano, posalo a terra.",
+      "videoId": "DR831Q2fv-U",
+      "startSec": 128
+    },
+    {
+      "text": "Scegli l'orario: prima dei pasti il cibo lo eccita di più, quindi all'inizio allenalo dopo una colazione o una cena abbondante, e solo su comportamenti calmi.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1660
+    },
+    {
+      "text": "Prima di usare il bocconcino come esca per insegnargli un comportamento, insegnagli a seguirlo con calma: tienilo sopra di lui, a distanza, e usa il marcatore quando lo segue a bocca chiusa.",
+      "videoId": "DR831Q2fv-U",
+      "startSec": 193
+    }
+  ],
+  "criteria": "Il cane resta rilassato quando giri con il marsupio, prende il bocconcino senza foga e non si agita in attesa del successivo, anche con bocconcini più graditi.",
+  "mistakes": [
+    "Ignorare l'eccitazione sperando che passi: qualche cane si abitua, ma i più restano eccitati o lo diventano sempre di più. E i comportamenti imparati da troppo eccitato continuano ad agitarlo: appena sente il segnale può uggiolare o abbaiare.",
+    "Dargli la ciotola mentre salta e abbaia: quel grande rinforzo, ogni giorno, costruisce proprio l'eccitazione.",
+    "Allontanare il cibo dal cane: il movimento che si allontana fa crescere l'eccitazione. Con un cane così il cibo deve arrivare da lui, senza che debba fare nulla per averlo.",
+    "Agitargli il bocconcino davanti al muso per guidarlo: si eccita all'istante e cerca di mordere o leccare la mano."
+  ],
+  "safetyNote": "Dopo un pasto abbondante evita i movimenti veloci e gli esercizi in cui il cane si rotola o si alza sulle zampe posteriori: l'autrice li esclude per prevenire la torsione dello stomaco.",
+  "videos": [
+    { "videoId": "DR831Q2fv-U" },
+    {
+      "videoId": "zmEzQpyJosY",
+      "startSec": 1143,
+      "label": "Dalla raccolta del 2021: come cresce e come si abbassa l'eccitazione per il cibo, pasti e passeggiate compresi"
+    },
+    {
+      "videoId": "6UCMlpe8uMQ",
+      "label": "Consiglio del 2009: la ciotola preparata prima e data quando il cane è sdraiato tranquillo"
+    }
+  ]
+}

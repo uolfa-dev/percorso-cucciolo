@@ -1,0 +1,63 @@
+{
+  "id": "marcatore-calmo",
+  "moduleId": "calma",
+  "title": "Marcatore calmo",
+  "summary": "Il cane impara una parola che annuncia un rinforzo portato fino a lui con lentezza: sentirla lo calma, e lo rende più tranquillo anche verso il bocconcino o il gioco che sta per ricevere. Serve per usare cibo e giochi nell'addestramento senza che eccitazione e frustrazione lo intralcino.",
+  "goal": "Quando sente il marcatore calmo il cane resta tranquillo e aspetta che il rinforzo arrivi da lui, invece di scattare per prenderlo.",
+  "prerequisites": [],
+  "equipment": ["Bocconcini poco graditi"],
+  "steps": [
+    {
+      "text": "Scegli un momento della giornata in cui il cane è calmo e usa bocconcini poco graditi. Di' il marcatore calmo, per esempio «bene», e poi porta lentamente il bocconcino fino a lui.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 119
+    },
+    {
+      "text": "Dopo qualche ripetizione chiedigli un comportamento calmo che conosce già, come il terra o il relax: di' il marcatore e portagli lentamente il bocconcino.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 130
+    },
+    {
+      "text": "Fai un gioco di autocontrollo: tieni un bocconcino poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando il cane ti guarda negli occhi, di' il marcatore e portagliene lentamente uno; se lo prende con troppa foga, posalo a terra.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 153
+    },
+    {
+      "text": "Usalo per costruire la durata senza frustrazione, per esempio con il cane che tiene la testa contro la tua gamba: tieni più bocconcini in mano e dagliene uno alla volta, con il marcatore e poi la mano che si muove piano. Quando regge, sposta lontano da lui la mano con i bocconcini: se si gira a guardarli, chiedigli di nuovo di toccare la gamba.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 196
+    },
+    {
+      "text": "Se durante una sessione si eccita troppo per il cibo, fai una pausa finché si calma, oppure lavora solo su comportamenti calmi, come il terra, il relax sul tappetino o la manipolazione, con il marcatore calmo e il bocconcino portato fino a lui. Aiutalo anche con il corpo: sospira, sbatti le palpebre, muoviti piano.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 419
+    },
+    {
+      "text": "Se non stacca gli occhi dalla mano con il cibo, aspetta che ti guardi negli occhi prima di dire il marcatore. Se dopo torna subito a guardare il cibo, è ancora molto eccitato.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 495
+    },
+    {
+      "text": "Comincia i comportamenti nuovi con il cane calmo e il marcatore calmo: velocità ed entusiasmo si aggiungono dopo. Se un comportamento allenato a lungo in situazioni eccitanti ora lo agita, torna a premiarlo con consegne lente.",
+      "videoId": "zmEzQpyJosY",
+      "startSec": 538
+    }
+  ],
+  "criteria": "Al marcatore calmo il cane resta fermo e tranquillo mentre il bocconcino arriva, anche dentro un comportamento di durata.",
+  "mistakes": [
+    "Allontanare il rinforzo dal cane o lanciarlo: il movimento che si allontana lo eccita, quello lento che va verso di lui lo calma.",
+    "Usare lo stesso marcatore per la calma e per le attività eccitanti: ogni marcatore finisce per suscitare un'emozione. Per i cani dell'autrice il clicker e «yes» sono marcatori eccitanti, seguiti da un bocconcino che si allontana.",
+    "Voler eccitare per forza ogni cane: con alcuni non serve mai, e si lavora soltanto sulla calma."
+  ],
+  "videos": [
+    { "videoId": "zmEzQpyJosY" },
+    {
+      "videoId": "Is3CVqvfOn8",
+      "label": "Consiglio da un seminario, 2014: perché tenere distinti i marcatori calmi da quelli eccitanti"
+    },
+    {
+      "videoId": "xRo8FOO7liM",
+      "label": "Estratto da una conferenza: lo stesso bocconcino calma o eccita a seconda di come ti muovi"
+    }
+  ]
+}

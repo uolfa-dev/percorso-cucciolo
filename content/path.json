@@ -5,14 +5,22 @@
       "title": "Ripartire dalle basi giuste",
       "description": "Marcatore e rinforzi come ripasso, attenzione al nome, cattura della calma, resta e segnale di rilascio.",
       "kind": "core",
-      "lessonIds": ["cattura-della-calma", "resta", "segnale-di-rilascio"]
+      "lessonIds": ["cattura-della-calma", "marcatore-calmo", "calma-davanti-al-cibo", "resta", "segnale-di-rilascio"]
     },
     {
       "id": "calma-in-casa",
       "title": "Calma in casa",
       "description": "Tappetino e relax, lascia di base, saluti senza saltare, mordicchiare e masticazione.",
       "kind": "core",
-      "lessonIds": ["relax", "calma-in-casa", "vai-a-cuccia", "lascia", "lascia-il-cibo-caduto", "buone-maniere-alla-porta"]
+      "lessonIds": [
+        "relax",
+        "calma-in-casa",
+        "calma-con-i-giochi",
+        "vai-a-cuccia",
+        "lascia",
+        "lascia-il-cibo-caduto",
+        "buone-maniere-alla-porta"
+      ]
     },
     {
       "id": "fuori-insieme",
