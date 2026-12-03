@@ -1,0 +1,71 @@
+{
+  "id": "vai-a-cuccia",
+  "moduleId": "calma",
+  "title": "Vai a cuccia",
+  "summary": "Il cane impara ad andare sulla sua cuccia al segnale, a sdraiarsi e a restarci finché non lo liberi. Lavorare così con una cuccia nuova riduce anche la tendenza del cucciolo a masticarla.",
+  "goal": "Al segnale «vai a cuccia» il cane va sulla cuccia, si sdraia e ci resta fino al segnale di rilascio.",
+  "prerequisites": [],
+  "equipment": [
+    "Una cuccia grande e morbida, su cui il cane sta volentieri",
+    "Bocconcini; l'autrice usa le crocchette del cucciolo"
+  ],
+  "steps": [
+    {
+      "text": "Mostra al cane che hai messo dei bocconcini nella cuccia e, mentre è lì sopra, usa il marcatore e premialo più volte, anche se è in piedi o ha su solo le zampe davanti. Poi di' «libero» e premialo perché scende.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 0
+    },
+    {
+      "text": "Fai finta di lanciare un bocconcino nella cuccia e premia il cane perché va a cercarlo lì. Dopo una finta, la volta successiva lancialo davvero, così non pensa che non ne arrivino più.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 172
+    },
+    {
+      "text": "Dopo più ripetizioni liberalo e guarda se torna sulla cuccia da solo: se lo fa, usa il marcatore e premialo. Se le gira intorno senza salire, torna a premiarlo perché ci sta sopra.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 244
+    },
+    {
+      "text": "Quando segue con sicurezza il bocconcino lanciato, aggiungi il segnale: di' «vai a cuccia» e poi lancia. In seguito di' il segnale e lancia solo se esita un paio di secondi.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 329
+    },
+    {
+      "text": "Quando va bene, guidalo a terra con il bocconcino prima di premiarlo. Poi resta accanto alla cuccia e aspetta che si sdrai da solo; posa il bocconcino a terra tra le sue zampe.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 394
+    },
+    {
+      "text": "Dopo alcune sessioni aggiungi distanza, distrazioni e durata, una alla volta: gira intorno al cane, poi fai movimenti più vivaci restando vicino, poi allontanati. Quando le combini, rendi ciascuna più facile.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 519
+    },
+    {
+      "text": "Se si alza, riportalo sulla cuccia con il bocconcino, aspetta che si sdrai o guidalo a terra, e rendi l'esercizio più facile.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 613
+    },
+    {
+      "text": "All'inizio usa il marcatore mentre fai la distrazione, per esempio mentre posi del cibo a terra. Quando va bene ritardalo: prima alla fine della distrazione, poi dopo un paio di distrazioni.",
+      "videoId": "Z-kvwI_DmHU",
+      "startSec": 635
+    }
+  ],
+  "criteria": "Il cane va sulla cuccia al segnale e resta sdraiato mentre ti muovi e ti allontani, attento a te ma senza agitarsi, finché non dici «libero».",
+  "mistakes": [
+    "Aggiungere il segnale quando il cane non segue ancora il bocconcino lanciato sulla cuccia.",
+    "Dare il bocconcino dall'alto: il cane si allunga verso la mano invece di restare sdraiato rilassato.",
+    "Insistere se si alza tre volte in un minuto: il criterio è troppo alto. Chiedi meno, oppure usa un bocconcino meno gradito.",
+    "Sbagliare il valore del bocconcino: se è troppo gradito il cane continua a venire verso di te, se lo è troppo poco si distrae e si guarda intorno.",
+    "Premiarlo sempre appena sale sulla cuccia anche quando ha imparato: la volta che il bocconcino non arriva si innervosisce.",
+    "Lasciare una cuccia nuova nel recinto senza averci lavorato: il cucciolo può prenderla per un gioco e masticarla."
+  ],
+  "safetyNote": "Se il cucciolo mangia pezzi della cuccia, non lasciargliela nel recinto.",
+  "videos": [
+    { "videoId": "Z-kvwI_DmHU" },
+    {
+      "videoId": "U2c5EkytNU0",
+      "label": "Versione del 2015 in sei passi, con il clicker: aggiunge l'invio a cuccia da punti diversi della stanza"
+    }
+  ]
+}

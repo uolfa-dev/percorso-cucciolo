@@ -1,0 +1,64 @@
+{
+  "id": "lascia-in-pace-gli-altri-cani",
+  "moduleId": "calma",
+  "title": "Lascia in pace gli altri cani",
+  "summary": "I cani di casa imparano a lasciarsi in pace mentre mangiano, masticano o giocano: vedere il compagno con la ciotola, un masticativo o il suo gioco diventa il segnale per lasciarlo stare. Si insegna in sessioni preparate, non intervenendo quando un cane sta già disturbando l'altro.",
+  "goal": "Quando un cane di casa mangia, mastica o gioca, gli altri lo lasciano stare senza che tu debba intervenire.",
+  "prerequisites": ["lascia", "lascia-cani-e-persone"],
+  "equipment": [
+    "Bocconcini, anche molto graditi e di tipi diversi",
+    "Masticativi",
+    "Giochi, qualcuno in più rispetto ai cani",
+    "Barriere, trasportini o stanze separate, per dividere i cani tra una sessione e l'altra"
+  ],
+  "steps": [
+    {
+      "text": "Insegna il «lascia» a un cane alla volta: comincia da bocconcini e giochi poco graditi, poi passa a cibo e giochi più eccitanti, sempre con un cane solo.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 32
+    },
+    {
+      "text": "Quando dai i bocconcini a turno, annuncia ogni volta per chi è: «questo è per» e il nome del cane. Varia la situazione con un bocconcino lanciato o un gioco lanciato, e usa la stessa frase quando distribuisci i masticativi.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 107
+    },
+    {
+      "text": "Se un cane assale la mano con i bocconcini, o si butta sul bocconcino destinato a un altro, lavora con lui da solo in una sessione a parte: con bocconcini molto graditi e vari, usa il marcatore e premialo spesso perché resta indietro. Quando ci riesce, rimetti insieme i cani.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 226
+    },
+    {
+      "text": "Passa ai turni con i giochi: di' per chi è il gioco e poi «prendi» seguito dal nome del cane.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 304
+    },
+    {
+      "text": "Se un cane molla il suo gioco e va a vedere quello di un altro, chiedigli «dov'è il tuo?» e indicagli un gioco libero. Un gioco che un altro cane ha in bocca o tra le zampe non è disponibile: lascia a disposizione qualche gioco in più rispetto ai cani, così ce n'è sempre uno libero a cui passare.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 327
+    },
+    {
+      "text": "Se va comunque verso l'altro cane, di' «lascia» e poi invitalo a prendere il suo gioco. Se non lo fa, mettiti in mezzo con la mano o con il corpo, senza punirlo, e convincilo a prendere il suo: così non si esercita a portare via il gioco all'altro.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 425
+    },
+    {
+      "text": "Quando ogni cane conosce il «lascia» per conto suo, mettili insieme: di' «lascia», fai cadere del cibo a terra e premia chi non ci va. Se un cane continua ad alzarsi, per lui è troppo difficile: torna a lavorare con lui da solo prima di rimetterlo nel gruppo.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 492
+    },
+    {
+      "text": "Tra una sessione e l'altra, quando i cani hanno masticativi e giochi, tienili separati se serve: con barriere, trasportini, stanze diverse, oppure uno in casa e uno fuori.",
+      "videoId": "lABx8vmxNJU",
+      "startSec": 691
+    }
+  ],
+  "criteria": "Con i cani insieme, ognuno prende solo ciò che gli assegni e lascia stare chi ha un masticativo o un gioco, senza che tu debba interromperlo di continuo.",
+  "mistakes": [
+    "Allenare subito tutti i cani insieme: prima ogni cane deve avere comportamenti affidabili da solo. Chi sbaglia nel gruppo non si sta comportando male: ha ricevuto meno rinforzi per quell'esercizio.",
+    "Contare sull'interrompere il cane e mandarlo al suo gioco: così non impara a lasciare in pace l'altro, perché prima ha comunque fatto ciò che non volevi. Il lavoro vero sono le sessioni in cui lo premi perché lascia stare gli altri con cibo e giochi; se lo interrompi spesso, abbassa il criterio.",
+    "Bloccare con la mano o con il corpo un cane che ne è intimidito: prima abitualo con il rinforzo positivo, mettendogli la mano davanti al muso e dandogli un bocconcino, perché non lo viva come un'intimidazione."
+  ],
+  "safetyNote": "Se un cane è imprevedibile o potrebbe difendere cibo, giochi o spazi, se non hai mai lavorato con i tuoi cani davanti a cibo e giochi, o se non sai a quale distanza stanno a loro agio, fatti aiutare da un professionista che usi il rinforzo positivo e nessuna forma di intimidazione: potresti non riconoscere i loro segnali di disagio. In questi casi comincia con i cani fuori portata l'uno dell'altro: con guinzaglio e pettorina, nel trasportino o dietro una barriera sicura. L'autrice non lascia in giro giochi lunghi da tira e molla quando ci sono molti cani, soprattutto piccoli: scuotendoli, un cane può colpire l'altro in un occhio.",
+  "videos": [{ "videoId": "lABx8vmxNJU" }]
+}

@@ -6,7 +6,6 @@
   "goal": "Il cane lascia volentieri cuccia, divano o trasportino quando sente il segnale di rilascio.",
   "prerequisites": ["segnale-di-rilascio"],
   "equipment": [],
-  "sessionMinutes": 5,
   "steps": [
     {
       "text": "Insegna il segnale di rilascio lontano dalle situazioni in cui il cane difende il posto.",

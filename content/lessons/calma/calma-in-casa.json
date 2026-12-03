@@ -1,0 +1,68 @@
+{
+  "id": "calma-in-casa",
+  "moduleId": "calma",
+  "title": "Calma in casa",
+  "summary": "Il cane che si rilassa solo nel recinto o nel trasportino impara a farlo anche quando è libero in casa. Nei casi estremi si parte dal recinto e si premia la scelta di sdraiarsi tranquillo, prima lì e poi nelle cucce sparse per casa.",
+  "goal": "Libero in casa, tra un gioco e un'esplorazione, il cane sceglie da solo di sdraiarsi e rilassarsi come fa nel recinto.",
+  "prerequisites": ["cattura-della-calma"],
+  "equipment": [
+    "Il recinto o il trasportino in cui il cane riposa",
+    "Più cucce da mettere in giro per casa",
+    "Bocconcini; poco graditi, come una carota, se un solo bocconcino lo agita"
+  ],
+  "steps": [
+    {
+      "text": "Se da libero è frenetico, dagli più scelte: allarga per gradi lo spazio in cui resta solo, per esempio il recinto, e fai tante brevi passeggiate in cui può scegliere.",
+      "videoId": "fkU0d8ve7dc",
+      "startSec": 32
+    },
+    {
+      "text": "Resta nella stanza del recinto e, quando lo vedi rilassarsi lì dentro, vai a premiarlo; poi allontanati e mostragli che non hai altri bocconcini.",
+      "videoId": "fkU0d8ve7dc",
+      "startSec": 107
+    },
+    {
+      "text": "Apri il recinto: siediti prima dentro e premialo quando si rilassa, poi fuori e premialo quando sceglie di entrarci per rilassarsi.",
+      "videoId": "fkU0d8ve7dc",
+      "startSec": 128
+    },
+    {
+      "text": "Dopo più sessioni nel recinto, porta fuori la sua cuccia e mettine altre in giro per casa: premia la scelta di andarci e sdraiarsi con calma, senza costringerlo.",
+      "videoId": "fkU0d8ve7dc",
+      "startSec": 161
+    },
+    {
+      "text": "Se invece il caso non è estremo, lascialo libero sempre più a lungo, con il recinto o il trasportino aperti per i pisolini; per invogliarlo a rilassarsi siediti con un libro dove gli piace sdraiarsi.",
+      "videoId": "fkU0d8ve7dc",
+      "startSec": 223
+    },
+    {
+      "text": "Se temi che il cane, vedendoti arrivare con il bocconcino, creda di dover lavorare per il cibo, usa un marcatore calmo, poi avvicinati lentamente e posagli il bocconcino tra le zampe.",
+      "videoId": "5j1OxCvtyxw",
+      "startSec": 55
+    },
+    {
+      "text": "Puoi premiarlo anche senza cibo: quando si è sdraiato siediti accanto a lui, lodalo con voce calma e, se gli piace, massaggialo un po' sul petto o sotto il mento, poi allontanati.",
+      "videoId": "5j1OxCvtyxw",
+      "startSec": 263
+    },
+    {
+      "text": "Se un solo bocconcino lo agita, usa bocconcini poco graditi: per esempio dagli una carota dopo cena, quando si è sdraiato, poi mostragli che non ne hai altre e torna alle tue cose.",
+      "videoId": "5j1OxCvtyxw",
+      "startSec": 480
+    }
+  ],
+  "criteria": "Quando è libero il cane va a sdraiarsi da solo, nel recinto aperto o in una cuccia, e in tutta la casa si comporta come nel recinto.",
+  "mistakes": [
+    "Fare dell'andare a cuccia un gioco eccitante, in cui corre, si sdraia e riparte verso di te: sulle cucce di casa deve sdraiarsi con calma. Se fai obbedienza o sport, per correre a sdraiarsi su qualcosa usa un segnale del tutto diverso, da allenare fuori casa.",
+    "Guardarlo negli occhi o dare al premio l'aria di una sessione di addestramento: deve essere chiaro che è un bocconcino isolato.",
+    "Premiare la calma spontanea proprio dove gli chiedi di restare fino al segnale di rilascio: può confondere le due cose. Nel dubbio premialo solo nelle altre cucce.",
+    "Lasciarlo solo in un trasportino dove può soltanto alzarsi e girarsi: privato di ogni scelta, quando esce è molto eccitato. L'autrice preferisce un recinto, dove può muoversi e scegliere dove stare.",
+    "Pretendere che un cucciolo sia rilassato tutto il tempo: ha bisogno di muoversi per imparare e crescere, e giocare in casa è normale."
+  ],
+  "safetyNote": "Mentre il cucciolo è libero tienilo sempre d'occhio: se lo vedi andare verso qualcosa che non deve fare, come rosicchiare i mobili o cercare cibo sul piano della cucina, usa un suono d'attenzione e indirizzalo altrove.",
+  "videos": [
+    { "videoId": "fkU0d8ve7dc" },
+    { "videoId": "5j1OxCvtyxw", "label": "Domande e risposte: come premiare senza eccitarlo, anche senza cibo, e come non confondere la calma spontanea con il resta" }
+  ]
+}

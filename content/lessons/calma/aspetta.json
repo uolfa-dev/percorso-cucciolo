@@ -1,0 +1,59 @@
+{
+  "id": "aspetta",
+  "moduleId": "calma",
+  "title": "Aspetta",
+  "summary": "Il cane impara a fermarsi dov'è quando sente «aspetta» e a non muoversi finché non gli dici che cosa fare. È utile quando è senza guinzaglio e deve bloccarsi all'improvviso, per esempio davanti a un serpente, a una strada o a un fiume.",
+  "goal": "Al segnale «aspetta» il cane si ferma subito dov'è e attende tranquillo il segnale successivo, anche senza pedana.",
+  "prerequisites": ["segnale-di-rilascio"],
+  "equipment": [
+    "Bocconcini",
+    "Una pedana; in casa vanno bene anche un gradino o il bordo di un tappeto, dove la superficie cambia"
+  ],
+  "steps": [
+    {
+      "text": "Scegli un segnale di rilascio tranquillo: per esempio «andiamo» se il cane ti cammina vicino senza guinzaglio, oppure un richiamo se vuoi che venga da te.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 10
+    },
+    {
+      "text": "Insegnagli a fermarsi su una pedana: cammina in avanti con lui, fermati quando arriva al bordo e dagli ogni volta un bocconcino in quel punto, poi liberalo.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 53
+    },
+    {
+      "text": "Aggiungi il segnale: mentre camminate, quando arrivate al bordo di' «aspetta», poi usa il marcatore, dagli più bocconcini e liberalo.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 74
+    },
+    {
+      "text": "Comincia ad allontanarti mentre resta fermo e premialo perché rimane sulla pedana; se accenna a muoversi, fai solo un piccolo passo prima di premiarlo e liberarlo.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 107
+    },
+    {
+      "text": "Cambia la situazione: lancia un bocconcino lontano dalla pedana e premia il cane quando torna e si ferma lì sopra; quando lo fa con regolarità, aggiungi anche qui «aspetta».",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 139
+    },
+    {
+      "text": "Premialo in posizione, poi di' «prendi» e lancia un bocconcino dietro di lui: se sa che il premio può arrivare anche da dietro, non anticipa lo scatto in avanti.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 173
+    },
+    {
+      "text": "Puoi usare anche un segnale con la mano, utile con un cane sordo: alza la mano con un bocconcino tra le dita, come per lanciarlo, poi lancialo dietro al cane.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 196
+    },
+    {
+      "text": "Dopo più sessioni togli la pedana: cammina con il cane e premialo molto quando si ferma al tuo fianco al segnale «aspetta», oppure usa il segnale con la mano.",
+      "videoId": "xnTtiSmq6Fs",
+      "startSec": 221
+    }
+  ],
+  "criteria": "Senza pedana, il cane si ferma al tuo fianco appena dici «aspetta» e attende tranquillo che tu gli dica che cosa fare.",
+  "mistakes": [
+    "Liberarlo con un segnale di rilascio molto eccitante (l'autrice sconsiglia «ok»): il cane aspetta già pronto a scattare, mentre un buon «aspetta» è un'attesa tranquilla."
+  ],
+  "videos": [{ "videoId": "xnTtiSmq6Fs" }]
+}

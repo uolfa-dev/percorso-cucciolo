@@ -1,0 +1,63 @@
+{
+  "id": "lascia-cani-e-persone",
+  "moduleId": "calma",
+  "title": "Lascia cani e persone",
+  "summary": "Il cane impara che «lascia» vale anche per le persone e per gli altri cani: al segnale si gira via e ti segue. Se è stato insegnato solo con il rinforzo positivo, è utile con i cani reattivi e con quelli troppo socievoli: ogni volta che lo usi leghi la persona o il cane a un segnale che per lui è piacevole.",
+  "goal": "Al segnale «lascia» il cane si gira via da una persona o da un altro cane e si allontana con te.",
+  "prerequisites": ["lascia"],
+  "equipment": [
+    "Bocconcini",
+    "Clicker o un altro marcatore",
+    "Guinzaglio e pettorina",
+    "Un aiutante, prima con del cibo in mano e poi con un cane con cui il tuo è a suo agio"
+  ],
+  "steps": [
+    {
+      "text": "Ripassa il «lascia» davanti al cibo, poi esercitalo davanti a una persona che tiene del cibo in mano.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 23
+    },
+    {
+      "text": "Se il cane ha paura delle persone, comincia con una persona che gli piace e poi esercitati con altre persone, a distanza.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 48
+    },
+    {
+      "text": "Se non si gira quando dici «lascia», incoraggialo con la voce, oppure cammina all'indietro allontanandoti dalla distrazione, con il cane al guinzaglio e con la pettorina. Se continua a succedere, lavora da più lontano e poi riavvicinati.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 58
+    },
+    {
+      "text": "Passa a una persona che non ha nulla in mano.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 79
+    },
+    {
+      "text": "Passa a una persona con un cane. Nelle prime sessioni scegli il cane con cui il tuo è più a suo agio, uno con cui vive o un suo amico; se non lo è con nessuno, lavora alla distanza a cui resta tranquillo, anche 9 metri o più.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 91
+    },
+    {
+      "text": "Se è a suo agio con l'altro cane, cammina dritto verso di lui, di' «lascia» e torna nella direzione opposta. Usa il marcatore e premia anche quando cammina con il guinzaglio lento e quando sceglie da solo di lasciar perdere l'altro cane.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 123
+    },
+    {
+      "text": "Quando va bene, alza il criterio: chiedi più durata, aggiungi distrazioni come un cane che abbaia e infine prova senza guinzaglio.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 147
+    },
+    {
+      "text": "Con un cane troppo socievole, usa «lascia» per allontanarlo da una persona che lo eccita troppo. Se la persona e il cane gli piacciono molto, puoi premiare il buon comportamento dandogli il permesso di andare a salutare.",
+      "videoId": "6jYfKK17ZBs",
+      "startSec": 241
+    }
+  ],
+  "criteria": "Il cane si gira via da persone e cani appena dici «lascia» e continua a lasciarli stare, anche se l'altro cane abbaia e anche senza guinzaglio.",
+  "mistakes": [
+    "Insegnare a lasciare con l'intimidazione, per esempio con un «no» o con uno strattone al guinzaglio: il cane prova verso il segnale un'emozione simile a quella della punizione e finisce per associarla anche al cane o alla persona davanti a cui lo usi. Questo ostacola il lavoro per renderlo più socievole e a suo agio con persone e cani.",
+    "Credere che la punizione funzioni perché il cane smette: paura e reattività sono gli effetti di un problema che sta sotto, e così ne sopprimi i sintomi senza affrontare la causa."
+  ],
+  "safetyNote": "Se temi che il cane possa mordere l'altro cane o la persona, resta a una distanza da cui non può raggiungerli e mettigli per precauzione una museruola sicura. Se è reattivo o difende cibo o spazi, non avvicinarti fino al punto in cui reagisce: esercita il segnale alla distanza a cui resta tranquillo.",
+  "videos": [{ "videoId": "6jYfKK17ZBs" }]
+}

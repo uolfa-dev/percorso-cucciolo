@@ -3,30 +3,30 @@
     {
       "id": "basi",
       "title": "Ripartire dalle basi giuste",
-      "description": "Marcatore e rinforzi come ripasso, attenzione al nome, cattura della calma, segnale di rilascio.",
+      "description": "Marcatore e rinforzi come ripasso, attenzione al nome, cattura della calma, resta e segnale di rilascio.",
       "kind": "core",
-      "lessonIds": ["segnale-di-rilascio"]
+      "lessonIds": ["cattura-della-calma", "resta", "segnale-di-rilascio"]
     },
     {
       "id": "calma-in-casa",
       "title": "Calma in casa",
       "description": "Tappetino e relax, lascia di base, saluti senza saltare, mordicchiare e masticazione.",
       "kind": "core",
-      "lessonIds": []
+      "lessonIds": ["relax", "calma-in-casa", "vai-a-cuccia", "lascia", "lascia-il-cibo-caduto"]
     },
     {
       "id": "fuori-insieme",
       "title": "Fuori insieme",
       "description": "Guinzaglio lento di base, attenzione all'aperto, richiamo di base, auto e bici a distanza.",
       "kind": "core",
-      "lessonIds": ["inseguire-le-auto"]
+      "lessonIds": ["relax-con-distrazioni", "inseguire-le-auto"]
     },
     {
       "id": "autocontrollo-in-movimento",
       "title": "Autocontrollo in movimento",
       "description": "Lascia avanzato, resta con distrazioni, richiamo con distrazioni, protocollo per l'inseguimento.",
       "kind": "core",
-      "lessonIds": []
+      "lessonIds": ["gioco-del-resta", "aspetta", "lascia-in-passeggiata", "lascia-cani-e-persone"]
     },
     {
       "id": "da-solo-e-tranquillo",
@@ -68,7 +68,7 @@
       "title": "Calma e autocontrollo",
       "description": "Altre lezioni su calma e autocontrollo.",
       "kind": "extra",
-      "lessonIds": []
+      "lessonIds": ["lascia-in-pace-gli-altri-cani"]
     },
     {
       "id": "extra-posizioni",

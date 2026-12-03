@@ -1,0 +1,62 @@
+{
+  "id": "lascia-il-cibo-caduto",
+  "moduleId": "calma",
+  "title": "Lascia il cibo caduto",
+  "summary": "Il cane impara a non andare su ciò che ti cade di mano, in cucina o dovunque, senza che tu dica nulla: a fargli da segnale è il cibo che cade. L'autrice lo chiama «lascia» di sicurezza.",
+  "goal": "Quando ti cade del cibo il cane non ci va e aspetta mentre lo raccogli, senza che tu gli dia alcun segnale.",
+  "prerequisites": ["lascia"],
+  "equipment": [
+    "Cibo poco gradito da far cadere",
+    "Bocconcini più graditi, da usare come rinforzo",
+    "Clicker o una parola come marcatore",
+    "Guinzaglio e pettorina, per le prime sessioni se il cane va verso il cibo"
+  ],
+  "steps": [
+    {
+      "text": "Parti dalle basi del «lascia»: usa il marcatore quando il cane si scosta dal cibo che tieni in mano, poi quando sta lontano dal cibo posato a terra sotto la tua mano.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 10
+    },
+    {
+      "text": "Fai cadere da poca altezza un pezzetto di cibo poco gradito: usa il marcatore mentre lo lasci cadere e dai al cane un bocconcino più gradito di quello a terra.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 31
+    },
+    {
+      "text": "Se il cane va verso il cibo caduto, puoi trattenerlo con la mano che tiene i bocconcini, ma solo se il contatto non lo intimidisce. Altrimenti copri il cibo con la mano, oppure nelle prime sessioni tienilo con guinzaglio e pettorina in modo che non ci arrivi; togli il guinzaglio quando ci riesce.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 43
+    },
+    {
+      "text": "Alza il criterio: fai cadere il cibo da più in alto e comincia a usare tipi di cibo diversi.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 74
+    },
+    {
+      "text": "Se il cane non ci riesce, torna indietro di un passo: fai cadere il cibo più gradito da più in basso. Se fatica molto, chiedi a un'altra persona di far cadere il cibo mentre tu lavori con lui a distanza.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 85
+    },
+    {
+      "text": "Non dire «lascia»: deve essere un comportamento spontaneo, e il segnale per il cane è il cibo che cade a terra.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 95
+    },
+    {
+      "text": "Quando comincia a padroneggiare l'esercizio, ritarda il marcatore: usalo dopo che il cibo è caduto, oppure mentre lo raccogli.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 105
+    },
+    {
+      "text": "Arriva al risultato finale: fai cadere il cibo, raccoglilo, di' al cane che è stato bravo e poi vai a prendergli un bocconcino, per esempio dal frigo.",
+      "videoId": "VWdU5Hgdtmc",
+      "startSec": 117
+    }
+  ],
+  "criteria": "Il cane non va verso il cibo che ti cade, anche dall'alto e anche con cibi diversi, senza che tu dica nulla: lo raccogli, lo lodi e solo dopo vai a prendergli un bocconcino.",
+  "mistakes": [
+    "Lanciargli bocconcini come premio senza un segnale di rilascio come «prendi»: se vuoi che non vada mai sul cibo caduto, senza quel segnale puoi rovinare il lascia spontaneo. L'autrice nota però che la maggior parte dei cani capisce la differenza dalla situazione."
+  ],
+  "safetyNote": "Non fare questo esercizio con cibo che il cane non può mangiare: può succedere che riesca a prenderlo. Le pillole che l'autrice fa cadere all'inizio del video sono le vitamine del suo cane.",
+  "videos": [{ "videoId": "VWdU5Hgdtmc" }]
+}

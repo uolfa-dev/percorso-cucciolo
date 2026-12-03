@@ -1,0 +1,87 @@
+{
+  "id": "resta",
+  "moduleId": "calma",
+  "title": "Resta",
+  "summary": "Il cane impara a mettersi in posizione seguendo la mano e a rimanerci anche quando il bocconcino si allontana. È la base su cui poi si aggiungono durata, distanza e distrazioni.",
+  "goal": "Il cane resta seduto, a terra o in piedi mentre la tua mano si allontana, e si alza quando sente il segnale di rilascio.",
+  "prerequisites": [],
+  "equipment": [
+    "Bocconcini da far mordicchiare un po' alla volta, per esempio pollo",
+    "Clicker o una parola come marcatore",
+    "Una superficie che non scivola: tappeto, erba o un tappetino; all'inizio anche una cuccia morbida"
+  ],
+  "steps": [
+    {
+      "text": "Porta il cane nelle posizioni lasciandogli mordicchiare un bocconcino mentre muovi la mano: in alto per il seduto, in basso e un po' in avanti per il terra, in diagonale lontano dal corpo per farlo alzare in piedi. In questa fase non serve il marcatore.",
+      "videoId": "0Ebe7mIzqFA",
+      "startSec": 30
+    },
+    {
+      "text": "Quando passa bene da una posizione all'altra, allontana il bocconcino e riportaglielo subito: dal seduto sollevalo, dal terra spostalo in avanti e non verso l'alto, così non è invogliato a seguirlo.",
+      "videoId": "0Ebe7mIzqFA",
+      "startSec": 130
+    },
+    {
+      "text": "Usa il marcatore mentre la mano si allontana e premia il cane perché è rimasto fermo, zampe comprese. Da terra, appoggia il bocconcino tra le sue zampe: se lo aspetta dal basso non si alza per prenderlo.",
+      "videoId": "0Ebe7mIzqFA",
+      "startSec": 192
+    },
+    {
+      "text": "Appena resta in posizione per 3-5 secondi insegnagli a uscirne: di' «libero» e solo dopo incoraggialo ad alzarsi, indietreggiando o battendo le mani sulle gambe; usa il marcatore nell'istante in cui accenna ad alzarsi e premialo.",
+      "videoId": "dP8KyHBjVr0",
+      "startSec": 213
+    },
+    {
+      "text": "Allunga un po' alla volta l'attesa prima di riportargli il bocconcino. Se si alza, guidalo di nuovo in posizione e ricomincia; ogni tanto ricordati di liberarlo.",
+      "videoId": "0Ebe7mIzqFA",
+      "startSec": 402
+    },
+    {
+      "text": "Non dargli ogni volta un bocconcino appena lo hai guidato in posizione: guidalo, allontana la mano, digli che è bravo e solo allora vai a premiarlo. Altrimenti senza quel primo bocconcino non resta.",
+      "videoId": "dP8KyHBjVr0",
+      "startSec": 319
+    },
+    {
+      "text": "Trasforma il gesto in segnale con la mano: fingi di avere il bocconcino, muovi la mano allo stesso modo e premia con un bocconcino preso dopo. Il segnale vocale aggiungilo quando il cane resta 10-15 secondi, dicendolo appena prima del gesto.",
+      "videoId": "0Ebe7mIzqFA",
+      "startSec": 429
+    },
+    {
+      "text": "Quando rendi più difficile una cosa tra durata, distanza e distrazioni, rendi più facili le altre: se provi una distrazione stai vicino e chiedi poca durata, se ti allontani scegli un posto tranquillo e fallo per poco.",
+      "videoId": "dP8KyHBjVr0",
+      "startSec": 360
+    }
+  ],
+  "criteria": "Il cane resta in posizione per 10-15 secondi con la tua mano lontana e si alza quando dici «libero».",
+  "mistakes": [
+    "Dare un bocconcino dietro l'altro: il cane impara ad agitarsi quando il successivo non arriva subito. Se davanti al cibo è già agitato o troppo eccitato, lavora prima sulla calma.",
+    "Dirgli che ha sbagliato quando si alza: può collegare le distrazioni a un proprietario che punisce. Guidalo di nuovo in posizione e rendi la prova più facile prima di premiarlo.",
+    "Dimenticare di liberarlo alla fine: deve alzarsi al segnale di rilascio e ricordare qual è.",
+    "Lavorare su un pavimento scivoloso: senza presa il cane si siede e si sdraia in modo innaturale.",
+    "Lavorare solo su seduto e terra: se non capisce che cosa vuoi, il cane alterna le due posizioni. Con tre posizioni insieme fa meno confusione."
+  ],
+  "videos": [
+    { "videoId": "0Ebe7mIzqFA" },
+    {
+      "videoId": "dP8KyHBjVr0",
+      "label": "I punti chiave: calma davanti al cibo, che cosa fare se il cane si alza, tappetino come postazione, terra rilassato e terra attivo"
+    },
+    {
+      "videoId": "ksBLKi6lj1s",
+      "label": "Il resta da seduto in breve: mettere alla prova il segnale di rilascio, distanza e durata che variano invece di crescere sempre"
+    },
+    {
+      "videoId": "Vk4PPcE1CqY",
+      "label": "Cambi di posizione con le zampe posteriori ferme, come togliere l'esca e passare ai segnali con la mano"
+    },
+    {
+      "videoId": "7NHqAW66-gE",
+      "label": "Il primo video sull'argomento: distanza a passi che variano e premi sempre diversi"
+    },
+    {
+      "videoId": "A0fWfSAvan8",
+      "startSec": 17,
+      "label": "Raccolta di tutti i tutorial sul resta, con l'indice dei capitoli nella descrizione"
+    }
+  ]
+}

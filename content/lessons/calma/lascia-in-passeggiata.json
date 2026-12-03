@@ -1,0 +1,72 @@
+{
+  "id": "lascia-in-passeggiata",
+  "moduleId": "calma",
+  "title": "Lascia in passeggiata",
+  "summary": "Il cane impara che cibo e rifiuti trovati a terra in passeggiata vanno lasciati, a meno che tu non gli dica che può prenderli: è la situazione a fargli da segnale, senza che tu dica «lascia». Si insegna in sessioni preparate, a casa e poi fuori, in cui sai dove sono le distrazioni, e non durante la passeggiata quando ha già trovato qualcosa.",
+  "goal": "In passeggiata il cane passa accanto a cibo e rifiuti a terra senza andare ad annusarli né raccoglierli, anche se non gli dici nulla.",
+  "prerequisites": ["lascia"],
+  "equipment": [
+    "Contenitori di plastica per frutta e verdura; con un cane molto goloso, un contenitore rigido per alimenti o un recipiente di vetro spesso",
+    "Un piatto",
+    "Cibo poco gradito, da usare come distrazione; con un cane molto goloso, carote o broccoli crudi",
+    "Bocconcini più graditi, da usare come rinforzo",
+    "Guinzaglio",
+    "Un sacchetto, se vuoi usare come distrazione gli escrementi di coniglio"
+  ],
+  "steps": [
+    {
+      "text": "Prepara l'esercizio a casa: metti del cibo poco gradito in un contenitore di plastica per frutta e verdura, da cui il cane fatica a tirarlo fuori. Se è molto goloso, usa carote o broccoli crudi, scegli un contenitore più robusto e comincia tenendolo al guinzaglio, fuori portata.",
+      "videoId": "qMqP8XgYGNU",
+      "startSec": 0
+    },
+    {
+      "text": "Scalda il cane con qualche gioco di attenzione o di richiamo, prima senza distrazioni e poi con il contenitore a terra.",
+      "videoId": "PLuKnrVYmQs",
+      "startSec": 306
+    },
+    {
+      "text": "Passa accanto al contenitore: di' «lascia» e premia il cane perché non ci va, con un bocconcino più gradito del cibo nel contenitore. Dai il segnale anche se comincia a guardarlo o va ad annusarlo: alla fine non deve guardarlo affatto.",
+      "videoId": "qMqP8XgYGNU",
+      "startSec": 87
+    },
+    {
+      "text": "Quando ci riesce bene, sostituisci il contenitore con un piatto; dopo il piatto, posa il cibo sul pavimento. Scegli un cibo che si distingua dal pavimento, perché il cane lo veda prima di passarci sopra, e di' «lascia» mentre lo posi, così non lo prende per un bocconcino destinato a lui.",
+      "videoId": "qMqP8XgYGNU",
+      "startSec": 108
+    },
+    {
+      "text": "Varia le situazioni, con il cibo nei contenitori e fuori: chiama il cane facendolo passare oltre il cibo, cammina con lui al tuo fianco lì accanto, chiedigli comportamenti e trick lì vicino. Lavora per arrivare a non dire più «lascia»: deve bastargli la situazione.",
+      "videoId": "PLuKnrVYmQs",
+      "startSec": 330
+    },
+    {
+      "text": "Ripeti il gioco fuori casa con distrazioni messe da te, per esempio pezzetti di formaggio su un davanzale: prima di' «lascia», poi usa il marcatore e premia il cane quando passa oltre senza che tu dica nulla.",
+      "videoId": "PLuKnrVYmQs",
+      "startSec": 416
+    },
+    {
+      "text": "Se in passeggiata il cane va verso qualcosa di' «lascia», e se l'ha già raccolto di' «molla», ma non dargli subito un bocconcino: aspetta un po', magari una trentina di secondi, poi chiedigli un comportamento che sa fare bene e premia quello. Al ritorno puoi ripassare accanto a quella cosa come esercizio del «lascia».",
+      "videoId": "PLuKnrVYmQs",
+      "startSec": 211
+    },
+    {
+      "text": "Per gli escrementi di coniglio, raccoglili con un sacchetto e mettili in un contenitore già usato per questi esercizi: sono così piccoli e poco visibili che il cane potrebbe mangiarne uno in un attimo. In seguito spargili nell'erba e chiedigli dei comportamenti lì vicino, compreso il terra, tra i più difficili perché ha il muso lì accanto.",
+      "videoId": "PLuKnrVYmQs",
+      "startSec": 436
+    }
+  ],
+  "criteria": "Il cane passa accanto al cibo a terra senza guardarlo e senza che tu dica «lascia», con e senza guinzaglio, anche quando lo chiami oltre o gli chiedi un comportamento lì vicino.",
+  "mistakes": [
+    "Dare un bocconcino appena il cane molla o lascia qualcosa che era già andato a cercare: può imparare a raccogliere rifiuti per poi mollarli e avere il premio, soprattutto se nel resto della passeggiata non viene mai premiato.",
+    "Allenarlo solo durante la passeggiata, dove non vedi che cosa c'è nell'erba: il cane fa prima ciò che non vuoi, cioè andare verso la cosa per annusarla o raccoglierla, e tu puoi solo interromperlo.",
+    "Dirgli di andare a prendere da terra la distrazione a fine esercizio: impara ad aspettarsi di raccogliere cose da terra. Se vuoi dargliela, digli che è bravo e dagliela tu.",
+    "Lasciare che tra una sessione e l'altra continui a mangiare escrementi di coniglio dove lo fa di solito, per esempio da solo in giardino: quel posto e quel momento sono per lui il segnale per cercarli. Finché lo addestri, lì serve la gestione dell'ambiente."
+  ],
+  "videos": [
+    { "videoId": "PLuKnrVYmQs" },
+    {
+      "videoId": "qMqP8XgYGNU",
+      "label": "Consiglio del 2026: mettere alla prova il «lascia» in casa, dal contenitore al piatto e poi al cibo posato sul pavimento"
+    }
+  ]
+}

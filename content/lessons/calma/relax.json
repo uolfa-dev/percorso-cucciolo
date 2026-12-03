@@ -1,0 +1,70 @@
+{
+  "id": "relax",
+  "moduleId": "calma",
+  "title": "Relax",
+  "summary": "Il cane impara a sdraiarsi su un tappetino e a rilassarsi davvero, anche quando hai del cibo con te. Serve quando ti siedi al bar o ti fermi a parlare con qualcuno, e rende più facile insegnare le posizioni da tenere a lungo.",
+  "goal": "Il cane si sdraia sul tappetino e si rilassa ai tuoi piedi quando ti siedi o resti fermo, senza fissare il cibo.",
+  "prerequisites": ["cattura-della-calma"],
+  "equipment": ["Bocconcini", "Un tappetino", "Guinzaglio e pettorina", "Una sedia"],
+  "steps": [
+    {
+      "text": "Prima di usare il tappetino, per qualche giorno premia soltanto i momenti in cui il cane si sdraia tranquillo in casa, senza altro addestramento: ad alcuni clienti l'autrice consiglia almeno cinque giorni.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 192
+    },
+    {
+      "text": "Guida il cane con il bocconcino sul tappetino e poi nella posizione a terra, e lascia il bocconcino con calma tra le sue zampe.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 301
+    },
+    {
+      "text": "Finché resta rilassato sul tappetino, continua a posargli con calma un bocconcino tra le zampe; per farlo alzare puoi usare un segnale di rilascio come «libero».",
+      "videoId": "yr1olzgidMw",
+      "startSec": 324
+    },
+    {
+      "text": "Scegli il segnale: un segnale vocale detto quando il cane si rilassa sul tappetino (l'autrice usa «vai al tappetino»), oppure la situazione stessa, cioè tu che resti a lungo fermo, in piedi o seduto, con il cane al guinzaglio.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 409
+    },
+    {
+      "text": "Metti il tappetino sotto una sedia e il cane al guinzaglio con la pettorina: cammina verso la sedia e, quando arriva sul tappetino, dagli il segnale «terra». Dopo più ripetizioni non darlo e guarda se si sdraia da solo.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 451
+    },
+    {
+      "text": "Quando si sdraia sul tappetino da solo o al tuo segnale, siediti sulla sedia con il tappetino ai tuoi piedi: ogni volta che lo vedi rilassato, e non fissa il cibo, usa il marcatore calmo e posagli un bocconcino tra le zampe.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 496
+    },
+    {
+      "text": "Fai questo passo all'aperto, in un posto non troppo eccitante, per esempio il giardino di casa: usa il marcatore quando il cane si volta verso un rumore o un odore, perché in quel momento non sta pensando al cibo.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 538
+    },
+    {
+      "text": "In un posto nuovo, per esempio al bar, se non riesce a rilassarsi torna a guidarlo in posizione con il bocconcino, poi usa il marcatore ogni volta che nota una distrazione; se lo aiuta, accarezzalo con la mano ferma o molto lenta.",
+      "videoId": "yr1olzgidMw",
+      "startSec": 629
+    }
+  ],
+  "criteria": "Con guinzaglio e pettorina il cane sceglie da solo di sdraiarsi ai tuoi piedi e resta rilassato, con i muscoli sciolti, anche senza ricevere bocconcini di continuo.",
+  "mistakes": [
+    "Lanciare i bocconcini, anche solo per far ripartire il cane: lo eccitano, mentre qui vanno dati piano e con calma.",
+    "Premiare i piccoli gesti che il cane offre per avere il bocconcino, come guardare di lato o battere il mento a terra: sembra rilassato, ma sta pensando al cibo.",
+    "Usare il clicker con un cane abituato a lavorarci: quel suono lo porta a chiedersi che cosa fare per avere il prossimo bocconcino.",
+    "Accarezzarlo in fretta, come viene da fare quando si è in ansia per il suo comportamento: per calmarlo la mano resta ferma o si muove molto piano."
+  ],
+  "videos": [
+    { "videoId": "yr1olzgidMw" },
+    {
+      "videoId": "_2oeOUZ8kls",
+      "label": "Versione del 2008: il relax ai tuoi piedi insegnato con la sola cattura, senza tappetino e senza «terra»"
+    },
+    {
+      "videoId": "wesm2OpE_2c",
+      "startSec": 86,
+      "label": "La parte sul relax spontaneo del video del 2010: stesso metodo con la cattura, più le distrazioni"
+    }
+  ]
+}

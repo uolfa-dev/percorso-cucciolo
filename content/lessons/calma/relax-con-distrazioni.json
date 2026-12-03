@@ -1,0 +1,67 @@
+{
+  "id": "relax-con-distrazioni",
+  "moduleId": "calma",
+  "title": "Relax con distrazioni",
+  "summary": "Il cane impara a sdraiarsi ai tuoi piedi di sua iniziativa ogni volta che sei fermo e lo ignori con il guinzaglio in mano, e a restarci mentre intorno succede qualcosa. Serve al bar o quando ti fermi a parlare con qualcuno in passeggiata.",
+  "goal": "Il cane resta sdraiato tranquillo ai tuoi piedi senza che tu glielo chieda, anche se lo tocchi, ti allontani o lavori con un altro cane.",
+  "prerequisites": ["relax"],
+  "equipment": ["Bocconcini molto graditi", "Guinzaglio", "Una sedia"],
+  "steps": [
+    {
+      "text": "Siediti su una sedia con il cane al guinzaglio e ignoralo; tieni il guinzaglio abbastanza corto perché non raggiunga nulla di interessante. Quando sceglie da solo di sdraiarsi, fai cadere dei bocconcini tra le sue zampe senza dargli altra attenzione.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 110
+    },
+    {
+      "text": "Se dopo aver mangiato si rialza, ignoralo e aspetta che si sdrai di nuovo; se resta giù, dagli altri bocconcini.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 143
+    },
+    {
+      "text": "Allunga per gradi il tempo tra un bocconcino e l'altro, così resta sdraiato tranquillo sempre più a lungo.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 154
+    },
+    {
+      "text": "Quando ci riesce bene in soggiorno, ripeti l'esercizio nelle altre stanze, poi in giardino, in strada e per ultimo al bar.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 174
+    },
+    {
+      "text": "Aggiungi la manipolazione: toccalo mentre è sdraiato e dagli un bocconcino se resta giù. Lo prepari, per esempio, al bambino che gli si avvicina al ristorante.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 186
+    },
+    {
+      "text": "Allontanati da lui senza dirgli di restare, e premialo se rimane sdraiato.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 216
+    },
+    {
+      "text": "Lavora con un altro cane davanti a lui: all'inizio dagli un bocconcino ogni volta che ne riceve uno l'altro cane. Se si alza non punirlo: ignoralo e premialo solo quando si sdraia di nuovo.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 226
+    },
+    {
+      "text": "Chiudi l'esercizio con un segnale come «finito» o «ok»; se non si alza, batti le mani sulle gambe per invitarlo e dagli un bocconcino quando viene con te.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 280
+    }
+  ],
+  "criteria": "Il cane resta sdraiato ai tuoi piedi di sua scelta mentre lo tocchi, ti allontani o lavori con un altro cane, e si alza quando gli dai il segnale di fine.",
+  "mistakes": [
+    "Dargli il bocconcino ogni volta che si alza e si risdraia: impara ad alzarsi e sdraiarsi apposta per ottenerlo."
+  ],
+  "videos": [
+    { "videoId": "wesm2OpE_2c", "startSec": 86 },
+    {
+      "videoId": "_2oeOUZ8kls",
+      "label": "Lo stesso tutorial nella versione originale del 2008, con l'avvertenza sul cane che si alza e si risdraia per avere il bocconcino"
+    },
+    {
+      "videoId": "yr1olzgidMw",
+      "startSec": 643,
+      "label": "Dal tutorial del 2020: manipolazione calma durante il relax, con la mano ferma o molto lenta"
+    }
+  ]
+}

@@ -2,55 +2,69 @@
   "id": "segnale-di-rilascio",
   "moduleId": "fondamenta",
   "title": "Segnale di rilascio",
-  "summary": "Il cane resta in posizione finché non sente il segnale che lo libera. Il video mostra come insegnarlo e come metterlo alla prova con distrazioni via via più difficili.",
-  "goal": "Il cane lascia la posizione solo quando sente il segnale di rilascio, anche in presenza di distrazioni.",
-  "prerequisites": [],
-  "equipment": ["Bocconcini", "Giochi, anche sonori", "Guinzaglio"],
-  "sessionMinutes": 5,
+  "summary": "Il cane impara che può lasciare una posizione solo quando sente «libero», qualunque cosa tu faccia o dica nel frattempo. Insegnato per primo, questo segnale rende più facile e più rapido aumentare poi durata, distanza e distrazioni.",
+  "goal": "Il cane si alza appena sente il segnale di rilascio e, finché non lo sente, resta in posizione anche davanti a movimenti, parole, cibo e giochi.",
+  "prerequisites": ["resta"],
+  "equipment": [
+    "Bocconcini, anche nel loro sacchetto",
+    "Clicker",
+    "Giochi, anche uno che suona",
+    "Pettorina e guinzaglio, anche lungo, perché il cane non possa raggiungere le distrazioni"
+  ],
   "steps": [
     {
-      "text": "Guarda come viene insegnato il segnale di rilascio a partire dal resta a terra.",
+      "text": "Con il cane in posizione, per esempio a terra, di' «libero» e solo dopo muoviti per invogliarlo ad alzarsi e a venire verso di te: usa il marcatore mentre si alza.",
       "videoId": "tKHTYneseaw",
       "startSec": 0
     },
     {
-      "text": "Verifica il controllo dello stimolo: il cane deve muoversi solo al segnale di rilascio.",
+      "text": "Insegnagli che nient'altro vuol dire alzarsi: mentre è a terra fai una distrazione facile, come un movimento o una parola qualsiasi, e usa il marcatore in quell'istante.",
       "videoId": "tKHTYneseaw",
-      "startSec": 43
+      "startSec": 70
     },
     {
-      "text": "Aggiungi distrazioni mentre il cane resta, variando distrazioni e segnali.",
+      "text": "Quando ha capito, fai più distrazioni di seguito e usa il marcatore solo per quella difficile.",
       "videoId": "tKHTYneseaw",
-      "startSec": 64
+      "startSec": 126
     },
     {
-      "text": "Segui la parte sulla gestione degli errori prima di aumentare la difficoltà.",
+      "text": "Se si alza, guidalo subito di nuovo nello stesso punto e nella stessa posizione, senza dargli il bocconcino per esserci tornato, poi rendi la distrazione un po' più facile.",
       "videoId": "tKHTYneseaw",
       "startSec": 143
     },
     {
-      "text": "Metti alla prova il resta con altri segnali verbali.",
+      "text": "Aggiungi il cibo: usa il marcatore nell'istante in cui agiti il sacchetto dei bocconcini, poi mentre lo lasci cadere.",
       "videoId": "tKHTYneseaw",
-      "startSec": 200
+      "startSec": 256
     },
     {
-      "text": "Prova con il cibo e con le distrazioni dell'ambiente, poi con oggetti lasciati cadere e con i giochi.",
+      "text": "Con i giochi procedi per gradi: usa il marcatore per la sola presenza del gioco, poi quando lo tocchi, quando lo muovi appena e infine quando lo lanci; se i giochi lo attirano più del cibo, comincia da un oggetto che non gli interessa, come un sasso.",
       "videoId": "tKHTYneseaw",
-      "startSec": 239
+      "startSec": 308
     },
     {
-      "text": "Segui la parte sull'uso del guinzaglio per sicurezza.",
+      "text": "Se il cane è più veloce di te, legalo con pettorina e guinzaglio a qualcosa di stabile e tieni le distrazioni appena fuori dalla sua portata: così non può premiarsi da solo alzandosi.",
       "videoId": "tKHTYneseaw",
-      "startSec": 352
+      "startSec": 387
     },
     {
-      "text": "Alza i criteri un po' alla volta e varia le situazioni, fino al lavoro al parco.",
+      "text": "Alza il criterio combinando distrazioni, distanza e durata, senza farti prevedere: liberalo a volte quando gli sei accanto e a volte da lontano, dopo attese brevi e dopo attese lunghe, e cambia i premi.",
       "videoId": "tKHTYneseaw",
-      "startSec": 423
+      "startSec": 455
     }
   ],
-  "criteria": "Il cane resta fermo davanti alle distrazioni mostrate nel video e si muove solo quando sente il segnale di rilascio.",
-  "mistakes": [],
-  "videos": [{ "videoId": "tKHTYneseaw" }],
-  "draft": true
+  "criteria": "Il cane si alza subito quando sente «libero» e mai senza: non si alza per altre parole o altri stimoli, e al segnale non fa altro che alzarsi.",
+  "mistakes": [
+    "Scegliere «ok» come segnale di rilascio: capita spesso nei discorsi di tutti i giorni.",
+    "Proseguire anche se il cane si alza spesso: l'obiettivo è che non si alzi mai, quindi torna a un livello in cui riesce.",
+    "Farlo restare davanti a distrazioni che lo stressano, come cani o bambini che girano liberi: in quei casi liberalo e allontanati."
+  ],
+  "videos": [
+    { "videoId": "tKHTYneseaw" },
+    {
+      "videoId": "Vk4PPcE1CqY",
+      "startSec": 540,
+      "label": "Il tutorial sul resta da cui è tratto questo video: il segnale di rilascio comincia da qui"
+    }
+  ]
 }

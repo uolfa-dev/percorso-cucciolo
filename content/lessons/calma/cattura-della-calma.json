@@ -1,0 +1,51 @@
+{
+  "id": "cattura-della-calma",
+  "moduleId": "calma",
+  "title": "Cattura della calma",
+  "summary": "Premi il cane quando è sdraiato tranquillo e non sta pensando al cibo. Così impara a scegliere da solo la calma, e a trovarla piacevole.",
+  "goal": "Il cane si sdraia e si rilassa sempre più spesso di sua iniziativa, senza che tu glielo chieda.",
+  "prerequisites": [],
+  "equipment": ["Bocconcini molto graditi, per esempio carne o formaggio"],
+  "steps": [
+    {
+      "text": "Durante la giornata aspetta un momento in cui il cane è sdraiato tranquillo e non sta pensando al cibo.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 12
+    },
+    {
+      "text": "Accarezzalo un attimo, perché non pensi che arrivi solo per dargli da mangiare, e dagli un bocconcino a sorpresa.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 23
+    },
+    {
+      "text": "Non usare il clicker: dopo il click il cane mangerebbe da eccitato, con la testa sul cibo.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 33
+    },
+    {
+      "text": "Se dopo il bocconcino si agita, mostragli che non ne hai altri e riprova più tardi, quando non se lo aspetta.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 33
+    },
+    {
+      "text": "Se si sdraia vicino a te ma continua a pensare al cibo, non premiarlo: allontanati e riprova in un altro momento.",
+      "videoId": "wesm2OpE_2c",
+      "startSec": 44
+    },
+    {
+      "text": "Con un cane che si eccita per il cibo fai arrivare il bocconcino sempre da terra, così lo cerca in basso invece di lanciarsi verso la mano.",
+      "videoId": "NEx_KdF4p8M",
+      "startSec": 40
+    }
+  ],
+  "criteria": "Il cane resta rilassato anche dopo aver ricevuto il bocconcino e sceglie più spesso di sdraiarsi tranquillo.",
+  "mistakes": [
+    "Premiarlo mentre fissa il cibo: così cresce l'eccitazione, non la calma.",
+    "Lasciare che impari a distogliere lo sguardo o ad abbassare la testa solo per avere il bocconcino. Nel dubbio, non premiare.",
+    "Dargli il bocconcino anche se alza lo sguardo verso la mano che si avvicina."
+  ],
+  "videos": [
+    { "videoId": "wesm2OpE_2c" },
+    { "videoId": "NEx_KdF4p8M", "label": "Dal seminario: bocconcino da terra per i cani eccitabili, calma con più cani" }
+  ]
+}

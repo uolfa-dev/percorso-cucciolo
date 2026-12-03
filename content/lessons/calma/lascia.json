@@ -1,0 +1,73 @@
+{
+  "id": "lascia",
+  "moduleId": "calma",
+  "title": "Lascia",
+  "summary": "Il cane impara a distogliere lo sguardo da una distrazione, per cominciare del cibo posato a terra, e a girarsi verso di te quando sente «lascia». Si costruisce solo con il rinforzo positivo: così il segnale resta legato a un'emozione positiva e si può usare anche con cani timorosi o reattivi verso le persone.",
+  "goal": "Al segnale «lascia» il cane distoglie subito lo sguardo dalla distrazione e si gira verso di te, anche senza guinzaglio.",
+  "prerequisites": [],
+  "equipment": [
+    "Cibo poco gradito su un piatto, da usare come distrazione",
+    "Bocconcini molto graditi, da usare come rinforzo",
+    "Clicker o un altro marcatore",
+    "Guinzaglio",
+    "Un contenitore per alimenti, per le prove senza guinzaglio"
+  ],
+  "steps": [
+    {
+      "text": "Posa a terra un piatto di cibo poco gradito, fuori dalla portata del cane e all'inizio tra 3 e 4,5 metri da lui; mentre lo posi, fai tenere il guinzaglio a un aiutante oppure metti il cane in un'altra stanza.",
+      "videoId": "Re66qOiso28",
+      "startSec": 43
+    },
+    {
+      "text": "Con il cane al guinzaglio, aspetta che noti il cibo: ogni volta che distoglie lo sguardo e torna a guardare te, usa il marcatore e dagli un bocconcino molto gradito; quando ci riesce senza fatica, avvicinati un po' al piatto.",
+      "videoId": "Re66qOiso28",
+      "startSec": 66
+    },
+    {
+      "text": "Se non distoglie lo sguardo da solo, aiutalo con il suono d'attenzione; se non basta, la distrazione è troppo difficile: usa cibo meno gradito oppure aumenta la distanza.",
+      "videoId": "Re66qOiso28",
+      "startSec": 104
+    },
+    {
+      "text": "Dopo che ha distolto lo sguardo, usa il marcatore e premialo più volte di seguito: sentirà meno il bisogno di tornare a guardare la distrazione e sarà più facile aggiungere durata al «lascia».",
+      "videoId": "Re66qOiso28",
+      "startSec": 142
+    },
+    {
+      "text": "Varia l'esercizio: sposta la distrazione in altri punti, usa distrazioni diverse, avvicinati e passale accanto da direzioni diverse.",
+      "videoId": "Re66qOiso28",
+      "startSec": 153
+    },
+    {
+      "text": "Aggiungi il segnale quando il cane distoglie lo sguardo dalla distrazione entro 3 secondi: fagliela notare di nuovo spostandola o cambiando posizione, di' «lascia» e, quando si gira verso di te, usa il marcatore e premialo.",
+      "videoId": "Re66qOiso28",
+      "startSec": 193
+    },
+    {
+      "text": "Prova senza guinzaglio ripartendo dalla distrazione più facile; puoi mettere il cibo in un contenitore e, se il cane resta ad annusarlo, mostrargli un bocconcino e guidarlo via con quello.",
+      "videoId": "Re66qOiso28",
+      "startSec": 256
+    },
+    {
+      "text": "Porta il «lascia» in esercizi diversi: allena il cane a girarsi via dalla distrazione e tornare da te, a passarle accanto e a girarle intorno insieme a te, a raggiungerti quando lo chiami passando oltre la distrazione.",
+      "videoId": "Re66qOiso28",
+      "startSec": 383
+    }
+  ],
+  "criteria": "Senza guinzaglio e con distrazioni diverse, il cane si gira verso di te appena dici «lascia», anche mentre passate accanto alla distrazione o quando lo chiami oltre.",
+  "mistakes": [
+    "Continuare a dire «lascia» quando il cane non distoglie lo sguardo: smetti di usare il segnale finché il comportamento non torna affidabile entro 3 secondi, così impara a rispondere subito e non che lo ripeti a vuoto.",
+    "Insistere quando è troppo difficile: se il cane va verso la distrazione più di tre volte di fila il criterio è troppo alto, quindi lavora da più lontano o con una distrazione più facile. Se in una situazione smette di rispondere al segnale, lì il comportamento non è stato rinforzato abbastanza: abbassa il criterio e rinforzalo.",
+    "Permettergli di prendere la distrazione con un segnale di rilascio come «prendi» nelle prime fasi: impara ad anticipare il rilascio e lo scatto verso il cibo lo eccita. Se vuoi dargliela, raccoglila e porgigliela.",
+    "Usare subito una voce forte: se ti servirà il segnale a distanza allenalo sia a voce bassa sia a voce alta, ma alza il volume solo quando il comportamento è affidabile.",
+    "Dire «lascia» con tono intimidatorio o aggiungere un «no» quando il cane guarda la distrazione: diventa più difficile legare il segnale a un'emozione positiva, e con le punizioni il cane entra in conflitto. Usa un tono neutro e rinforza il comportamento che vuoi.",
+    "Incoraggiarlo a sedersi o a sdraiarsi davanti alla distrazione: il risultato finale è che se ne allontani e torni da te. Se lo fa, usa il marcatore ma dagli il bocconcino in modo che debba alzarsi e spostarsi."
+  ],
+  "videos": [
+    { "videoId": "Re66qOiso28" },
+    { "videoId": "pEeS2dPpPtA", "label": "Serie del 2012, parte 1: un inizio diverso, con il cibo a terra nella mano chiusa, poi coperto dalla mano e infine scoperto" },
+    { "videoId": "7My9gMIEyiE", "label": "Serie del 2012, parte 2: aggiungere durata, con un contatto visivo sempre più lungo davanti al cibo a terra" },
+    { "videoId": "D9gTe0jPJbU", "label": "Con un cucciolo: cibo sotto la mano, da ricoprire in silenzio se prova a prenderlo" },
+    { "videoId": "zNAOe1djDyc", "label": "Tutorial del 2008: non assalire la mano con il cibo, e il linguaggio del corpo di un cane che sceglie da solo di lasciare" }
+  ]
+}

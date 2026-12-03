@@ -1,0 +1,67 @@
+{
+  "id": "gioco-del-resta",
+  "moduleId": "calma",
+  "title": "Giochi per il resta",
+  "summary": "Due giochi per il cane che durante il resta si alza o prova altri comportamenti perché non ha capito che deve aspettare il segnale di rilascio. Nel primo aspetta di essere liberato verso un piattino di bocconcini, nel secondo resta fermo mentre gli giri attorno.",
+  "goal": "Il cane mantiene la posizione mentre posi del cibo a terra e mentre gli cammini attorno, e si alza solo quando lo liberi.",
+  "prerequisites": ["resta"],
+  "equipment": [
+    "Bocconcini; se il cibo a terra lo eccita troppo, metti lì quelli poco graditi e premia l'attesa con quelli molto graditi",
+    "Un piattino, una ciotola o un piccolo target su cui posare i bocconcini",
+    "Clicker o una parola come marcatore"
+  ],
+  "steps": [
+    {
+      "text": "Chiedi al cane di mettersi in posizione. Comincia dal terra, che è più facile da mantenere.",
+      "videoId": "0hcRZEYSARs",
+      "startSec": 65
+    },
+    {
+      "text": "Mentre abbassi il piattino con i bocconcini verso il pavimento, usa il marcatore e premia il cane perché resta in posizione. Se conosce «lascia», puoi dirlo mentre posi il piattino.",
+      "videoId": "0hcRZEYSARs",
+      "startSec": 132
+    },
+    {
+      "text": "Se si alza per andare al cibo, raccogli i bocconcini, guidalo di nuovo in posizione e lavora solo sul movimento del piattino verso terra.",
+      "videoId": "0hcRZEYSARs",
+      "startSec": 155
+    },
+    {
+      "text": "Liberalo perché vada a mangiare: di' «prendi», oppure «libero», e indica i bocconcini. Se esita ad alzarsi, schiocca le labbra, battiti la mano sulla gamba o muovi il piattino.",
+      "videoId": "0hcRZEYSARs",
+      "startSec": 98
+    },
+    {
+      "text": "Quando riesce da terra, ripeti il gioco da seduto e in piedi. Poi esercitati nello stesso posto senza il piattino.",
+      "videoId": "0hcRZEYSARs",
+      "startSec": 166
+    },
+    {
+      "text": "Secondo gioco: chiedigli «seduto» e fai un passo alla volta attorno a lui, con marcatore e bocconcino a ogni passo. Tieni la mano davanti al suo muso, così non ha motivo di girarsi.",
+      "videoId": "BIhJj8YvG7A",
+      "startSec": 20
+    },
+    {
+      "text": "Quando riesci a fare il giro completo con la mano davanti a lui, dagli sempre meno bocconcini lungo il percorso.",
+      "videoId": "BIhJj8YvG7A",
+      "startSec": 63
+    },
+    {
+      "text": "Togli la mano da davanti al muso: quando arrivi dietro di lui allunga il braccio e posa i bocconcini tra le sue zampe, perché si aspetti che il cibo arrivi da lui e non si alzi per prenderlo.",
+      "videoId": "BIhJj8YvG7A",
+      "startSec": 90
+    }
+  ],
+  "criteria": "Il cane aspetta in posizione il segnale di rilascio anche senza il piattino, e resta fermo mentre fai un giro completo attorno a lui.",
+  "mistakes": [
+    "Fare il gioco del piattino con la cena del cane: può portarlo a mangiare più in fretta del solito.",
+    "Posare il cibo e premiarlo solo quando si alza per prenderlo: l'attesa lo eccita troppo. Il gioco funziona perché riceve molti rinforzi mentre aspetta.",
+    "Girargli attorno senza preparazione: quasi tutti i cani si alzano per vedere dove sei finito.",
+    "Dire «no» quando si alza: guidalo di nuovo in posizione senza premiarlo subito, rendi il passo più facile e premia quello.",
+    "Passare subito dietro a un cane timido o a disagio quando ha qualcuno alle spalle: comincia con qualche passo di lato, da una parte e dall'altra."
+  ],
+  "videos": [
+    { "videoId": "0hcRZEYSARs" },
+    { "videoId": "BIhJj8YvG7A", "label": "Il secondo gioco: girare attorno al cane mentre resta fermo" }
+  ]
+}

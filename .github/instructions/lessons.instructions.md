@@ -18,7 +18,9 @@ Le lezioni sono schede originali in italiano tratte dai tutorial del canale YouT
 
 - Una lezione è un esercizio che si può insegnare in una serie di sessioni.
 - Più video sullo stesso esercizio diventano una lezione con più `videos`. Una serie in più parti diventa più lezioni collegate da `prerequisites`.
+- Se i video insegnano lo stesso esercizio in modi diversi, la lezione segue il tutorial completo più recente; gli altri vanno in `videos` con una `label`.
 - Un video di soli principi diventa una lezione solo se se ne ricavano almeno 3 passi pratici; altrimenti aggancialo come video aggiuntivo alla lezione più vicina.
+- Una raccolta che rimonta tutorial già pubblicati si aggancia come video aggiuntivo alla lezione principale del tema: bastano descrizione e capitoli, non servono passi dedicati.
 - Un video senza trascrizione si aggancia come video aggiuntivo se titolo e descrizione identificano l'esercizio; altrimenti si esclude in `content/catalog/assignments.json` con motivo `senza-trascrizione`.
 
 ## File e campi
@@ -33,7 +35,7 @@ Il file è `content/lessons/<moduleId>/<id>.json`, con lo schema `LessonSchema` 
 | `goal` | Una frase: il comportamento osservabile a fine lezione. |
 | `prerequisites` | Solo lezioni che il video dà per acquisite. Una lezione delle tappe `core` non può dipendere da una `extra`. |
 | `equipment` | Solo ciò che si usa nel video. |
-| `sessionMinutes` | La durata indicata nel video; se non la indica, 5. |
+| `sessionMinutes` | Solo se il video indica una durata; altrimenti ometti il campo. |
 | `steps` | Da 3 a 8, in ordine di esecuzione: una frase all'imperativo, seconda persona singolare. |
 | `criteria` | Il criterio dell'autrice per passare oltre; se non lo dà, il risultato dell'ultimo passo. |
 | `mistakes` | Gli errori che l'autrice segnala; lista vuota se non ne segnala. |
@@ -43,7 +45,7 @@ Il file è `content/lessons/<moduleId>/<id>.json`, con lo schema `LessonSchema` 
 
 ## Minutaggi
 
-Ogni passo spiegato nel video ha `videoId` e `startSec`. `startSec` è il marcatore `[mm:ss]` del paragrafo della trascrizione in cui inizia quella spiegazione, convertito in secondi. Non stimare: se non trovi il punto, ometti entrambi i campi.
+Ogni passo spiegato nel video ha `videoId` e `startSec`. `startSec` è il marcatore `[mm:ss]` del paragrafo della trascrizione, o del capitolo, in cui inizia quella spiegazione, convertito in secondi; `0` è l'inizio del video. Non stimare: la validazione rifiuta i valori che non sono marcatori. Se non trovi il punto, ometti entrambi i campi.
 
 ## Lingua
 
@@ -53,6 +55,7 @@ Ogni passo spiegato nel video ha `videoId` e `startSec`. `startSec` è il marcat
 
 ## Dopo aver scritto
 
-1. Aggiungi l'id della lezione alla tappa giusta di `content/path.json`.
-2. Se un video è nel modulo sbagliato o va escluso, correggi `content/catalog/assignments.json`.
-3. Esegui `npm run content:validate` e `npm run content:coverage`.
+1. Controlla la lezione da sola: `node scripts/validate-content.ts content/lessons/<moduleId>/<id>.json`.
+2. Aggiungi l'id della lezione alla tappa giusta di `content/path.json`.
+3. Se un video è nel modulo sbagliato o va escluso, correggi `content/catalog/assignments.json`.
+4. Esegui `npm run content:validate` e `npm run content:coverage`.
