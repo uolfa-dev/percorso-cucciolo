@@ -1,0 +1,108 @@
+{
+  "id": "rispondere-al-nome",
+  "moduleId": "attenzione",
+  "title": { "it": "Rispondere al nome", "en": "Responding to their name" },
+  "summary": {
+    "it": "Il cane impara che il suo nome vuol dire alzare lo sguardo verso di te, perché stai per chiedergli qualcosa. Serve per avere la sua attenzione quando è distratto e, se hai più cani, per rivolgerti a uno solo.",
+    "en": "Your dog learns that their name means look up at you, because you are about to ask for something. It is useful for getting their attention when they are distracted and, if you have several dogs, for addressing just one of them."
+  },
+  "goal": {
+    "it": "Quando sente il suo nome, il cane ti guarda negli occhi entro due secondi.",
+    "en": "When they hear their name, your dog looks you in the eyes within two seconds."
+  },
+  "prerequisites": ["iniziare-con-il-clicker"],
+  "equipment": [
+    { "it": "Bocconcini", "en": "Treats" },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Di' il nome del cane, posa un bocconcino a terra e allontanati. Ripeti più volte: all'inizio è normale che al nome non reagisca. Riparti da questo gioco ogni volta che riprendi il lavoro sul nome.",
+        "en": "Say your dog's name, put a treat down on the floor and move away. Repeat several times: at first it is normal for them not to react to the name. Start with this game every time you go back to working on the name."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 31
+    },
+    {
+      "text": {
+        "it": "Di' il nome e usa il marcatore nell'istante in cui il cane ti guarda negli occhi, poi premialo.",
+        "en": "Say the name and mark the instant your dog makes eye contact, then reward."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 63
+    },
+    {
+      "text": {
+        "it": "Se non alza lo sguardo entro due secondi, attiralo con un suono invitante: lo schiocco con le labbra, o il suono d'attenzione se glielo hai già insegnato. Appena ti guarda, usa il marcatore e premialo.",
+        "en": "If they don't look up within two seconds, draw them with an enticing sound: a kissy noise, or the attention noise if you have already taught it. As soon as they look at you, mark and reward."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 81
+    },
+    {
+      "text": {
+        "it": "Prova sia in piedi sia seduto a terra: ad alcuni cuccioli riesce più facile guardarti in una posizione, ad altri nell'altra.",
+        "en": "Try both standing up and sitting on the floor: some puppies find it easier to look at you in one position, others in the other."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 118
+    },
+    {
+      "text": {
+        "it": "Esercitati in posti diversi e con il cane in posizioni diverse.",
+        "en": "Practice in different places and with your dog in different positions."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 140
+    },
+    {
+      "text": {
+        "it": "Usa il nome per avere la sua attenzione quando è distratto, e subito dopo digli che cosa fare: il nome seguito da «lascia» o da «vieni», per esempio. Se ti sta già guardando, il nome non serve.",
+        "en": "Use the name to get their attention when they are distracted, and right after tell them what to do: the name followed by “leave it” or “come”, for example. If they are already looking at you, you don't need the name."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 21
+    },
+    {
+      "text": {
+        "it": "Se hai più cani, usa i nomi per rivolgerti a uno alla volta: per esempio per liberarli a turno, ciascuno con il suo nome seguito da «libero».",
+        "en": "If you have several dogs, use their names to address one at a time: for example to release them in turn, each with their name followed by “free”."
+      },
+      "videoId": "wqoYc4VZCOg",
+      "startSec": 157
+    }
+  ],
+  "criteria": {
+    "it": "Il cane ti guarda entro due secondi da quando dici il suo nome, in posti e posizioni diverse.",
+    "en": "Your dog looks at you within two seconds of hearing their name, in different places and positions."
+  },
+  "mistakes": [
+    {
+      "it": "Ripetere il nome quando il cane non ti guarda: vuol dire che è troppo distratto o stressato, che il nome non è ancora abbastanza allenato o messo alla prova, oppure che il rinforzo vale troppo poco. Spostati in un posto con meno distrazioni.",
+      "en": "Repeating the name when your dog doesn't look at you: it means they are too distracted or stressed, the name has not been trained or proofed enough yet, or the reinforcer is not valuable enough. Move to a less distracting place."
+    },
+    {
+      "it": "Usare il nome come richiamo: per l'autrice il nome chiede soltanto attenzione, non di venire da te.",
+      "en": "Using the name as a recall: for the author the name only asks for attention, not for coming to you."
+    },
+    {
+      "it": "Tenere, con un cane adottato, un nome che può essere stato legato più alle sgridate che a esperienze piacevoli: cambialo con uno dal suono del tutto diverso. Per il cane non crea confusione.",
+      "en": "Keeping, with an adopted dog, a name that may have been paired with scolding more than with pleasant experiences: change it to one that sounds completely different. It is not confusing for the dog."
+    }
+  ],
+  "safetyNote": {
+    "it": "Con più cani: se uno difende il cibo, o non sai come si comportano insieme davanti al cibo, non farli lavorare vicini. Comincia con i cani al guinzaglio, ciascuno tenuto da una persona diversa e abbastanza lontani da non potersi raggiungere, anche più di 3 metri.",
+    "en": "With several dogs: if one guards food, or you are not sure how they behave together around food, don't work them close together. Start with the dogs on leash, each held by a different person and far enough apart that they can't reach each other, even more than 10 feet (3 meters)."
+  },
+  "videos": [
+    { "videoId": "wqoYc4VZCOg" },
+    {
+      "videoId": "KwPPIxC0J5s",
+      "label": {
+        "it": "Versione del 2010 con più cani: il bocconcino a chi viene chiamato, e che cosa fare se un cane prova a prendere quello dell'altro",
+        "en": "2010 version with several dogs: the treat goes to the dog whose name is called, and what to do if one dog tries to take another's"
+      }
+    }
+  ]
+}
