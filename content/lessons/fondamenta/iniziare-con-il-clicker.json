@@ -1,0 +1,135 @@
+{
+  "id": "iniziare-con-il-clicker",
+  "moduleId": "fondamenta",
+  "title": { "it": "Iniziare con il clicker", "en": "Getting started with the clicker" },
+  "summary": {
+    "it": "Il cane impara che il clic, o una parola breve, annuncia un bocconcino: da quel momento puoi usarlo per segnare l'istante esatto del comportamento giusto. Si comincia con una decina di ripetizioni e si continua mentre gli insegni i primi comportamenti.",
+    "en": "Your dog learns that the click, or a short word, means a treat is coming: from then on you can use it to mark the exact instant of the right behavior. You start with about ten repetitions and carry on while teaching the first behaviors."
+  },
+  "goal": {
+    "it": "Quando sente il clic o la parola marcatore, il cane si aspetta subito il bocconcino.",
+    "en": "When they hear the click or the marker word, your dog immediately expects the treat."
+  },
+  "prerequisites": [],
+  "equipment": [
+    { "it": "Clicker, oppure una parola come marcatore", "en": "A clicker, or a marker word" },
+    { "it": "Gomma adesiva o nastro adesivo, per attutire il clicker", "en": "Poster tack or tape, to muffle the clicker" },
+    { "it": "Bocconcini", "en": "Treats" }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Prima di usarlo davanti al cane, attutisci il clicker: metti un pezzetto di gomma adesiva, o più strati di nastro, sulla fossetta. Quasi tutti i clicker a scatola sono troppo forti per essere usati vicino alle sue orecchie.",
+        "en": "Before using it in front of your dog, muffle the clicker: put a bit of poster tack, or several layers of tape, over the dimple. Most box clickers are too loud to be used near their ears."
+      },
+      "videoId": "V80JVAibXLQ",
+      "startSec": 132
+    },
+    {
+      "text": {
+        "it": "In un posto tranquillo, dove il cane è a suo agio, fai clic, aspetta un attimo e poi dagli un bocconcino, in bocca o a terra. Il clic deve arrivare prima del cibo, con la mano ferma.",
+        "en": "In a quiet place where your dog is comfortable, click, pause for a moment and then give them a treat, to their mouth or on the floor. The click has to come before the food, with your hand still."
+      },
+      "videoId": "V80JVAibXLQ",
+      "startSec": 44
+    },
+    {
+      "text": {
+        "it": "Aspetta che abbia finito di mangiare e, quando alza lo sguardo, fai di nuovo clic e dagli un bocconcino. Ripeti una decina di volte.",
+        "en": "Wait until they have finished eating and, when they look up, click again and give a treat. Repeat about ten times."
+      },
+      "videoId": "V80JVAibXLQ",
+      "startSec": 56
+    },
+    {
+      "text": {
+        "it": "Se dopo 10-20 ripetizioni il cane non reagisce al clic, vuol dire che il bocconcino non è abbastanza gradito, oppure che l'ambiente lo distrae troppo.",
+        "en": "If after 10-20 repetitions your dog doesn't react to the click, it means the treat is not rewarding enough, or the environment is too distracting."
+      },
+      "videoId": "HKHk-6nReTk",
+      "startSec": 62
+    },
+    {
+      "text": {
+        "it": "Continua a caricare il clicker mentre insegni i primi comportamenti. Nel gioco dell'attenzione fai clic nell'istante in cui il cane si muove verso di te; nel seduto, mentre si mette in posizione; nel «tocca», quando il naso tocca la tua mano.",
+        "en": "Keep charging the clicker while you teach the first behaviors. In the attention game, click the instant your dog moves toward you; for the sit, as they get into position; for “touch”, when their nose touches your hand."
+      },
+      "videoId": "V80JVAibXLQ",
+      "startSec": 84
+    },
+    {
+      "text": {
+        "it": "Se non vuoi o non puoi usare il clicker, scegli una parola breve e secca (l'autrice suggerisce «yes» o «yep») oppure uno schiocco fatto con la bocca. Caricala allo stesso modo: parola, pausa, bocconcino.",
+        "en": "If you don't want to or can't use a clicker, choose a short, sharp word (the author suggests “yes” or “yep”) or a click sound made with your mouth. Charge it the same way: word, pause, treat."
+      },
+      "videoId": "M6B-Q4-nqNg",
+      "startSec": 12
+    },
+    {
+      "text": {
+        "it": "Usa il marcatore per i comportamenti nuovi e quando alzi il criterio: deve sempre annunciare un bocconcino. Quando il cane conosce il comportamento e non lo premi più ogni volta, lodalo con altre parole.",
+        "en": "Use the marker for new behaviors and when you raise criteria: it must always mean a treat is coming. Once your dog knows the behavior and you no longer reward it every time, praise them with other words."
+      },
+      "videoId": "M6B-Q4-nqNg",
+      "startSec": 45
+    },
+    {
+      "text": {
+        "it": "Decidi che cosa vuol dire il clic. Per l'autrice vuol dire che il cane deve continuare e che il rinforzo sta arrivando; a dirgli che il comportamento è finito è un segnale di rilascio, «libero» o «prendi».",
+        "en": "Decide what the click means. For the author it means the dog should keep going and the reinforcer is coming; what tells them the behavior is over is a release cue, “free” or “get it”."
+      },
+      "videoId": "V80JVAibXLQ",
+      "startSec": 187
+    }
+  ],
+  "criteria": {
+    "it": "Il cane reagisce al clic, o alla parola, appena lo sente: alza la testa e cerca il bocconcino.",
+    "en": "Your dog reacts to the click, or the word, as soon as they hear it: they perk up and look for the treat."
+  },
+  "mistakes": [
+    {
+      "it": "Fare clic e dare il bocconcino nello stesso istante, o muovere la mano mentre fai clic come se il clicker fosse un telecomando: il cane collega il cibo al movimento della mano, non al suono.",
+      "en": "Clicking and feeding at the same time, or moving your hand as you click as if the clicker were a remote control: your dog links the food to the hand movement, not to the sound."
+    },
+    {
+      "it": "Usare vicino alla testa del cane un clicker non attutito: è così forte da spaventarlo e fargli male alle orecchie.",
+      "en": "Using an unmuffled clicker near your dog's head: it is loud enough to frighten them and hurt their ears."
+    },
+    {
+      "it": "Scegliere come marcatore una parola che dici tutti i giorni, come «bravo»: il marcatore deve voler dire sempre e solo che arriva un bocconcino.",
+      "en": "Choosing as your marker a word you say every day, such as “good boy”: the marker should only ever mean that a treat is coming."
+    },
+    {
+      "it": "Guidare con il bocconcino vicino al muso un cucciolo piccolo o un cane appena adottato: si innervosisce e cerca di prenderlo dalla mano. All'inizio tieni l'esca lontana, in alto; se morde o lecca la mano, fermati e allontanala ancora, oppure usa un bocconcino meno gradito.",
+      "en": "Luring a young puppy or a newly adopted dog with the treat right by their face: they get frustrated and try to get it out of your hand. At first keep the lure at a distance, up above; if they bite or lick your hand, stop and lure from farther away, or use a lower-value treat."
+    }
+  ],
+  "videos": [
+    { "videoId": "V80JVAibXLQ" },
+    {
+      "videoId": "HKHk-6nReTk",
+      "label": {
+        "it": "Versione del 2012: attutire il clicker, clic, pausa e bocconcino, quante ripetizioni",
+        "en": "2012 version: muffling the clicker, click, pause and treat, how many repetitions"
+      }
+    },
+    {
+      "videoId": "M6B-Q4-nqNg",
+      "label": {
+        "it": "Senza clicker: come scegliere e caricare una parola marcatore",
+        "en": "Without a clicker: how to choose and charge a marker word"
+      }
+    },
+    {
+      "videoId": "_wv1uvvqaSw",
+      "label": {
+        "it": "Che cos'è il clicker training: i tre modi di insegnare un comportamento, cioè cattura, shaping ed esca",
+        "en": "What clicker training is: the three ways to teach a behavior, namely capturing, free shaping and luring"
+      }
+    },
+    {
+      "videoId": "yvw2bcGcoDk",
+      "label": { "it": "Versione breve del 2018: i primi passi con il clicker", "en": "Short 2018 version: first steps with the clicker" }
+    }
+  ]
+}

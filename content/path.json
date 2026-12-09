@@ -8,7 +8,16 @@
         "en": "A refresher on markers and reinforcers, attention to the name, capturing calmness, stay and the release cue."
       },
       "kind": "core",
-      "lessonIds": ["cattura-della-calma", "marcatore-calmo", "calma-davanti-al-cibo", "resta", "segnale-di-rilascio"]
+      "lessonIds": [
+        "cattura-della-calma",
+        "marcatore-calmo",
+        "calma-davanti-al-cibo",
+        "iniziare-con-il-clicker",
+        "scegliere-i-bocconcini",
+        "durata-delle-sessioni",
+        "resta",
+        "segnale-di-rilascio"
+      ]
     },
     {
       "id": "calma-in-casa",

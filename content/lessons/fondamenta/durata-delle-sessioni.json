@@ -1,0 +1,107 @@
+{
+  "id": "durata-delle-sessioni",
+  "moduleId": "fondamenta",
+  "title": { "it": "Durata delle sessioni", "en": "Session length" },
+  "summary": {
+    "it": "Non esiste una durata valida per tutti: dipende dall'età, dalla taglia e dal carattere del cane, da quanto è faticoso l'esercizio e da quanti rinforzi usi. Qui trovi i criteri dell'autrice e un modo per scoprire la durata giusta per il tuo cane.",
+    "en": "There is no length that suits every dog: it depends on the dog's age, size and personality, on how tiring the exercise is and on how many reinforcers you use. Here you find the author's criteria and a way to discover the right length for your dog."
+  },
+  "goal": {
+    "it": "Sai quanto far durare una sessione perché il tuo cane resti interessato, senza stancarsi né eccitarsi troppo.",
+    "en": "You know how long a session should last for your dog to stay interested, without getting tired or over-excited."
+  },
+  "prerequisites": [],
+  "equipment": [
+    { "it": "Bocconcini, misurati prima di cominciare", "en": "Treats, measured out before you start" },
+    { "it": "Un timer, o una canzone sul telefono, per non andare oltre", "en": "A timer, or a song on your phone, so you don't go over" }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Con un cucciolo appena arrivato tieni le sessioni brevi, sotto i 60 secondi. Se vuoi lavorare su più cose, fai più sessioni durante la giornata.",
+        "en": "With a puppy you have just brought home, keep sessions short, under 60 seconds. If you want to work on more things, do several sessions throughout the day."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 60
+    },
+    {
+      "text": {
+        "it": "Scegli il momento in base al cibo: se il cucciolo si eccita molto per il cibo, allenalo dopo un pasto; se i bocconcini lo interessano poco, allenalo prima del pasto oppure usa la sua colazione.",
+        "en": "Choose the moment according to food: if your puppy gets very excited by food, train after a meal; if treats don't interest them much, train before a meal or use their breakfast."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 76
+    },
+    {
+      "text": {
+        "it": "Cerca la durata giusta per prove: dopo alcune sessioni brevi fanne una un po' più lunga e guarda come va. Se va bene, torna a qualche sessione breve, non una dietro l'altra, e poi provane una ancora più lunga; se il cane perde interesse, accorcia le volte successive.",
+        "en": "Find the right length by trial: after a few short sessions, do a slightly longer one and see how it goes. If it goes well, go back to a few short sessions, not back to back, and then try an even longer one; if your dog loses interest, shorten the next few."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 392
+    },
+    {
+      "text": {
+        "it": "Adatta la durata al carattere. Alcuni cani rallentano e perdono interesse se la sessione si allunga; altri, con sessioni brevissime, si eccitano troppo: al terrier dell'autrice, che ringhiava e uggiolava, hanno giovato sessioni di 3-5 minuti.",
+        "en": "Adapt the length to personality. Some dogs slow down and lose interest if the session runs long; others get over-excited with very short sessions: the author's terrier, who growled and whined, did better with sessions of 3-5 minutes."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 162
+    },
+    {
+      "text": {
+        "it": "Tieni conto dello stomaco: a un cane piccolo taglia i bocconcini minuscoli e misura la quantità prima di cominciare. Quando il sacchetto è vuoto, la sessione è finita.",
+        "en": "Take the stomach into account: for a small dog, cut the treats tiny and measure out the amount before you start. When the bag is empty, the session is over."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 120
+    },
+    {
+      "text": {
+        "it": "Considera la fatica: un comportamento nuovo stanca la testa più di uno da ripassare, e alcuni stancano il corpo, come stare seduto sulle zampe posteriori. Nella stessa sessione alterna un comportamento faticoso con altri facili, come il terra.",
+        "en": "Consider fatigue: a new behavior tires the mind more than one being reviewed, and some tire the body, such as sit pretty. In the same session, alternate a tiring behavior with easy ones, such as the down."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 215
+    },
+    {
+      "text": {
+        "it": "Regola la durata sul ritmo dei rinforzi: se dai un bocconcino dietro l'altro, tieni la sessione brevissima, perché il cane non si sazi e non si senta sopraffatto. Con pochi rinforzi, come in un resta di durata, può essere molto più lunga.",
+        "en": "Match the length to the rate of reinforcement: if you give one treat after another, keep the session very short, so your dog doesn't get full or overwhelmed. With few reinforcers, as in a stay with duration, it can be much longer."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 305
+    },
+    {
+      "text": {
+        "it": "Se un giorno il cane sembra disinteressato o molto frustrato, chiudi la sessione e riprova più tardi o un altro giorno. Al posto dell'allenamento dagli un gioco con il cibo o qualcosa da masticare.",
+        "en": "If one day your dog seems uninterested or very frustrated, end the session and try again later or another day. Instead of training, give them a food puzzle or something to chew."
+      },
+      "videoId": "Wn9qtqlZguY",
+      "startSec": 350
+    }
+  ],
+  "criteria": {
+    "it": "Hai trovato la durata a cui il tuo cane resta interessato fino alla fine: per la maggior parte dei cani l'autrice consiglia sessioni tra 30 secondi e 5 minuti.",
+    "en": "You have found the length at which your dog stays interested to the end: for most dogs the author suggests sessions between 30 seconds and 5 minutes."
+  },
+  "mistakes": [
+    {
+      "it": "Lavorare a lungo sullo stesso comportamento, anche solo due minuti: molti cani si annoiano. Variare i comportamenti nella stessa sessione li aiuta a lavorare più a lungo.",
+      "en": "Working on the same behavior for a long time, even just two minutes: many dogs get bored. Varying the behaviors within a session helps them work for longer."
+    },
+    {
+      "it": "Lasciare che un cane instancabile, come i border collie dell'autrice, lavori più di quanto dovrebbe: per i comportamenti attivi usa un timer, o una canzone sul telefono che ti dica quando fermarti.",
+      "en": "Letting a tireless dog, like the author's border collies, work more than they should: for active behaviors use a timer, or a song on your phone that tells you when to stop."
+    },
+    {
+      "it": "Credere che il cane impari solo durante le sessioni: impara da ogni interazione con te, anche tra una sessione e l'altra.",
+      "en": "Believing your dog only learns during sessions: they learn from every interaction with you, between sessions too."
+    },
+    {
+      "it": "Pretendere la stessa durata da un cane anziano, fuori forma o in sovrappeso: più il cane è in forma, più a lungo riesce a lavorare.",
+      "en": "Expecting the same length from a dog who is old, out of shape or overweight: the fitter the dog, the longer they can work."
+    }
+  ],
+  "videos": [{ "videoId": "Wn9qtqlZguY" }]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "scegliere-i-bocconcini",
+  "moduleId": "fondamenta",
+  "title": { "it": "Scegliere i bocconcini", "en": "Choosing treats" },
+  "summary": {
+    "it": "Il valore di un bocconcino non è fisso: cambia da cane a cane, con l'ambiente e con il momento. Qui impari a capire dalla reazione del cane se un bocconcino sta funzionando da rinforzo, e quale usare in ogni situazione.",
+    "en": "The value of a treat is not fixed: it changes from dog to dog, with the environment and with the moment. Here you learn to tell from your dog's reaction whether a treat is working as a reinforcer, and which one to use in each situation."
+  },
+  "goal": {
+    "it": "Sai quali bocconcini il tuo cane trova molto o poco graditi, a casa e fuori, e scegli quello adatto a ciò che stai insegnando.",
+    "en": "You know which treats your dog finds high or low value, at home and outdoors, and you pick the right one for what you are teaching."
+  },
+  "prerequisites": [],
+  "equipment": [
+    {
+      "it": "Bocconcini di più tipi: l'autrice preferisce carne vera cotta, come pollo lesso, tacchino macinato o bistecca",
+      "en": "Several kinds of treats: the author prefers real cooked meat, such as boiled chicken, ground turkey or steak"
+    },
+    { "it": "Sacchetti separati, perché ogni bocconcino tenga il suo sapore", "en": "Separate bags, so each treat keeps its own flavor" },
+    { "it": "Un marsupio per i bocconcini", "en": "A treat bag" }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Guarda che cosa fa il cane quando riceve il bocconcino: se funziona da rinforzo lo mangia subito e poi ne cerca altri, annusando a terra, leccandoti la mano o guardando te. Se lo rifiuta, lo mastica a lungo, si allontana o guarda altrove, in quel momento non sta rinforzando nulla.",
+        "en": "Watch what your dog does when they get the treat: if it works as a reinforcer they eat it right away and then search for more, sniffing the floor, licking your hand or looking at you. If they refuse it, chew it for a long time, walk away or look elsewhere, at that moment it is not reinforcing anything."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 79
+    },
+    {
+      "text": {
+        "it": "Fai una prova d'assaggio: proponi un tipo di bocconcino alla volta, tenendo lontani gli altri, perché il cane può avvicinarsi solo per l'odore di quelli che preferisce. Ripeti la prova in casa e in altri posti, come il parco.",
+        "en": "Run a taste test: offer one kind of treat at a time, keeping the others away, because your dog may come closer only for the smell of the ones they prefer. Repeat the test at home and in other places, such as the park."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 218
+    },
+    {
+      "text": {
+        "it": "Per misurare quanto vale un bocconcino, lascialo cadere, allontanati nella direzione opposta e guarda quanto in fretta il cane si gira per cercarne altri.",
+        "en": "To gauge how much a treat is worth, drop a piece, move off in the opposite direction and see how quickly your dog turns to look for more."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 303
+    },
+    {
+      "text": {
+        "it": "Scegli la misura giusta: più o meno come un pisello per un cane di taglia media, più piccoli per cani toy e cuccioli, più grandi per le taglie grandi. Misura la razione giornaliera di bocconcini e mettila nel marsupio, così non gli dai troppo cibo.",
+        "en": "Pick the right size: about the size of a pea for a medium-sized dog, smaller for toy dogs and puppies, larger for big breeds. Measure out the daily ration of treats and put it in your treat bag, so you don't overfeed."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 315
+    },
+    {
+      "text": {
+        "it": "Quando vai ad allenarlo fuori, porta bocconcini diversi senza mescolarli: se il cane si stanca di uno, passa a un altro, e la novità può riaccendere il suo interesse.",
+        "en": "When you go out to train, bring different treats without mixing them: if your dog gets bored of one, switch to another, and the novelty may revive their interest."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 358
+    },
+    {
+      "text": {
+        "it": "Usa bocconcini molto graditi quando vuoi velocità ed entusiasmo, per esempio nel richiamo, e nel controcondizionamento, dove serve un'emozione forte. Controlla però che non eccitino il cane al punto da fargli notare solo il cibo.",
+        "en": "Use high-value treats when you want speed and enthusiasm, for example in a recall, and in counter conditioning, where you need a strong emotion. But make sure they don't excite your dog so much that the food is all they notice."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 379
+    },
+    {
+      "text": {
+        "it": "Usa bocconcini poco graditi, ma che al cane interessano comunque, per i comportamenti calmi come il relax sul tappetino, le prime volte che più cani lavorano vicini e come distrazione quando metti alla prova un comportamento.",
+        "en": "Use low-value treats, though still ones your dog cares about, for calm behaviors such as settling on a mat, the first times several dogs work near each other, and as distractions when proofing a behavior."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 465
+    },
+    {
+      "text": {
+        "it": "Quando premi spesso, ogni pochi secondi, usa bocconcini piccoli, morbidi e umidi, e tagliali prima di cominciare: se il cane deve sgranocchiare, o aspettare che tu li spezzi, l'allenamento rallenta.",
+        "en": "When you reward often, every few seconds, use small, soft, moist treats and cut them up before you start: if your dog has to crunch, or wait while you break them up, training slows down."
+      },
+      "videoId": "6P_MYUhd_BY",
+      "startSec": 660
+    }
+  ],
+  "criteria": {
+    "it": "Con il bocconcino giusto il cane resta concentrato su di te, sul punto da cui arriva il rinforzo o su ciò che sta facendo. Se si distrae, rivedi il piano: a volte basta un bocconcino più gradito, più spesso serve un posto più tranquillo o passi più piccoli.",
+    "en": "With the right treat your dog stays focused on you, on where the reinforcer comes from or on the task. If they check out, rethink your plan: sometimes a higher-value treat is enough, more often you need a quieter place or smaller steps."
+  },
+  "mistakes": [
+    {
+      "it": "Accarezzarlo con foga mentre gli dai il bocconcino: se in quel momento le carezze non gli piacciono, togli valore anche al cibo. L'autrice ha visto un cane smettere di sedersi finché il proprietario non ha smesso di accarezzarlo.",
+      "en": "Petting them roughly while giving the treat: if they don't enjoy petting at that moment, you lower the value of the food too. The author has seen a dog stop sitting until the owner stopped petting them."
+    },
+    {
+      "it": "Insegnare comportamenti nuovi, o lavorare su un problema di comportamento, quando il cane rifiuta i bocconcini o si guarda intorno: lì il cibo non sta rinforzando nulla. Limitati a ciò che sa già fare, e prima rendilo interessato al rinforzo in quell'ambiente.",
+      "en": "Teaching new behaviors, or working on a behavior problem, when your dog refuses treats or keeps looking around: the food is not reinforcing anything there. Stick to what they already know, and first get them interested in the reinforcer in that environment."
+    },
+    {
+      "it": "Offrire cibo a un cane che in quel momento non lo vuole: per alcuni è perfino sgradevole, e possono associare la tua mano che si avvicina a qualcosa di spiacevole.",
+      "en": "Offering food to a dog who doesn't want it at that moment: for some dogs it is actually unpleasant, and they can come to associate your hand moving toward them with something unpleasant."
+    },
+    {
+      "it": "Pensare che un cane poco interessato al cibo, o troppo eccitato dal cibo, resterà così: la reazione cambia con l'addestramento, e in un cucciolo anche nel giro di poche settimane.",
+      "en": "Assuming a dog who is not very interested in food, or too excited by it, will stay that way: the reaction changes with training, and in a puppy even within a few weeks."
+    }
+  ],
+  "safetyNote": {
+    "it": "Togli i bocconcini dalla razione giornaliera del cane per non dargli troppo cibo. L'autrice, che precisa di non essere un'esperta di nutrizione, segnala che troppo fegato e troppi latticini possono dare problemi, che i bocconcini industriali secchi contengono molti conservanti e che un cane grande può strozzarsi con bocconcini troppo piccoli.",
+    "en": "Take the treats out of your dog's daily ration so you don't overfeed. The author, who points out she is no expert in nutrition, warns that too much liver and dairy can cause problems, that dried commercial treats contain a lot of preservatives and that a large dog can choke on treats that are too small."
+  },
+  "videos": [
+    { "videoId": "6P_MYUhd_BY" },
+    {
+      "videoId": "YJY8Hee7ewc",
+      "label": {
+        "it": "Versione breve del 2010: bocconcini morbidi e odorosi, varietà, misure per cani grandi e toy",
+        "en": "Short 2010 version: soft, smelly treats, variety, sizes for large and toy dogs"
+      }
+    },
+    {
+      "videoId": "CwvCEOVN1go",
+      "label": {
+        "it": "Come tenere i bocconcini in mano per premiare in fretta: più pezzi in una mano, o in tutte e due per i movimenti intorno al corpo",
+        "en": "How to hold treats for fast delivery: several pieces in one hand, or in both for movements around your body"
+      }
+    }
+  ]
+}
