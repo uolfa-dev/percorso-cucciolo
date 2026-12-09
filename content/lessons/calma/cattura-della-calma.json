@@ -1,51 +1,98 @@
 {
   "id": "cattura-della-calma",
   "moduleId": "calma",
-  "title": "Cattura della calma",
-  "summary": "Premi il cane quando è sdraiato tranquillo e non sta pensando al cibo. Così impara a scegliere da solo la calma, e a trovarla piacevole.",
-  "goal": "Il cane si sdraia e si rilassa sempre più spesso di sua iniziativa, senza che tu glielo chieda.",
+  "title": { "it": "Cattura della calma", "en": "Capturing calmness" },
+  "summary": {
+    "it": "Premi il cane quando è sdraiato tranquillo e non sta pensando al cibo. Così impara a scegliere da solo la calma, e a trovarla piacevole.",
+    "en": "Reward your dog when they are lying down quietly and not thinking about food. This way they learn to choose calmness on their own, and to enjoy it."
+  },
+  "goal": {
+    "it": "Il cane si sdraia e si rilassa sempre più spesso di sua iniziativa, senza che tu glielo chieda.",
+    "en": "Your dog lies down and relaxes more and more often on their own, without being asked."
+  },
   "prerequisites": [],
-  "equipment": ["Bocconcini molto graditi, per esempio carne o formaggio"],
+  "equipment": [
+    {
+      "it": "Bocconcini molto graditi, per esempio carne o formaggio",
+      "en": "High-value treats, such as meat or cheese"
+    }
+  ],
   "steps": [
     {
-      "text": "Durante la giornata aspetta un momento in cui il cane è sdraiato tranquillo e non sta pensando al cibo.",
+      "text": {
+        "it": "Durante la giornata aspetta un momento in cui il cane è sdraiato tranquillo e non sta pensando al cibo.",
+        "en": "During the day, wait for a moment when your dog is lying down quietly and not thinking about food."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 12
     },
     {
-      "text": "Accarezzalo un attimo, perché non pensi che arrivi solo per dargli da mangiare, e dagli un bocconcino a sorpresa.",
+      "text": {
+        "it": "Accarezzalo un attimo, perché non pensi che arrivi solo per dargli da mangiare, e dagli un bocconcino a sorpresa.",
+        "en": "Pet them for a moment, so they don't think you only come over to feed them, then give them a surprise treat."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 23
     },
     {
-      "text": "Non usare il clicker: dopo il click il cane mangerebbe da eccitato, con la testa sul cibo.",
+      "text": {
+        "it": "Non usare il clicker: dopo il click il cane mangerebbe da eccitato, con la testa sul cibo.",
+        "en": "Don't use the clicker: after the click your dog would eat in an excited state, with their mind on the food."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 33
     },
     {
-      "text": "Se dopo il bocconcino si agita, mostragli che non ne hai altri e riprova più tardi, quando non se lo aspetta.",
+      "text": {
+        "it": "Se dopo il bocconcino si agita, mostragli che non ne hai altri e riprova più tardi, quando non se lo aspetta.",
+        "en": "If they get worked up after the treat, show them you have no more and try again later, when they are not expecting it."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 33
     },
     {
-      "text": "Se si sdraia vicino a te ma continua a pensare al cibo, non premiarlo: allontanati e riprova in un altro momento.",
+      "text": {
+        "it": "Se si sdraia vicino a te ma continua a pensare al cibo, non premiarlo: allontanati e riprova in un altro momento.",
+        "en": "If they lie down near you but keep thinking about food, don't reward them: walk away and try again another time."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 44
     },
     {
-      "text": "Con un cane che si eccita per il cibo fai arrivare il bocconcino sempre da terra, così lo cerca in basso invece di lanciarsi verso la mano.",
+      "text": {
+        "it": "Con un cane che si eccita per il cibo fai arrivare il bocconcino sempre da terra, così lo cerca in basso invece di lanciarsi verso la mano.",
+        "en": "With a dog who gets excited about food, always make the treat arrive from the floor, so they look for it down low instead of lunging at your hand."
+      },
       "videoId": "NEx_KdF4p8M",
       "startSec": 40
     }
   ],
-  "criteria": "Il cane resta rilassato anche dopo aver ricevuto il bocconcino e sceglie più spesso di sdraiarsi tranquillo.",
+  "criteria": {
+    "it": "Il cane resta rilassato anche dopo aver ricevuto il bocconcino e sceglie più spesso di sdraiarsi tranquillo.",
+    "en": "Your dog stays relaxed even after getting the treat and chooses to lie down quietly more often."
+  },
   "mistakes": [
-    "Premiarlo mentre fissa il cibo: così cresce l'eccitazione, non la calma.",
-    "Lasciare che impari a distogliere lo sguardo o ad abbassare la testa solo per avere il bocconcino. Nel dubbio, non premiare.",
-    "Dargli il bocconcino anche se alza lo sguardo verso la mano che si avvicina."
+    {
+      "it": "Premiarlo mentre fissa il cibo: così cresce l'eccitazione, non la calma.",
+      "en": "Rewarding them while they stare at the food: that builds excitement, not calmness."
+    },
+    {
+      "it": "Lasciare che impari a distogliere lo sguardo o ad abbassare la testa solo per avere il bocconcino. Nel dubbio, non premiare.",
+      "en": "Letting them learn to look away or lower their head just to get the treat. When in doubt, don't reward."
+    },
+    {
+      "it": "Dargli il bocconcino anche se alza lo sguardo verso la mano che si avvicina.",
+      "en": "Giving the treat even if they look up at your hand as it comes closer."
+    }
   ],
   "videos": [
     { "videoId": "wesm2OpE_2c" },
-    { "videoId": "NEx_KdF4p8M", "label": "Dal seminario: bocconcino da terra per i cani eccitabili, calma con più cani" }
+    {
+      "videoId": "NEx_KdF4p8M",
+      "label": {
+        "it": "Dal seminario: bocconcino da terra per i cani eccitabili, calma con più cani",
+        "en": "From the seminar: treats from the floor for excitable dogs, calmness with several dogs"
+      }
+    }
   ]
 }

@@ -2,13 +2,6 @@ import type { DiaryEntry, LessonProgress, LessonStatus, Stage } from '../content
 
 export type ProgressMap = Record<string, LessonProgress>
 
-export const STATUS_LABELS: Record<LessonStatus, string> = {
-  todo: 'Da iniziare',
-  'in-progress': 'In corso',
-  mastered: 'Acquisita',
-  known: 'La sa già',
-}
-
 export function statusOf(progress: ProgressMap, lessonId: string): LessonStatus {
   return progress[lessonId]?.status ?? 'todo'
 }

@@ -1,35 +1,61 @@
 {
   "id": "resta-di-sicurezza",
   "moduleId": "calma",
-  "title": "Resta di sicurezza",
-  "summary": "Il cane impara a fermarsi e a sedersi nel punto in cui si trova, anche lontano da te. Un resta insegnato da vicino non funziona da solo a distanza: va allenato come comportamento a parte, e serve quando il cane sta per rincorrere un animale o mentre gestisci un'emergenza da cui vuoi tenerlo lontano.",
-  "goal": "Quando sente «seduto» a distanza, il cane si siede dov'è invece di correre a sedersi vicino a te.",
+  "title": { "it": "Resta di sicurezza", "en": "Safety stay" },
+  "summary": {
+    "it": "Il cane impara a fermarsi e a sedersi nel punto in cui si trova, anche lontano da te. Un resta insegnato da vicino non funziona da solo a distanza: va allenato come comportamento a parte, e serve quando il cane sta per rincorrere un animale o mentre gestisci un'emergenza da cui vuoi tenerlo lontano.",
+    "en": "Your dog learns to stop and sit right where they are, even far from you. A stay taught up close doesn't work at a distance by itself: it has to be trained as a separate behavior, and it is useful when your dog is about to chase an animal or while you deal with an emergency you want to keep them away from."
+  },
+  "goal": {
+    "it": "Quando sente «seduto» a distanza, il cane si siede dov'è invece di correre a sedersi vicino a te.",
+    "en": "When they hear “sit” at a distance, your dog sits where they are instead of running over to sit near you."
+  },
   "prerequisites": [],
   "equipment": [
-    "Bocconcini da lanciare",
-    "Clicker o una parola come marcatore",
-    "Una recinzione o un'altra barriera, se il cane continua a venirti incontro"
+    { "it": "Bocconcini da lanciare", "en": "Treats to toss" },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" },
+    {
+      "it": "Una recinzione o un'altra barriera, se il cane continua a venirti incontro",
+      "en": "A fence or another barrier, if your dog keeps coming toward you"
+    }
   ],
   "steps": [
     {
-      "text": "Di' «seduto»: quando il cane si siede usa il marcatore e lancia il bocconcino lontano, dietro di lui.",
+      "text": {
+        "it": "Di' «seduto»: quando il cane si siede usa il marcatore e lancia il bocconcino lontano, dietro di lui.",
+        "en": "Say “sit”: when your dog sits, mark and toss the treat far away, behind them."
+      },
       "videoId": "chphPHz_-b0",
       "startSec": 110
     },
     {
-      "text": "Continua così anche se all'inizio corre verso di te per sedersi vicino, perché è lì che ha imparato a farlo: quando capisce che il bocconcino viene lanciato lontano, comincia ad aspettare nel punto in cui cadrà.",
+      "text": {
+        "it": "Continua così anche se all'inizio corre verso di te per sedersi vicino, perché è lì che ha imparato a farlo: quando capisce che il bocconcino viene lanciato lontano, comincia ad aspettare nel punto in cui cadrà.",
+        "en": "Keep going even if at first they run toward you to sit close, because that is where they learned to do it: once they understand that the treat gets tossed far away, they start to wait where it will land."
+      },
       "videoId": "chphPHz_-b0",
       "startSec": 121
     },
     {
-      "text": "Se non comincia ad aspettare il lancio, usa una barriera: fai lo stesso esercizio con il cane dall'altra parte di una recinzione.",
+      "text": {
+        "it": "Se non comincia ad aspettare il lancio, usa una barriera: fai lo stesso esercizio con il cane dall'altra parte di una recinzione.",
+        "en": "If they don't start waiting for the toss, use a barrier: do the same exercise with your dog on the other side of a fence."
+      },
       "videoId": "chphPHz_-b0",
       "startSec": 142
     }
   ],
-  "criteria": "Quando dici «seduto» da lontano il cane si siede dov'è e aspetta lì il bocconcino lanciato.",
+  "criteria": {
+    "it": "Quando dici «seduto» da lontano il cane si siede dov'è e aspetta lì il bocconcino lanciato.",
+    "en": "When you say “sit” from far away your dog sits where they are and waits there for the tossed treat."
+  },
   "mistakes": [
-    "Credere che il resta insegnato da vicino basti a tenerlo al sicuro: se non lo hai allenato a distanza, il cane che corre verso una strada non si mette a terra quando sente il segnale."
+    {
+      "it": "Credere che il resta insegnato da vicino basti a tenerlo al sicuro: se non lo hai allenato a distanza, il cane che corre verso una strada non si mette a terra quando sente il segnale.",
+      "en": "Believing that a stay taught up close is enough to keep them safe: if you haven't trained it at a distance, a dog running toward a road won't lie down when they hear the cue."
+    }
   ],
-  "videos": [{ "videoId": "chphPHz_-b0" }]
+  "videos": [
+    { "videoId": "chphPHz_-b0" }
+  ]
 }

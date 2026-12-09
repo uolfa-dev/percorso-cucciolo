@@ -1,67 +1,113 @@
 {
   "id": "relax-con-distrazioni",
   "moduleId": "calma",
-  "title": "Relax con distrazioni",
-  "summary": "Il cane impara a sdraiarsi ai tuoi piedi di sua iniziativa ogni volta che sei fermo e lo ignori con il guinzaglio in mano, e a restarci mentre intorno succede qualcosa. Serve al bar o quando ti fermi a parlare con qualcuno in passeggiata.",
-  "goal": "Il cane resta sdraiato tranquillo ai tuoi piedi senza che tu glielo chieda, anche se lo tocchi, ti allontani o lavori con un altro cane.",
+  "title": { "it": "Relax con distrazioni", "en": "Settle with distractions" },
+  "summary": {
+    "it": "Il cane impara a sdraiarsi ai tuoi piedi di sua iniziativa ogni volta che sei fermo e lo ignori con il guinzaglio in mano, e a restarci mentre intorno succede qualcosa. Serve al bar o quando ti fermi a parlare con qualcuno in passeggiata.",
+    "en": "Your dog learns to lie down at your feet on their own whenever you stay put and ignore them with the leash in your hand, and to stay there while things happen around them. It is useful at a café or when you stop to talk to someone on a walk."
+  },
+  "goal": {
+    "it": "Il cane resta sdraiato tranquillo ai tuoi piedi senza che tu glielo chieda, anche se lo tocchi, ti allontani o lavori con un altro cane.",
+    "en": "Your dog stays lying quietly at your feet without being asked, even if you touch them, walk away or work with another dog."
+  },
   "prerequisites": ["relax"],
-  "equipment": ["Bocconcini molto graditi", "Guinzaglio", "Una sedia"],
+  "equipment": [
+    { "it": "Bocconcini molto graditi", "en": "High-value treats" },
+    { "it": "Guinzaglio", "en": "Leash" },
+    { "it": "Una sedia", "en": "A chair" }
+  ],
   "steps": [
     {
-      "text": "Siediti su una sedia con il cane al guinzaglio e ignoralo; tieni il guinzaglio abbastanza corto perché non raggiunga nulla di interessante. Quando sceglie da solo di sdraiarsi, fai cadere dei bocconcini tra le sue zampe senza dargli altra attenzione.",
+      "text": {
+        "it": "Siediti su una sedia con il cane al guinzaglio e ignoralo; tieni il guinzaglio abbastanza corto perché non raggiunga nulla di interessante. Quando sceglie da solo di sdraiarsi, fai cadere dei bocconcini tra le sue zampe senza dargli altra attenzione.",
+        "en": "Sit on a chair with your dog on leash and ignore them; keep the leash short enough that they can't reach anything interesting. When they choose on their own to lie down, drop some treats between their paws without giving them any other attention."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 110
     },
     {
-      "text": "Se dopo aver mangiato si rialza, ignoralo e aspetta che si sdrai di nuovo; se resta giù, dagli altri bocconcini.",
+      "text": {
+        "it": "Se dopo aver mangiato si rialza, ignoralo e aspetta che si sdrai di nuovo; se resta giù, dagli altri bocconcini.",
+        "en": "If they get back up after eating, ignore them and wait for them to lie down again; if they stay down, give them more treats."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 143
     },
     {
-      "text": "Allunga per gradi il tempo tra un bocconcino e l'altro, così resta sdraiato tranquillo sempre più a lungo.",
+      "text": {
+        "it": "Allunga per gradi il tempo tra un bocconcino e l'altro, così resta sdraiato tranquillo sempre più a lungo.",
+        "en": "Gradually lengthen the time between treats, so they stay lying quietly for longer and longer."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 154
     },
     {
-      "text": "Quando ci riesce bene in soggiorno, ripeti l'esercizio nelle altre stanze, poi in giardino, in strada e per ultimo al bar.",
+      "text": {
+        "it": "Quando ci riesce bene in soggiorno, ripeti l'esercizio nelle altre stanze, poi in giardino, in strada e per ultimo al bar.",
+        "en": "Once they do it well in the living room, repeat the exercise in the other rooms, then in the yard, in the street and last of all at a café."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 174
     },
     {
-      "text": "Aggiungi la manipolazione: toccalo mentre è sdraiato e dagli un bocconcino se resta giù. Lo prepari, per esempio, al bambino che gli si avvicina al ristorante.",
+      "text": {
+        "it": "Aggiungi la manipolazione: toccalo mentre è sdraiato e dagli un bocconcino se resta giù. Lo prepari, per esempio, al bambino che gli si avvicina al ristorante.",
+        "en": "Add handling: touch them while they are lying down and give them a treat if they stay down. This prepares them, for example, for a child coming up to them at a restaurant."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 186
     },
     {
-      "text": "Allontanati da lui senza dirgli di restare, e premialo se rimane sdraiato.",
+      "text": {
+        "it": "Allontanati da lui senza dirgli di restare, e premialo se rimane sdraiato.",
+        "en": "Walk away from them without telling them to stay, and reward them if they remain lying down."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 216
     },
     {
-      "text": "Lavora con un altro cane davanti a lui: all'inizio dagli un bocconcino ogni volta che ne riceve uno l'altro cane. Se si alza non punirlo: ignoralo e premialo solo quando si sdraia di nuovo.",
+      "text": {
+        "it": "Lavora con un altro cane davanti a lui: all'inizio dagli un bocconcino ogni volta che ne riceve uno l'altro cane. Se si alza non punirlo: ignoralo e premialo solo quando si sdraia di nuovo.",
+        "en": "Work with another dog in front of them: at first give them a treat every time the other dog gets one. If they get up, don't punish them: ignore them and reward only when they lie down again."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 226
     },
     {
-      "text": "Chiudi l'esercizio con un segnale come «finito» o «ok»; se non si alza, batti le mani sulle gambe per invitarlo e dagli un bocconcino quando viene con te.",
+      "text": {
+        "it": "Chiudi l'esercizio con un segnale come «finito» o «ok»; se non si alza, batti le mani sulle gambe per invitarlo e dagli un bocconcino quando viene con te.",
+        "en": "End the exercise with a cue such as “all done” or “okay”; if they don't get up, pat your legs to invite them and give them a treat when they come with you."
+      },
       "videoId": "wesm2OpE_2c",
       "startSec": 280
     }
   ],
-  "criteria": "Il cane resta sdraiato ai tuoi piedi di sua scelta mentre lo tocchi, ti allontani o lavori con un altro cane, e si alza quando gli dai il segnale di fine.",
+  "criteria": {
+    "it": "Il cane resta sdraiato ai tuoi piedi di sua scelta mentre lo tocchi, ti allontani o lavori con un altro cane, e si alza quando gli dai il segnale di fine.",
+    "en": "Your dog stays lying at your feet by their own choice while you touch them, walk away or work with another dog, and gets up when you give the end cue."
+  },
   "mistakes": [
-    "Dargli il bocconcino ogni volta che si alza e si risdraia: impara ad alzarsi e sdraiarsi apposta per ottenerlo."
+    {
+      "it": "Dargli il bocconcino ogni volta che si alza e si risdraia: impara ad alzarsi e sdraiarsi apposta per ottenerlo.",
+      "en": "Giving the treat every time they get up and lie back down: they learn to get up and lie down on purpose to earn it."
+    }
   ],
   "videos": [
     { "videoId": "wesm2OpE_2c", "startSec": 86 },
     {
       "videoId": "_2oeOUZ8kls",
-      "label": "Lo stesso tutorial nella versione originale del 2008, con l'avvertenza sul cane che si alza e si risdraia per avere il bocconcino"
+      "label": {
+        "it": "Lo stesso tutorial nella versione originale del 2008, con l'avvertenza sul cane che si alza e si risdraia per avere il bocconcino",
+        "en": "The same tutorial in its original 2008 version, with the warning about the dog who gets up and lies back down to get the treat"
+      }
     },
     {
       "videoId": "yr1olzgidMw",
       "startSec": 643,
-      "label": "Dal tutorial del 2020: manipolazione calma durante il relax, con la mano ferma o molto lenta"
+      "label": {
+        "it": "Dal tutorial del 2020: manipolazione calma durante il relax, con la mano ferma o molto lenta",
+        "en": "From the 2020 tutorial: calm handling during the settle, with a still or very slow hand"
+      }
     }
   ]
 }

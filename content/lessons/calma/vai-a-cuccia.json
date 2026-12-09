@@ -1,71 +1,134 @@
 {
   "id": "vai-a-cuccia",
   "moduleId": "calma",
-  "title": "Vai a cuccia",
-  "summary": "Il cane impara ad andare sulla sua cuccia al segnale, a sdraiarsi e a restarci finché non lo liberi. Lavorare così con una cuccia nuova riduce anche la tendenza del cucciolo a masticarla.",
-  "goal": "Al segnale «vai a cuccia» il cane va sulla cuccia, si sdraia e ci resta fino al segnale di rilascio.",
+  "title": { "it": "Vai a cuccia", "en": "Go to your bed" },
+  "summary": {
+    "it": "Il cane impara ad andare sulla sua cuccia al segnale, a sdraiarsi e a restarci finché non lo liberi. Lavorare così con una cuccia nuova riduce anche la tendenza del cucciolo a masticarla.",
+    "en": "Your dog learns to go to their bed on cue, lie down and stay there until you release them. Working this way with a new bed also makes a puppy less likely to chew it."
+  },
+  "goal": {
+    "it": "Al segnale «vai a cuccia» il cane va sulla cuccia, si sdraia e ci resta fino al segnale di rilascio.",
+    "en": "On the cue “go to your bed” your dog goes to the bed, lies down and stays there until the release cue."
+  },
   "prerequisites": [],
   "equipment": [
-    "Una cuccia grande e morbida, su cui il cane sta volentieri",
-    "Bocconcini; l'autrice usa le crocchette del cucciolo"
+    {
+      "it": "Una cuccia grande e morbida, su cui il cane sta volentieri",
+      "en": "A big, soft bed your dog enjoys being on"
+    },
+    {
+      "it": "Bocconcini; l'autrice usa le crocchette del cucciolo",
+      "en": "Treats; the author uses the puppy's kibble"
+    }
   ],
   "steps": [
     {
-      "text": "Mostra al cane che hai messo dei bocconcini nella cuccia e, mentre è lì sopra, usa il marcatore e premialo più volte, anche se è in piedi o ha su solo le zampe davanti. Poi di' «libero» e premialo perché scende.",
+      "text": {
+        "it": "Mostra al cane che hai messo dei bocconcini nella cuccia e, mentre è lì sopra, usa il marcatore e premialo più volte, anche se è in piedi o ha su solo le zampe davanti. Poi di' «libero» e premialo perché scende.",
+        "en": "Show your dog that you have put some treats on the bed and, while they are on it, mark and reward several times, even if they are standing or only have their front paws on. Then say “free” and reward them for getting off."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 0
     },
     {
-      "text": "Fai finta di lanciare un bocconcino nella cuccia e premia il cane perché va a cercarlo lì. Dopo una finta, la volta successiva lancialo davvero, così non pensa che non ne arrivino più.",
+      "text": {
+        "it": "Fai finta di lanciare un bocconcino nella cuccia e premia il cane perché va a cercarlo lì. Dopo una finta, la volta successiva lancialo davvero, così non pensa che non ne arrivino più.",
+        "en": "Pretend to toss a treat onto the bed and reward your dog for going there to look for it. After a fake toss, really toss one the next time, so they don't think the treats have stopped coming."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 172
     },
     {
-      "text": "Dopo più ripetizioni liberalo e guarda se torna sulla cuccia da solo: se lo fa, usa il marcatore e premialo. Se le gira intorno senza salire, torna a premiarlo perché ci sta sopra.",
+      "text": {
+        "it": "Dopo più ripetizioni liberalo e guarda se torna sulla cuccia da solo: se lo fa, usa il marcatore e premialo. Se le gira intorno senza salire, torna a premiarlo perché ci sta sopra.",
+        "en": "After several repetitions, release them and see whether they go back to the bed on their own: if they do, mark and reward. If they circle it without getting on, go back to rewarding them for being on it."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 244
     },
     {
-      "text": "Quando segue con sicurezza il bocconcino lanciato, aggiungi il segnale: di' «vai a cuccia» e poi lancia. In seguito di' il segnale e lancia solo se esita un paio di secondi.",
+      "text": {
+        "it": "Quando segue con sicurezza il bocconcino lanciato, aggiungi il segnale: di' «vai a cuccia» e poi lancia. In seguito di' il segnale e lancia solo se esita un paio di secondi.",
+        "en": "Once they reliably follow the tossed treat, add the cue: say “go to your bed” and then toss. Later, say the cue and toss only if they hesitate for a couple of seconds."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 329
     },
     {
-      "text": "Quando va bene, guidalo a terra con il bocconcino prima di premiarlo. Poi resta accanto alla cuccia e aspetta che si sdrai da solo; posa il bocconcino a terra tra le sue zampe.",
+      "text": {
+        "it": "Quando va bene, guidalo a terra con il bocconcino prima di premiarlo. Poi resta accanto alla cuccia e aspetta che si sdrai da solo; posa il bocconcino a terra tra le sue zampe.",
+        "en": "When that goes well, lure them into a down with the treat before rewarding. Then stand next to the bed and wait for them to lie down on their own; place the treat down between their paws."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 394
     },
     {
-      "text": "Dopo alcune sessioni aggiungi distanza, distrazioni e durata, una alla volta: gira intorno al cane, poi fai movimenti più vivaci restando vicino, poi allontanati. Quando le combini, rendi ciascuna più facile.",
+      "text": {
+        "it": "Dopo alcune sessioni aggiungi distanza, distrazioni e durata, una alla volta: gira intorno al cane, poi fai movimenti più vivaci restando vicino, poi allontanati. Quando le combini, rendi ciascuna più facile.",
+        "en": "After a few sessions, add distance, distractions and duration, one at a time: walk around your dog, then make livelier movements while staying close, then move away. When you combine them, make each one easier."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 519
     },
     {
-      "text": "Se si alza, riportalo sulla cuccia con il bocconcino, aspetta che si sdrai o guidalo a terra, e rendi l'esercizio più facile.",
+      "text": {
+        "it": "Se si alza, riportalo sulla cuccia con il bocconcino, aspetta che si sdrai o guidalo a terra, e rendi l'esercizio più facile.",
+        "en": "If they get up, lure them back onto the bed with a treat, wait for them to lie down or lure them into a down, and make the exercise easier."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 613
     },
     {
-      "text": "All'inizio usa il marcatore mentre fai la distrazione, per esempio mentre posi del cibo a terra. Quando va bene ritardalo: prima alla fine della distrazione, poi dopo un paio di distrazioni.",
+      "text": {
+        "it": "All'inizio usa il marcatore mentre fai la distrazione, per esempio mentre posi del cibo a terra. Quando va bene ritardalo: prima alla fine della distrazione, poi dopo un paio di distrazioni.",
+        "en": "At first, mark while you are doing the distraction, for example while you put food on the floor. When that goes well, delay the marker: first to the end of the distraction, then after a couple of distractions."
+      },
       "videoId": "Z-kvwI_DmHU",
       "startSec": 635
     }
   ],
-  "criteria": "Il cane va sulla cuccia al segnale e resta sdraiato mentre ti muovi e ti allontani, attento a te ma senza agitarsi, finché non dici «libero».",
+  "criteria": {
+    "it": "Il cane va sulla cuccia al segnale e resta sdraiato mentre ti muovi e ti allontani, attento a te ma senza agitarsi, finché non dici «libero».",
+    "en": "Your dog goes to the bed on cue and stays lying down while you move around and walk away, attentive to you but not worked up, until you say “free”."
+  },
   "mistakes": [
-    "Aggiungere il segnale quando il cane non segue ancora il bocconcino lanciato sulla cuccia.",
-    "Dare il bocconcino dall'alto: il cane si allunga verso la mano invece di restare sdraiato rilassato.",
-    "Insistere se si alza tre volte in un minuto: il criterio è troppo alto. Chiedi meno, oppure usa un bocconcino meno gradito.",
-    "Sbagliare il valore del bocconcino: se è troppo gradito il cane continua a venire verso di te, se lo è troppo poco si distrae e si guarda intorno.",
-    "Premiarlo sempre appena sale sulla cuccia anche quando ha imparato: la volta che il bocconcino non arriva si innervosisce.",
-    "Lasciare una cuccia nuova nel recinto senza averci lavorato: il cucciolo può prenderla per un gioco e masticarla."
+    {
+      "it": "Aggiungere il segnale quando il cane non segue ancora il bocconcino lanciato sulla cuccia.",
+      "en": "Adding the cue when your dog is not yet following the treat tossed onto the bed."
+    },
+    {
+      "it": "Dare il bocconcino dall'alto: il cane si allunga verso la mano invece di restare sdraiato rilassato.",
+      "en": "Delivering the treat from above: your dog stretches up toward your hand instead of staying relaxed in the down."
+    },
+    {
+      "it": "Insistere se si alza tre volte in un minuto: il criterio è troppo alto. Chiedi meno, oppure usa un bocconcino meno gradito.",
+      "en": "Pushing on if they get up three times in a minute: the criteria are too high. Ask for less, or use a lower-value treat."
+    },
+    {
+      "it": "Sbagliare il valore del bocconcino: se è troppo gradito il cane continua a venire verso di te, se lo è troppo poco si distrae e si guarda intorno.",
+      "en": "Getting the value of the treat wrong: if it is too high your dog keeps coming toward you, if it is too low they get distracted and look around."
+    },
+    {
+      "it": "Premiarlo sempre appena sale sulla cuccia anche quando ha imparato: la volta che il bocconcino non arriva si innervosisce.",
+      "en": "Always rewarding as soon as they get on the bed even after they have learned it: the time the treat doesn't come, they get frustrated."
+    },
+    {
+      "it": "Lasciare una cuccia nuova nel recinto senza averci lavorato: il cucciolo può prenderla per un gioco e masticarla.",
+      "en": "Leaving a new bed in the pen without having trained with it: the puppy may take it for a toy and chew it."
+    }
   ],
-  "safetyNote": "Se il cucciolo mangia pezzi della cuccia, non lasciargliela nel recinto.",
+  "safetyNote": {
+    "it": "Se il cucciolo mangia pezzi della cuccia, non lasciargliela nel recinto.",
+    "en": "If your puppy eats pieces of the bed, don't leave it in the pen with them."
+  },
   "videos": [
     { "videoId": "Z-kvwI_DmHU" },
     {
       "videoId": "U2c5EkytNU0",
-      "label": "Versione del 2015 in sei passi, con il clicker: aggiunge l'invio a cuccia da punti diversi della stanza"
+      "label": {
+        "it": "Versione del 2015 in sei passi, con il clicker: aggiunge l'invio a cuccia da punti diversi della stanza",
+        "en": "2015 version in six steps, with the clicker: adds sending your dog to the bed from different spots in the room"
+      }
     }
   ]
 }

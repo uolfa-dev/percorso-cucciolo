@@ -1,9 +1,12 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { STORAGE_KEY, useAppStore } from './useAppStore.ts'
+import { pickLanguage, STORAGE_KEY, useAppStore } from './useAppStore.ts'
 
 const store = () => useAppStore.getState()
 
-beforeEach(() => store().resetData())
+beforeEach(() => {
+  store().resetData()
+  store().setLanguage('it')
+})
 
 describe('useAppStore', () => {
   it('una sessione su una lezione mai iniziata la porta in corso', () => {
@@ -48,15 +51,32 @@ describe('useAppStore', () => {
     expect(store().diary).toEqual([second])
   })
 
-  it('salva in localStorage solo i dati, con il numero di versione', () => {
+  it('salva in localStorage solo i dati e la lingua, con il numero di versione', () => {
     store().setDogName('Kiko')
     expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!)).toEqual({
-      state: { progress: {}, diary: [], settings: { dogName: 'Kiko' } },
-      version: 1,
+      state: { progress: {}, diary: [], settings: { dogName: 'Kiko' }, language: 'it' },
+      version: 2,
     })
   })
 
-  it('sostituisce e azzera tutti i dati', () => {
+  it('i dati salvati quando l\'app era solo in italiano restano in italiano', async () => {
+    store().setLanguage('en')
+    const saved = { progress: {}, diary: [], settings: { dogName: 'Kiko' } }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ state: saved, version: 1 }))
+    await useAppStore.persist.rehydrate()
+    expect(store()).toMatchObject({ ...saved, language: 'it' })
+    expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!)).toEqual({ state: { ...saved, language: 'it' }, version: 2 })
+  })
+
+  it('al riavvio ritrova la lingua scelta', async () => {
+    const saved = { progress: {}, diary: [], settings: { dogName: '' }, language: 'en' }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ state: saved, version: 2 }))
+    await useAppStore.persist.rehydrate()
+    expect(store().language).toBe('en')
+  })
+
+  it('sostituisce e azzera tutti i dati, senza toccare la lingua', () => {
+    store().setLanguage('en')
     store().replaceData({
       progress: { tappetino: { status: 'known', checkedSteps: [1] } },
       diary: [{ id: 'x', date: '2026-11-01', notes: 'importata', createdAt: '2026-11-01T10:00:00.000Z' }],
@@ -64,7 +84,20 @@ describe('useAppStore', () => {
     })
     expect(store().settings.dogName).toBe('Halo')
     expect(store().diary).toHaveLength(1)
+    expect(store().language).toBe('en')
     store().resetData()
-    expect(store()).toMatchObject({ progress: {}, diary: [], settings: { dogName: '' } })
+    expect(store()).toMatchObject({ progress: {}, diary: [], settings: { dogName: '' }, language: 'en' })
+  })
+})
+
+describe('pickLanguage', () => {
+  it.each([
+    [['it-IT', 'en-US'], 'it'],
+    [['en-GB', 'it'], 'en'],
+    [['de-DE', 'IT-ch', 'en'], 'it'],
+    [['fr-FR', 'de'], 'en'],
+    [[], 'en'],
+  ])('tra le lingue del browser %j sceglie %s', (preferred, expected) => {
+    expect(pickLanguage(preferred)).toBe(expected)
   })
 })

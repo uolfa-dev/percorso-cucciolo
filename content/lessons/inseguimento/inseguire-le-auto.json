@@ -1,62 +1,112 @@
 {
   "id": "inseguire-le-auto",
   "moduleId": "inseguimento",
-  "title": "Ignorare le auto in movimento",
-  "summary": "Come l'autrice lavora con i cani che vogliono radunare o inseguire le auto: l'auto deve annunciare qualcosa di calmo, mai qualcosa di eccitante, finché diventa parte dello sfondo. Lo stesso vale per bici, moto, skateboard e animali che corrono.",
-  "goal": "Il cane non fa più caso alle auto che passano: per lui sono come il vento tra gli alberi.",
+  "title": { "it": "Ignorare le auto in movimento", "en": "Ignoring moving cars" },
+  "summary": {
+    "it": "Come l'autrice lavora con i cani che vogliono radunare o inseguire le auto: l'auto deve annunciare qualcosa di calmo, mai qualcosa di eccitante, finché diventa parte dello sfondo. Lo stesso vale per bici, moto, skateboard e animali che corrono.",
+    "en": "How the author works with dogs who want to herd or chase cars: the car has to predict something calm, never something exciting, until it becomes part of the background. The same goes for bikes, motorcycles, skateboards and running animals."
+  },
+  "goal": {
+    "it": "Il cane non fa più caso alle auto che passano: per lui sono come il vento tra gli alberi.",
+    "en": "Your dog no longer pays attention to passing cars: to them they are like wind in the trees."
+  },
   "prerequisites": ["marcatore-calmo", "relax"],
   "equipment": [
-    "Bocconcini, dopo aver lavorato perché il cibo calmi il cane invece di eccitarlo",
-    "Un tappetino",
-    "Per i casi difficili: un aiutante con un'auto, una moto, una bici o uno skateboard"
+    {
+      "it": "Bocconcini, dopo aver lavorato perché il cibo calmi il cane invece di eccitarlo",
+      "en": "Treats, after working on making food calm your dog instead of exciting them"
+    },
+    { "it": "Un tappetino", "en": "A mat" },
+    {
+      "it": "Per i casi difficili: un aiutante con un'auto, una moto, una bici o uno skateboard",
+      "en": "For difficult cases: a helper with a car, a motorcycle, a bike or a skateboard"
+    }
   ],
   "steps": [
     {
-      "text": "Prima rendi il cibo calmante: finché un bocconcino lo eccita, non usarlo davanti alle auto. Con la sua border collie, da cucciola, l'autrice ha fatto tre giorni di cattura della calma in casa, a stomaco pieno, prima di cominciare.",
+      "text": {
+        "it": "Prima rendi il cibo calmante: finché un bocconcino lo eccita, non usarlo davanti alle auto. Con la sua border collie, da cucciola, l'autrice ha fatto tre giorni di cattura della calma in casa, a stomaco pieno, prima di cominciare.",
+        "en": "First make food calming: as long as a treat excites them, don't use it around cars. With her border collie as a puppy, the author did three days of capturing calmness at home, on a full stomach, before starting."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 501
     },
     {
-      "text": "Impara a leggere il cane. Se è rigido, si lancia, non riesce a distogliere lo sguardo né ad abbassare la testa per mangiare un bocconcino da terra, e non risponde a segnali e marcatori, è troppo eccitato: così il lavoro può peggiorare il problema. Puoi lavorare quando riesce a guardarsi intorno, a girarsi verso di te e ad annusare un bocconcino posato a terra.",
+      "text": {
+        "it": "Impara a leggere il cane. Se è rigido, si lancia, non riesce a distogliere lo sguardo né ad abbassare la testa per mangiare un bocconcino da terra, e non risponde a segnali e marcatori, è troppo eccitato: così il lavoro può peggiorare il problema. Puoi lavorare quando riesce a guardarsi intorno, a girarsi verso di te e ad annusare un bocconcino posato a terra.",
+        "en": "Learn to read your dog. If they are stiff, lunging, unable to look away or to lower their head to eat a treat off the ground, and not responding to cues and markers, they are too aroused: training in that state can make the problem worse. You can work when they are able to look around, turn toward you and sniff out a treat placed on the ground."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 406
     },
     {
-      "text": "Spezza lo stimolo perché sia meno eccitante. Se lo agita la singola auto su una strada di campagna, vai dove le auto scorrono in un flusso continuo e mettiti abbastanza lontano, per esempio in mezzo a un parco: lì fallo rilassare sul tappetino e prendere i bocconcini con calma.",
+      "text": {
+        "it": "Spezza lo stimolo perché sia meno eccitante. Se lo agita la singola auto su una strada di campagna, vai dove le auto scorrono in un flusso continuo e mettiti abbastanza lontano, per esempio in mezzo a un parco: lì fallo rilassare sul tappetino e prendere i bocconcini con calma.",
+        "en": "Break the trigger down so it is less exciting. If what sets them off is a single car on a country road, go where cars flow in a steady stream and settle far enough away, for example in the middle of a park: there, have them relax on the mat and take treats calmly."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 112
     },
     {
-      "text": "Nei casi difficili prepara una situazione in cui controlli tutto: chiedi a qualcuno che conosci di guidare l'auto, la moto, la bici o lo skateboard. Prima il mezzo è fermo e il cane impara a starci accanto tranquillo; poi si muove appena, e quel movimento deve annunciare calma e bocconcini mangiati con calma. Prosegui quando non fa più caso ai piccoli movimenti.",
+      "text": {
+        "it": "Nei casi difficili prepara una situazione in cui controlli tutto: chiedi a qualcuno che conosci di guidare l'auto, la moto, la bici o lo skateboard. Prima il mezzo è fermo e il cane impara a starci accanto tranquillo; poi si muove appena, e quel movimento deve annunciare calma e bocconcini mangiati con calma. Prosegui quando non fa più caso ai piccoli movimenti.",
+        "en": "In difficult cases, set up a situation where you control everything: ask someone you know to drive the car, motorcycle, bike or skateboard. First the vehicle is stationary and your dog learns to be calm next to it; then it barely moves, and that movement has to predict calmness and treats eaten calmly. Move on once they no longer pay attention to small movements."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 157
     },
     {
-      "text": "Con un cucciolo di razza da pastore gioca d'anticipo: le prime volte che nota auto, bici, skateboard o animali che corrono, di' il marcatore calmo e portagli lentamente un bocconcino in modo che si giri dall'altra parte. Premia il guardare senza fare nulla, fino a quando non guarda più.",
+      "text": {
+        "it": "Con un cucciolo di razza da pastore gioca d'anticipo: le prime volte che nota auto, bici, skateboard o animali che corrono, di' il marcatore calmo e portagli lentamente un bocconcino in modo che si giri dall'altra parte. Premia il guardare senza fare nulla, fino a quando non guarda più.",
+        "en": "With a herding breed puppy, get ahead of the problem: the first times they notice cars, bikes, skateboards or running animals, say the calm marker and slowly bring them a treat so that they turn the other way. Reward looking without doing anything, until they no longer look."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 291
     },
     {
-      "text": "Tra una sessione e l'altra evita il più possibile che veda auto e ripeta il comportamento. Se non puoi, per esempio perché abiti in un appartamento e deve uscire per i bisogni, fai di questo lavoro la tua priorità, così non torni indietro di continuo.",
+      "text": {
+        "it": "Tra una sessione e l'altra evita il più possibile che veda auto e ripeta il comportamento. Se non puoi, per esempio perché abiti in un appartamento e deve uscire per i bisogni, fai di questo lavoro la tua priorità, così non torni indietro di continuo.",
+        "en": "Between sessions, do your best to prevent them from seeing cars and rehearsing the behavior. If you can't, for example because you live in an apartment and they have to go out for potty breaks, make this training your priority, so you don't keep sliding back."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 247
     },
     {
-      "text": "Dagli qualcosa da radunare che puoi controllare tu, come un frisbee, ma in situazioni del tutto diverse, dove non ci sono auto. Davanti alle auto usa solo bocconcini portati lentamente, voce calma e, a volte, carezze e massaggi lenti.",
+      "text": {
+        "it": "Dagli qualcosa da radunare che puoi controllare tu, come un frisbee, ma in situazioni del tutto diverse, dove non ci sono auto. Davanti alle auto usa solo bocconcini portati lentamente, voce calma e, a volte, carezze e massaggi lenti.",
+        "en": "Give them something to herd that you can control, such as a frisbee, but in completely different situations, where there are no cars. Around cars, use only treats delivered slowly, a calm voice and, sometimes, slow petting and massage."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 345
     },
     {
-      "text": "Aumenta la difficoltà per gradi: il cibo calmante non può funzionare subito dove il cane è molto eccitato. Parti dalle situazioni facili e costruisci fino alle più difficili, come stare accanto a una strada a scorrimento veloce o veder passare una sola auto su una strada di campagna.",
+      "text": {
+        "it": "Aumenta la difficoltà per gradi: il cibo calmante non può funzionare subito dove il cane è molto eccitato. Parti dalle situazioni facili e costruisci fino alle più difficili, come stare accanto a una strada a scorrimento veloce o veder passare una sola auto su una strada di campagna.",
+        "en": "Increase the difficulty gradually: calming food can't work right away where your dog is highly aroused. Start with easy situations and build up to the hardest ones, such as standing next to a fast road or watching a single car go by on a country road."
+      },
       "videoId": "ByZxXel4PNw",
       "startSec": 567
     }
   ],
-  "criteria": "Il cane non guarda nemmeno le auto in movimento, anche accanto a una strada trafficata e anche quando passa un'auto sola.",
+  "criteria": {
+    "it": "Il cane non guarda nemmeno le auto in movimento, anche accanto a una strada trafficata e anche quando passa un'auto sola.",
+    "en": "Your dog doesn't even look at moving cars, even next to a busy road and even when a single car goes by."
+  },
   "mistakes": [
-    "Far seguire all'auto qualcosa di eccitante, come un gioco o del cibo che lo agita: l'auto finisce per annunciare eccitazione.",
-    "Punirlo: per l'autrice anche lo spavento e il dolore sono eventi eccitanti, e rendono più difficile insegnargli a non fare caso alle auto.",
-    "Giudicare dalla scena: i cani che fanno di più non sono sempre i più difficili. Conta quanto il cane è eccitato, e alcuni lo sono molto pur facendo poco."
+    {
+      "it": "Far seguire all'auto qualcosa di eccitante, come un gioco o del cibo che lo agita: l'auto finisce per annunciare eccitazione.",
+      "en": "Following the car with something exciting, such as a toy or food that winds them up: the car ends up predicting excitement."
+    },
+    {
+      "it": "Punirlo: per l'autrice anche lo spavento e il dolore sono eventi eccitanti, e rendono più difficile insegnargli a non fare caso alle auto.",
+      "en": "Punishing them: for the author, fright and pain are arousing events too, and they make it harder to teach your dog to pay no attention to cars."
+    },
+    {
+      "it": "Giudicare dalla scena: i cani che fanno di più non sono sempre i più difficili. Conta quanto il cane è eccitato, e alcuni lo sono molto pur facendo poco.",
+      "en": "Judging by the display: the dogs who do the most are not always the hardest cases. What matters is how aroused the dog is, and some are very aroused while doing very little."
+    }
   ],
-  "videos": [{ "videoId": "ByZxXel4PNw" }]
+  "videos": [
+    { "videoId": "ByZxXel4PNw" }
+  ]
 }

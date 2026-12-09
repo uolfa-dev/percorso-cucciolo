@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react'
 import { NavLink } from 'react-router-dom'
+import { useI18n } from '../i18n/useI18n.ts'
 import styles from './BottomNav.module.css'
 
-const items: { to: string; label: string; icon: ReactNode }[] = [
+const items: { to: string; key: 'today' | 'path' | 'diary' | 'settings'; icon: ReactNode }[] = [
   {
     to: '/',
-    label: 'Oggi',
+    key: 'today',
     icon: (
       <>
         <circle cx="12" cy="12" r="4" />
@@ -15,7 +16,7 @@ const items: { to: string; label: string; icon: ReactNode }[] = [
   },
   {
     to: '/percorso',
-    label: 'Percorso',
+    key: 'path',
     icon: (
       <>
         <circle cx="6" cy="19" r="2" />
@@ -26,7 +27,7 @@ const items: { to: string; label: string; icon: ReactNode }[] = [
   },
   {
     to: '/diario',
-    label: 'Diario',
+    key: 'diary',
     icon: (
       <>
         <rect x="5" y="3" width="14" height="18" rx="2" />
@@ -36,7 +37,7 @@ const items: { to: string; label: string; icon: ReactNode }[] = [
   },
   {
     to: '/impostazioni',
-    label: 'Impostazioni',
+    key: 'settings',
     icon: (
       <>
         <path d="M4 6h8M16 6h4M4 12h2M10 12h10M4 18h10M18 18h2" />
@@ -49,8 +50,9 @@ const items: { to: string; label: string; icon: ReactNode }[] = [
 ]
 
 export function BottomNav() {
+  const { t } = useI18n()
   return (
-    <nav className={styles.nav} aria-label="Sezioni">
+    <nav className={styles.nav} aria-label={t.nav.sections}>
       {items.map((item) => (
         <NavLink
           key={item.to}
@@ -61,7 +63,7 @@ export function BottomNav() {
           <svg className={styles.icon} viewBox="0 0 24 24" aria-hidden="true">
             {item.icon}
           </svg>
-          {item.label}
+          {t.nav[item.key]}
         </NavLink>
       ))}
     </nav>

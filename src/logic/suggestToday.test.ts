@@ -3,18 +3,20 @@ import type { DiaryEntry, Lesson, LessonStatus, Path } from '../content/schema.t
 import type { ProgressMap } from './progress.ts'
 import { suggestToday } from './suggestToday.ts'
 
+const both = (text: string) => ({ it: text, en: text })
+
 function lesson(id: string, prerequisites: string[] = []): Lesson {
   return {
     id,
     moduleId: 'calma',
-    title: id,
-    summary: 'Riassunto',
-    goal: 'Obiettivo',
+    title: both(id),
+    summary: both('Riassunto'),
+    goal: both('Obiettivo'),
     prerequisites,
     equipment: [],
     sessionMinutes: 5,
-    steps: [{ text: 'uno' }, { text: 'due' }, { text: 'tre' }],
-    criteria: 'Criterio',
+    steps: [{ text: both('uno') }, { text: both('due') }, { text: both('tre') }],
+    criteria: both('Criterio'),
     mistakes: [],
     videos: [{ videoId: 'aaaaaaaaaa1' }],
   }
@@ -22,9 +24,9 @@ function lesson(id: string, prerequisites: string[] = []): Lesson {
 
 const path: Path = {
   stages: [
-    { id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: ['a', 'b'] },
-    { id: 'extra', title: 'Extra', description: 'Tappa', kind: 'extra', lessonIds: ['x', 'y'] },
-    { id: 'due', title: 'Due', description: 'Tappa', kind: 'core', lessonIds: ['c', 'd', 'rimossa'] },
+    { id: 'uno', title: both('Uno'), description: both('Tappa'), kind: 'core', lessonIds: ['a', 'b'] },
+    { id: 'extra', title: both('Extra'), description: both('Tappa'), kind: 'extra', lessonIds: ['x', 'y'] },
+    { id: 'due', title: both('Due'), description: both('Tappa'), kind: 'core', lessonIds: ['c', 'd', 'rimossa'] },
   ],
 }
 

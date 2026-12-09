@@ -1,62 +1,106 @@
 {
   "id": "lascia-il-cibo-caduto",
   "moduleId": "calma",
-  "title": "Lascia il cibo caduto",
-  "summary": "Il cane impara a non andare su ciò che ti cade di mano, in cucina o dovunque, senza che tu dica nulla: a fargli da segnale è il cibo che cade. L'autrice lo chiama «lascia» di sicurezza.",
-  "goal": "Quando ti cade del cibo il cane non ci va e aspetta mentre lo raccogli, senza che tu gli dia alcun segnale.",
+  "title": { "it": "Lascia il cibo caduto", "en": "Leave dropped food" },
+  "summary": {
+    "it": "Il cane impara a non andare su ciò che ti cade di mano, in cucina o dovunque, senza che tu dica nulla: a fargli da segnale è il cibo che cade. L'autrice lo chiama «lascia» di sicurezza.",
+    "en": "Your dog learns not to go for things you drop, in the kitchen or anywhere else, without you saying anything: the falling food itself is the cue. The author calls it the safety “leave it”."
+  },
+  "goal": {
+    "it": "Quando ti cade del cibo il cane non ci va e aspetta mentre lo raccogli, senza che tu gli dia alcun segnale.",
+    "en": "When you drop food your dog doesn't go for it and waits while you pick it up, without you giving any cue."
+  },
   "prerequisites": ["lascia"],
   "equipment": [
-    "Cibo poco gradito da far cadere",
-    "Bocconcini più graditi, da usare come rinforzo",
-    "Clicker o una parola come marcatore",
-    "Guinzaglio e pettorina, per le prime sessioni se il cane va verso il cibo"
+    { "it": "Cibo poco gradito da far cadere", "en": "Low-value food to drop" },
+    { "it": "Bocconcini più graditi, da usare come rinforzo", "en": "Higher-value treats, to use as the reinforcer" },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" },
+    {
+      "it": "Guinzaglio e pettorina, per le prime sessioni se il cane va verso il cibo",
+      "en": "Leash and harness, for the first sessions if your dog goes for the food"
+    }
   ],
   "steps": [
     {
-      "text": "Parti dalle basi del «lascia»: usa il marcatore quando il cane si scosta dal cibo che tieni in mano, poi quando sta lontano dal cibo posato a terra sotto la tua mano.",
+      "text": {
+        "it": "Parti dalle basi del «lascia»: usa il marcatore quando il cane si scosta dal cibo che tieni in mano, poi quando sta lontano dal cibo posato a terra sotto la tua mano.",
+        "en": "Start from the basics of “leave it”: mark when your dog backs off from the food you hold in your hand, then when they stay away from food placed on the floor under your hand."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 10
     },
     {
-      "text": "Fai cadere da poca altezza un pezzetto di cibo poco gradito: usa il marcatore mentre lo lasci cadere e dai al cane un bocconcino più gradito di quello a terra.",
+      "text": {
+        "it": "Fai cadere da poca altezza un pezzetto di cibo poco gradito: usa il marcatore mentre lo lasci cadere e dai al cane un bocconcino più gradito di quello a terra.",
+        "en": "Drop a small piece of low-value food from a low height: mark as you let it fall and give your dog a treat of higher value than the one on the floor."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 31
     },
     {
-      "text": "Se il cane va verso il cibo caduto, puoi trattenerlo con la mano che tiene i bocconcini, ma solo se il contatto non lo intimidisce. Altrimenti copri il cibo con la mano, oppure nelle prime sessioni tienilo con guinzaglio e pettorina in modo che non ci arrivi; togli il guinzaglio quando ci riesce.",
+      "text": {
+        "it": "Se il cane va verso il cibo caduto, puoi trattenerlo con la mano che tiene i bocconcini, ma solo se il contatto non lo intimidisce. Altrimenti copri il cibo con la mano, oppure nelle prime sessioni tienilo con guinzaglio e pettorina in modo che non ci arrivi; togli il guinzaglio quando ci riesce.",
+        "en": "If your dog goes for the dropped food, you can hold them back with the hand that holds the treats, but only if being touched doesn't intimidate them. Otherwise cover the food with your hand, or in the first sessions keep them on leash and harness so they can't reach it; take the leash off once they succeed."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 43
     },
     {
-      "text": "Alza il criterio: fai cadere il cibo da più in alto e comincia a usare tipi di cibo diversi.",
+      "text": {
+        "it": "Alza il criterio: fai cadere il cibo da più in alto e comincia a usare tipi di cibo diversi.",
+        "en": "Raise criteria: drop the food from higher up and start using different kinds of food."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 74
     },
     {
-      "text": "Se il cane non ci riesce, torna indietro di un passo: fai cadere il cibo più gradito da più in basso. Se fatica molto, chiedi a un'altra persona di far cadere il cibo mentre tu lavori con lui a distanza.",
+      "text": {
+        "it": "Se il cane non ci riesce, torna indietro di un passo: fai cadere il cibo più gradito da più in basso. Se fatica molto, chiedi a un'altra persona di far cadere il cibo mentre tu lavori con lui a distanza.",
+        "en": "If your dog can't do it, go back a step: drop the higher-value food from lower down. If they really struggle, ask another person to drop the food while you work with your dog at a distance."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 85
     },
     {
-      "text": "Non dire «lascia»: deve essere un comportamento spontaneo, e il segnale per il cane è il cibo che cade a terra.",
+      "text": {
+        "it": "Non dire «lascia»: deve essere un comportamento spontaneo, e il segnale per il cane è il cibo che cade a terra.",
+        "en": "Don't say “leave it”: it has to be a default behavior, and the cue for your dog is the food falling to the floor."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 95
     },
     {
-      "text": "Quando comincia a padroneggiare l'esercizio, ritarda il marcatore: usalo dopo che il cibo è caduto, oppure mentre lo raccogli.",
+      "text": {
+        "it": "Quando comincia a padroneggiare l'esercizio, ritarda il marcatore: usalo dopo che il cibo è caduto, oppure mentre lo raccogli.",
+        "en": "When they start to master the exercise, delay the marker: use it after the food has landed, or while you pick it up."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 105
     },
     {
-      "text": "Arriva al risultato finale: fai cadere il cibo, raccoglilo, di' al cane che è stato bravo e poi vai a prendergli un bocconcino, per esempio dal frigo.",
+      "text": {
+        "it": "Arriva al risultato finale: fai cadere il cibo, raccoglilo, di' al cane che è stato bravo e poi vai a prendergli un bocconcino, per esempio dal frigo.",
+        "en": "Work up to the end result: drop the food, pick it up, tell your dog they did well and then go get them a treat, for example from the fridge."
+      },
       "videoId": "VWdU5Hgdtmc",
       "startSec": 117
     }
   ],
-  "criteria": "Il cane non va verso il cibo che ti cade, anche dall'alto e anche con cibi diversi, senza che tu dica nulla: lo raccogli, lo lodi e solo dopo vai a prendergli un bocconcino.",
+  "criteria": {
+    "it": "Il cane non va verso il cibo che ti cade, anche dall'alto e anche con cibi diversi, senza che tu dica nulla: lo raccogli, lo lodi e solo dopo vai a prendergli un bocconcino.",
+    "en": "Your dog doesn't go for food you drop, even from high up and even with different foods, without you saying anything: you pick it up, praise them and only then go get them a treat."
+  },
   "mistakes": [
-    "Lanciargli bocconcini come premio senza un segnale di rilascio come «prendi»: se vuoi che non vada mai sul cibo caduto, senza quel segnale puoi rovinare il lascia spontaneo. L'autrice nota però che la maggior parte dei cani capisce la differenza dalla situazione."
+    {
+      "it": "Lanciargli bocconcini come premio senza un segnale di rilascio come «prendi»: se vuoi che non vada mai sul cibo caduto, senza quel segnale puoi rovinare il lascia spontaneo. L'autrice nota però che la maggior parte dei cani capisce la differenza dalla situazione.",
+      "en": "Tossing treats as rewards without a release cue such as “get it”: if you want your dog never to go for dropped food, without that cue you can ruin the default leave it. The author notes, however, that most dogs can tell the difference from the situation."
+    }
   ],
-  "safetyNote": "Non fare questo esercizio con cibo che il cane non può mangiare: può succedere che riesca a prenderlo. Le pillole che l'autrice fa cadere all'inizio del video sono le vitamine del suo cane.",
-  "videos": [{ "videoId": "VWdU5Hgdtmc" }]
+  "safetyNote": {
+    "it": "Non fare questo esercizio con cibo che il cane non può mangiare: può succedere che riesca a prenderlo. Le pillole che l'autrice fa cadere all'inizio del video sono le vitamine del suo cane.",
+    "en": "Don't do this exercise with food your dog must not eat: they may manage to grab it. The pills the author drops at the beginning of the video are her dog's vitamins."
+  },
+  "videos": [
+    { "videoId": "VWdU5Hgdtmc" }
+  ]
 }

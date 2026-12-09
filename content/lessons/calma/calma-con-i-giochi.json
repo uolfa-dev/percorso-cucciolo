@@ -1,42 +1,88 @@
 {
   "id": "calma-con-i-giochi",
   "moduleId": "calma",
-  "title": "Calma con i giochi",
-  "summary": "Per il cane che chiede di giocare in continuazione e non si riposa abbastanza: il gioco comincia quando è calmo e non ci sta pensando, invece che quando insiste. Non si tratta di farlo giocare meno, ma di legare il gioco alla calma.",
-  "goal": "Il cane smette di assillarti per giocare e riceve il gioco con calma.",
+  "title": { "it": "Calma con i giochi", "en": "Calm around toys" },
+  "summary": {
+    "it": "Per il cane che chiede di giocare in continuazione e non si riposa abbastanza: il gioco comincia quando è calmo e non ci sta pensando, invece che quando insiste. Non si tratta di farlo giocare meno, ma di legare il gioco alla calma.",
+    "en": "For the dog who keeps asking to play and doesn't rest enough: play starts when they are calm and not thinking about it, rather than when they insist. The point is not to make them play less, but to tie play to calmness."
+  },
+  "goal": {
+    "it": "Il cane smette di assillarti per giocare e riceve il gioco con calma.",
+    "en": "Your dog stops pestering you to play and receives the toy calmly."
+  },
   "prerequisites": ["marcatore-calmo"],
-  "equipment": ["Il gioco preferito del cane, per esempio un frisbee", "Due giochi poco graditi"],
+  "equipment": [
+    {
+      "it": "Il gioco preferito del cane, per esempio un frisbee",
+      "en": "Your dog's favorite toy, for example a frisbee"
+    },
+    { "it": "Due giochi poco graditi", "en": "Two low-value toys" }
+  ],
   "steps": [
     {
-      "text": "In casa aspetta un momento in cui il cane è rilassato e non sta pensando a giocare, e proponigli tu il gioco: chiedigli se vuole giocare e vai a prendere il frisbee dal cassetto.",
+      "text": {
+        "it": "In casa aspetta un momento in cui il cane è rilassato e non sta pensando a giocare, e proponigli tu il gioco: chiedigli se vuole giocare e vai a prendere il frisbee dal cassetto.",
+        "en": "At home, wait for a moment when your dog is relaxed and not thinking about playing, and be the one to suggest the game: ask if they want to play and go get the frisbee from the drawer."
+      },
       "videoId": "zWZn--78JDM",
       "startSec": 86
     },
     {
-      "text": "Fallo anche in altri momenti tranquilli della giornata, per esempio quando rientra con passo calmo dopo i bisogni: proponi il gioco senza usare una voce eccitante, oppure tira fuori il frisbee dalla tasca all'improvviso.",
+      "text": {
+        "it": "Fallo anche in altri momenti tranquilli della giornata, per esempio quando rientra con passo calmo dopo i bisogni: proponi il gioco senza usare una voce eccitante, oppure tira fuori il frisbee dalla tasca all'improvviso.",
+        "en": "Do it at other quiet moments of the day too, for example when they walk back in calmly after a potty break: suggest the game without using an exciting voice, or suddenly pull the frisbee out of your pocket."
+      },
       "videoId": "zWZn--78JDM",
       "startSec": 120
     },
     {
-      "text": "Insegnagli a ricevere il gioco con calma: tieni un gioco poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando ti guarda negli occhi, di' il marcatore calmo e portagliene lentamente uno.",
+      "text": {
+        "it": "Insegnagli a ricevere il gioco con calma: tieni un gioco poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando ti guarda negli occhi, di' il marcatore calmo e portagliene lentamente uno.",
+        "en": "Teach them to receive the toy calmly: hold a low-value toy in each hand, with your arms out to the sides. When they look you in the eyes, say the calm marker and slowly bring them one."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 153
     },
     {
-      "text": "Se i giochi lo eccitano, limitati a dargli il gioco, senza fare tira e molla.",
+      "text": {
+        "it": "Se i giochi lo eccitano, limitati a dargli il gioco, senza fare tira e molla.",
+        "en": "If toys excite them, just hand over the toy, without playing tug."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 184
     }
   ],
-  "criteria": "Il cane non ti assilla più per giocare e si riposa durante la giornata; quando gli porti il gioco lo aspetta con calma.",
+  "criteria": {
+    "it": "Il cane non ti assilla più per giocare e si riposa durante la giornata; quando gli porti il gioco lo aspetta con calma.",
+    "en": "Your dog no longer pesters you to play and rests during the day; when you bring them the toy they wait for it calmly."
+  },
   "mistakes": [
-    "Giocare ogni volta che te lo chiede, se è un cane portato a fissarsi: può arrivare a voler giocare sempre e ad agitarsi quando non puoi. Con un cane tranquillo, che lo chiede di rado, non è un problema.",
-    "Ignorarlo quando è calmo e dargli retta quando insiste, agitato: così il gioco finisce per dipendere dall'eccitazione.",
-    "Ridurre di colpo movimento e gioco: lo scopo non è farlo giocare meno, ma far dipendere il gioco dalla calma.",
-    "Usare il marcatore calmo con i giochi troppo presto: se i giochi lo eccitano, l'autrice consiglia prima almeno 12 sessioni con il cibo."
+    {
+      "it": "Giocare ogni volta che te lo chiede, se è un cane portato a fissarsi: può arrivare a voler giocare sempre e ad agitarsi quando non puoi. Con un cane tranquillo, che lo chiede di rado, non è un problema.",
+      "en": "Playing every time they ask, if your dog tends to get obsessive: they may end up wanting to play all the time and getting worked up when you can't. With a mellow dog who rarely asks, it is not a problem."
+    },
+    {
+      "it": "Ignorarlo quando è calmo e dargli retta quando insiste, agitato: così il gioco finisce per dipendere dall'eccitazione.",
+      "en": "Ignoring them when they are calm and giving in when they insist, all worked up: that way play ends up depending on excitement."
+    },
+    {
+      "it": "Ridurre di colpo movimento e gioco: lo scopo non è farlo giocare meno, ma far dipendere il gioco dalla calma.",
+      "en": "Suddenly cutting down on exercise and play: the aim is not to make them play less, but to make play depend on calmness."
+    },
+    {
+      "it": "Usare il marcatore calmo con i giochi troppo presto: se i giochi lo eccitano, l'autrice consiglia prima almeno 12 sessioni con il cibo.",
+      "en": "Using the calm marker with toys too soon: if toys excite your dog, the author recommends at least 12 sessions with food first."
+    }
   ],
   "videos": [
     { "videoId": "zWZn--78JDM" },
-    { "videoId": "zmEzQpyJosY", "startSec": 153, "label": "Dalla raccolta del 2021: il marcatore calmo usato con i giochi" }
+    {
+      "videoId": "zmEzQpyJosY",
+      "startSec": 153,
+      "label": {
+        "it": "Dalla raccolta del 2021: il marcatore calmo usato con i giochi",
+        "en": "From the 2021 compilation: the calm marker used with toys"
+      }
+    }
   ]
 }

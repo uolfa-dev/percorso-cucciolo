@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { lessonsById, path } from '../content/index.ts'
 import type { DiaryEntry } from '../content/schema.ts'
+import { useI18n } from '../i18n/useI18n.ts'
 import { toLocalIsoDate } from '../logic/format.ts'
 import { useAppStore, type EntryInput } from '../store/useAppStore.ts'
 import ui from '../ui.module.css'
@@ -16,6 +17,7 @@ type Props = {
 const RATINGS = [1, 2, 3, 4, 5]
 
 export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props) {
+  const { language, t } = useI18n()
   const dialogRef = useRef<HTMLDialogElement>(null)
   const addEntry = useAppStore((state) => state.addEntry)
   const updateEntry = useAppStore((state) => state.updateEntry)
@@ -46,26 +48,26 @@ export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props)
     <dialog ref={dialogRef} className={styles.dialog} onClose={onClose} aria-labelledby="entry-dialog-title">
       <form className={styles.form} onSubmit={handleSubmit}>
         <h2 id="entry-dialog-title" className={ui.sectionTitle}>
-          {entry ? 'Modifica voce' : 'Registra sessione'}
+          {entry ? t.entry.edit : t.logSession}
         </h2>
 
         <label className={ui.field}>
-          Data
+          {t.entry.date}
           <input className={ui.input} type="date" required value={date} onChange={(e) => setDate(e.target.value)} />
         </label>
 
         <label className={ui.field}>
-          Lezione
+          {t.entry.lesson}
           <select className={ui.input} value={lessonId} onChange={(e) => setLessonId(e.target.value)}>
-            <option value="">Nessuna (nota libera)</option>
-            {lessonId && !lessonsById.has(lessonId) && <option value={lessonId}>Lezione non più disponibile</option>}
+            <option value="">{t.entry.none}</option>
+            {lessonId && !lessonsById.has(lessonId) && <option value={lessonId}>{t.lessonUnavailable}</option>}
             {path.stages
               .filter((stage) => stage.lessonIds.length > 0)
               .map((stage) => (
-                <optgroup key={stage.id} label={stage.title}>
+                <optgroup key={stage.id} label={stage.title[language]}>
                   {stage.lessonIds.map((id) => (
                     <option key={id} value={id}>
-                      {lessonsById.get(id)?.title}
+                      {lessonsById.get(id)?.title[language]}
                     </option>
                   ))}
                 </optgroup>
@@ -74,7 +76,7 @@ export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props)
         </label>
 
         <label className={ui.field}>
-          Minuti
+          {t.entry.minutes}
           <input
             className={ui.input}
             type="number"
@@ -88,7 +90,7 @@ export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props)
         </label>
 
         <fieldset className={ui.field}>
-          <legend>Com'è andata?</legend>
+          <legend>{t.entry.rating}</legend>
           <div className={styles.ratings}>
             {RATINGS.map((value) => (
               <label key={value} className={styles.rating}>
@@ -105,11 +107,11 @@ export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props)
               </label>
             ))}
           </div>
-          <span className={ui.muted}>1 = faticosa, 5 = benissimo</span>
+          <span className={ui.muted}>{t.entry.ratingHint}</span>
         </fieldset>
 
         <label className={ui.field}>
-          Note
+          {t.entry.notes}
           <textarea
             className={ui.input}
             rows={4}
@@ -121,10 +123,10 @@ export function EntryDialog({ entry, lessonId: presetLessonId, onClose }: Props)
 
         <div className={styles.actions}>
           <button type="button" className={ui.button} onClick={onClose}>
-            Annulla
+            {t.entry.cancel}
           </button>
           <button type="submit" className={ui.buttonPrimary}>
-            Salva
+            {t.entry.save}
           </button>
         </div>
       </form>

@@ -49,7 +49,13 @@ describe('lastPracticed', () => {
 
 describe('stageStats', () => {
   it('conta come fatte le lezioni acquisite o già note', () => {
-    const stage = { id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core' as const, lessonIds: ['a', 'b', 'c', 'd'] }
+    const stage = {
+      id: 'uno',
+      title: { it: 'Uno', en: 'One' },
+      description: { it: 'Tappa', en: 'Stage' },
+      kind: 'core' as const,
+      lessonIds: ['a', 'b', 'c', 'd'],
+    }
     const progress = {
       a: { status: 'mastered' as const, checkedSteps: [] },
       b: { status: 'known' as const, checkedSteps: [] },

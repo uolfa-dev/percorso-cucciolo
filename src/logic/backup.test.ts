@@ -31,7 +31,7 @@ describe('backup', () => {
   })
 
   it('rifiuta un file che non è JSON', () => {
-    expect(parseBackup('non è json')).toEqual({ ok: false, error: 'Il file non è un JSON valido.' })
+    expect(parseBackup('non è json')).toEqual({ ok: false, details: null })
   })
 
   it.each([
@@ -44,6 +44,6 @@ describe('backup', () => {
     ['id lezione non valido', { progress: { 'Non Valido': { status: 'todo', checkedSteps: [] } } }],
   ])('rifiuta un backup con %s', (_label, change) => {
     const result = parseBackup(JSON.stringify({ ...createBackup(data), ...change }))
-    expect(result.ok).toBe(false)
+    expect(result).toEqual({ ok: false, details: expect.any(String) })
   })
 })

@@ -1,72 +1,138 @@
 {
   "id": "gioco-del-resta",
   "moduleId": "calma",
-  "title": "Giochi per il resta",
-  "summary": "Due giochi per il cane che durante il resta si alza o prova altri comportamenti perché non ha capito che deve aspettare il segnale di rilascio. Nel primo aspetta di essere liberato verso un piattino di bocconcini, nel secondo resta fermo mentre gli giri attorno.",
-  "goal": "Il cane mantiene la posizione mentre posi del cibo a terra e mentre gli cammini attorno, e si alza solo quando lo liberi.",
+  "title": { "it": "Giochi per il resta", "en": "Stay games" },
+  "summary": {
+    "it": "Due giochi per il cane che durante il resta si alza o prova altri comportamenti perché non ha capito che deve aspettare il segnale di rilascio. Nel primo aspetta di essere liberato verso un piattino di bocconcini, nel secondo resta fermo mentre gli giri attorno.",
+    "en": "Two games for the dog who gets up or tries other behaviors during a stay because they haven't understood that they have to wait for the release cue. In the first they wait to be released to a little dish of treats, in the second they stay still while you walk around them."
+  },
+  "goal": {
+    "it": "Il cane mantiene la posizione mentre posi del cibo a terra e mentre gli cammini attorno, e si alza solo quando lo liberi.",
+    "en": "Your dog holds the position while you put food on the floor and while you walk around them, and gets up only when you release them."
+  },
   "prerequisites": ["resta"],
   "equipment": [
-    "Bocconcini; se il cibo a terra lo eccita troppo, metti lì quelli poco graditi e premia l'attesa con quelli molto graditi",
-    "Un piattino, una ciotola o un piccolo target su cui posare i bocconcini",
-    "Clicker o una parola come marcatore"
+    {
+      "it": "Bocconcini; se il cibo a terra lo eccita troppo, metti lì quelli poco graditi e premia l'attesa con quelli molto graditi",
+      "en": "Treats; if food on the floor excites them too much, put low-value ones there and reward the waiting with high-value ones"
+    },
+    {
+      "it": "Un piattino, una ciotola o un piccolo target su cui posare i bocconcini",
+      "en": "A little dish, a bowl or a small target to put the treats on"
+    },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" }
   ],
   "steps": [
     {
-      "text": "Chiedi al cane di mettersi in posizione. Comincia dal terra, che è più facile da mantenere.",
+      "text": {
+        "it": "Chiedi al cane di mettersi in posizione. Comincia dal terra, che è più facile da mantenere.",
+        "en": "Ask your dog to get into position. Start with the down, which is easier to hold."
+      },
       "videoId": "0hcRZEYSARs",
       "startSec": 65
     },
     {
-      "text": "Mentre abbassi il piattino con i bocconcini verso il pavimento, usa il marcatore e premia il cane perché resta in posizione. Se conosce «lascia», puoi dirlo mentre posi il piattino.",
+      "text": {
+        "it": "Mentre abbassi il piattino con i bocconcini verso il pavimento, usa il marcatore e premia il cane perché resta in posizione. Se conosce «lascia», puoi dirlo mentre posi il piattino.",
+        "en": "As you lower the dish of treats toward the floor, mark and reward your dog for staying in position. If they know “leave it”, you can say it as you set the dish down."
+      },
       "videoId": "0hcRZEYSARs",
       "startSec": 132
     },
     {
-      "text": "Se si alza per andare al cibo, raccogli i bocconcini, guidalo di nuovo in posizione e lavora solo sul movimento del piattino verso terra.",
+      "text": {
+        "it": "Se si alza per andare al cibo, raccogli i bocconcini, guidalo di nuovo in posizione e lavora solo sul movimento del piattino verso terra.",
+        "en": "If they get up to go for the food, pick up the treats, lure them back into position and work only on the movement of the dish toward the floor."
+      },
       "videoId": "0hcRZEYSARs",
       "startSec": 155
     },
     {
-      "text": "Liberalo perché vada a mangiare: di' «prendi», oppure «libero», e indica i bocconcini. Se esita ad alzarsi, schiocca le labbra, battiti la mano sulla gamba o muovi il piattino.",
+      "text": {
+        "it": "Liberalo perché vada a mangiare: di' «prendi», oppure «libero», e indica i bocconcini. Se esita ad alzarsi, schiocca le labbra, battiti la mano sulla gamba o muovi il piattino.",
+        "en": "Release them to go and eat: say “get it”, or “free”, and point to the treats. If they hesitate to get up, make kissy noises, pat your leg or move the dish."
+      },
       "videoId": "0hcRZEYSARs",
       "startSec": 98
     },
     {
-      "text": "Quando riesce da terra, ripeti il gioco da seduto e in piedi. Poi esercitati nello stesso posto senza il piattino.",
+      "text": {
+        "it": "Quando riesce da terra, ripeti il gioco da seduto e in piedi. Poi esercitati nello stesso posto senza il piattino.",
+        "en": "Once they succeed from the down, repeat the game from the sit and the stand. Then practice in the same place without the dish."
+      },
       "videoId": "0hcRZEYSARs",
       "startSec": 166
     },
     {
-      "text": "Secondo gioco: chiedigli «seduto» e fai un passo alla volta attorno a lui, con marcatore e bocconcino a ogni passo. Tieni la mano davanti al suo muso, così non ha motivo di girarsi.",
+      "text": {
+        "it": "Secondo gioco: chiedigli «seduto» e fai un passo alla volta attorno a lui, con marcatore e bocconcino a ogni passo. Tieni la mano davanti al suo muso, così non ha motivo di girarsi.",
+        "en": "Second game: ask for a “sit” and take one step at a time around them, with a marker and a treat at each step. Keep your hand in front of their nose, so they have no reason to turn around."
+      },
       "videoId": "BIhJj8YvG7A",
       "startSec": 20
     },
     {
-      "text": "Quando riesci a fare il giro completo con la mano davanti a lui, dagli sempre meno bocconcini lungo il percorso.",
+      "text": {
+        "it": "Quando riesci a fare il giro completo con la mano davanti a lui, dagli sempre meno bocconcini lungo il percorso.",
+        "en": "Once you can go all the way around with your hand in front of them, give fewer and fewer treats along the way."
+      },
       "videoId": "BIhJj8YvG7A",
       "startSec": 63
     },
     {
-      "text": "Togli la mano da davanti al muso: quando arrivi dietro di lui allunga il braccio e posa i bocconcini tra le sue zampe, perché si aspetti che il cibo arrivi da lui e non si alzi per prenderlo.",
+      "text": {
+        "it": "Togli la mano da davanti al muso: quando arrivi dietro di lui allunga il braccio e posa i bocconcini tra le sue zampe, perché si aspetti che il cibo arrivi da lui e non si alzi per prenderlo.",
+        "en": "Take your hand away from their nose: when you get behind them, reach over and place the treats between their paws, so they expect the food to come to them and don't get up to take it."
+      },
       "videoId": "BIhJj8YvG7A",
       "startSec": 90
     }
   ],
-  "criteria": "Il cane aspetta in posizione il segnale di rilascio anche senza il piattino, e resta fermo mentre fai un giro completo attorno a lui.",
+  "criteria": {
+    "it": "Il cane aspetta in posizione il segnale di rilascio anche senza il piattino, e resta fermo mentre fai un giro completo attorno a lui.",
+    "en": "Your dog waits in position for the release cue even without the dish, and stays still while you walk a full circle around them."
+  },
   "mistakes": [
-    "Fare il gioco del piattino con la cena del cane: può portarlo a mangiare più in fretta del solito.",
-    "Insistere a lungo con il cibo a terra: il gioco serve solo a far capire al cane che la posizione finisce al segnale. Capito questo, la durata si aggiunge senza la tentazione davanti, che per lui è molto più facile.",
-    "Posare il cibo e premiarlo solo quando si alza per prenderlo: l'attesa lo eccita troppo. Il gioco funziona perché riceve molti rinforzi mentre aspetta.",
-    "Girargli attorno senza preparazione: quasi tutti i cani si alzano per vedere dove sei finito.",
-    "Dire «no» quando si alza: guidalo di nuovo in posizione senza premiarlo subito, rendi il passo più facile e premia quello.",
-    "Passare subito dietro a un cane timido o a disagio quando ha qualcuno alle spalle: comincia con qualche passo di lato, da una parte e dall'altra."
+    {
+      "it": "Fare il gioco del piattino con la cena del cane: può portarlo a mangiare più in fretta del solito.",
+      "en": "Playing the dish game with your dog's dinner: it can make them eat faster than usual."
+    },
+    {
+      "it": "Insistere a lungo con il cibo a terra: il gioco serve solo a far capire al cane che la posizione finisce al segnale. Capito questo, la durata si aggiunge senza la tentazione davanti, che per lui è molto più facile.",
+      "en": "Sticking with food on the floor for a long time: the game is only there to help your dog understand that the position ends on the cue. Once they get that, duration is added without the temptation in front of them, which is much easier for them."
+    },
+    {
+      "it": "Posare il cibo e premiarlo solo quando si alza per prenderlo: l'attesa lo eccita troppo. Il gioco funziona perché riceve molti rinforzi mentre aspetta.",
+      "en": "Putting the food down and rewarding only when they get up to take it: the waiting gets them over-excited. The game works because they get lots of reinforcement while they wait."
+    },
+    {
+      "it": "Girargli attorno senza preparazione: quasi tutti i cani si alzano per vedere dove sei finito.",
+      "en": "Walking around them without preparation: almost all dogs get up to see where you went."
+    },
+    {
+      "it": "Dire «no» quando si alza: guidalo di nuovo in posizione senza premiarlo subito, rendi il passo più facile e premia quello.",
+      "en": "Saying “no” when they get up: lure them back into position without rewarding right away, make the step easier and reward that."
+    },
+    {
+      "it": "Passare subito dietro a un cane timido o a disagio quando ha qualcuno alle spalle: comincia con qualche passo di lato, da una parte e dall'altra.",
+      "en": "Going straight behind a dog who is shy or uneasy with someone behind them: start with a few steps to the side, one way and then the other."
+    }
   ],
   "videos": [
     { "videoId": "0hcRZEYSARs" },
-    { "videoId": "BIhJj8YvG7A", "label": "Il secondo gioco: girare attorno al cane mentre resta fermo" },
+    {
+      "videoId": "BIhJj8YvG7A",
+      "label": {
+        "it": "Il secondo gioco: girare attorno al cane mentre resta fermo",
+        "en": "The second game: walking around your dog while they stay still"
+      }
+    },
     {
       "videoId": "O8qrhpadPrc",
-      "label": "Il gioco del piattino in tempo reale con un cane di 6 mesi, dal terra alla posizione in piedi"
+      "label": {
+        "it": "Il gioco del piattino in tempo reale con un cane di 6 mesi, dal terra alla posizione in piedi",
+        "en": "The dish game in real time with a 6-month-old dog, from the down to the stand"
+      }
     }
   ]
 }

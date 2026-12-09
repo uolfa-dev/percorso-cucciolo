@@ -1,4 +1,5 @@
 import { VIDEO_ID_RE } from '../content/schema.ts'
+import { useI18n } from '../i18n/useI18n.ts'
 import styles from './VideoEmbed.module.css'
 
 export function watchUrl(videoId: string, startSec = 0): string {
@@ -13,6 +14,7 @@ type Props = {
 }
 
 export function VideoEmbed({ videoId, title, startSec = 0, autoplay = false }: Props) {
+  const { t } = useI18n()
   if (!VIDEO_ID_RE.test(videoId)) return null
   const params = new URLSearchParams({ start: String(startSec), rel: '0' })
   if (autoplay) params.set('autoplay', '1')
@@ -31,7 +33,7 @@ export function VideoEmbed({ videoId, title, startSec = 0, autoplay = false }: P
         allowFullScreen
       />
       <a href={watchUrl(videoId, startSec)} target="_blank" rel="noopener noreferrer">
-        Apri su YouTube
+        {t.openOnYouTube}
       </a>
     </div>
   )

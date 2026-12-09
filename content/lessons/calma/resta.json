@@ -1,87 +1,156 @@
 {
   "id": "resta",
   "moduleId": "calma",
-  "title": "Resta",
-  "summary": "Il cane impara a mettersi in posizione seguendo la mano e a rimanerci anche quando il bocconcino si allontana. È la base su cui poi si aggiungono durata, distanza e distrazioni.",
-  "goal": "Il cane resta seduto, a terra o in piedi mentre la tua mano si allontana, e si alza quando sente il segnale di rilascio.",
+  "title": { "it": "Resta", "en": "Stay" },
+  "summary": {
+    "it": "Il cane impara a mettersi in posizione seguendo la mano e a rimanerci anche quando il bocconcino si allontana. È la base su cui poi si aggiungono durata, distanza e distrazioni.",
+    "en": "Your dog learns to get into position by following your hand and to stay there even when the treat moves away. It is the foundation on which duration, distance and distractions are added later."
+  },
+  "goal": {
+    "it": "Il cane resta seduto, a terra o in piedi mentre la tua mano si allontana, e si alza quando sente il segnale di rilascio.",
+    "en": "Your dog stays in a sit, down or stand while your hand moves away, and gets up when they hear the release cue."
+  },
   "prerequisites": [],
   "equipment": [
-    "Bocconcini da far mordicchiare un po' alla volta, per esempio pollo",
-    "Clicker o una parola come marcatore",
-    "Una superficie che non scivola: tappeto, erba o un tappetino; all'inizio anche una cuccia morbida"
+    {
+      "it": "Bocconcini da far mordicchiare un po' alla volta, per esempio pollo",
+      "en": "Treats your dog can nibble a little at a time, such as chicken"
+    },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" },
+    {
+      "it": "Una superficie che non scivola: tappeto, erba o un tappetino; all'inizio anche una cuccia morbida",
+      "en": "A non-slip surface: carpet, grass or a mat; at first a soft bed works too"
+    }
   ],
   "steps": [
     {
-      "text": "Porta il cane nelle posizioni lasciandogli mordicchiare un bocconcino mentre muovi la mano: in alto per il seduto, in basso e un po' in avanti per il terra, in diagonale lontano dal corpo per farlo alzare in piedi. In questa fase non serve il marcatore.",
+      "text": {
+        "it": "Porta il cane nelle posizioni lasciandogli mordicchiare un bocconcino mentre muovi la mano: in alto per il seduto, in basso e un po' in avanti per il terra, in diagonale lontano dal corpo per farlo alzare in piedi. In questa fase non serve il marcatore.",
+        "en": "Lure your dog into the positions by letting them nibble a treat as you move your hand: up for the sit, down and slightly forward for the down, diagonally away from their body to get the stand. At this stage you don't need a marker."
+      },
       "videoId": "0Ebe7mIzqFA",
       "startSec": 30
     },
     {
-      "text": "Quando passa bene da una posizione all'altra, allontana il bocconcino e riportaglielo subito: dal seduto sollevalo, dal terra spostalo in avanti e non verso l'alto, così non è invogliato a seguirlo.",
+      "text": {
+        "it": "Quando passa bene da una posizione all'altra, allontana il bocconcino e riportaglielo subito: dal seduto sollevalo, dal terra spostalo in avanti e non verso l'alto, così non è invogliato a seguirlo.",
+        "en": "Once they move smoothly from one position to another, take the treat away and bring it straight back: from the sit lift it up, from the down move it forward rather than up, so they are not tempted to follow it."
+      },
       "videoId": "0Ebe7mIzqFA",
       "startSec": 130
     },
     {
-      "text": "Usa il marcatore mentre la mano si allontana e premia il cane perché è rimasto fermo, zampe comprese. Da terra, appoggia il bocconcino tra le sue zampe: se lo aspetta dal basso non si alza per prenderlo.",
+      "text": {
+        "it": "Usa il marcatore mentre la mano si allontana e premia il cane perché è rimasto fermo, zampe comprese. Da terra, appoggia il bocconcino tra le sue zampe: se lo aspetta dal basso non si alza per prenderlo.",
+        "en": "Mark while your hand is moving away and reward your dog for staying still, paws included. In the down, place the treat between their paws: if they expect it to come from below, they won't get up to take it."
+      },
       "videoId": "0Ebe7mIzqFA",
       "startSec": 192
     },
     {
-      "text": "Appena resta in posizione per 3-5 secondi insegnagli a uscirne: di' «libero» e solo dopo incoraggialo ad alzarsi, indietreggiando o battendo le mani sulle gambe; usa il marcatore nell'istante in cui accenna ad alzarsi e premialo.",
+      "text": {
+        "it": "Appena resta in posizione per 3-5 secondi insegnagli a uscirne: di' «libero» e solo dopo incoraggialo ad alzarsi, indietreggiando o battendo le mani sulle gambe; usa il marcatore nell'istante in cui accenna ad alzarsi e premialo.",
+        "en": "As soon as they hold the position for 3-5 seconds, teach them how to leave it: say “free” and only then encourage them to get up, by backing away or patting your legs; mark the instant they start to get up and reward them."
+      },
       "videoId": "dP8KyHBjVr0",
       "startSec": 213
     },
     {
-      "text": "Allunga un po' alla volta l'attesa prima di riportargli il bocconcino. Se si alza, guidalo di nuovo in posizione e ricomincia; ogni tanto ricordati di liberarlo.",
+      "text": {
+        "it": "Allunga un po' alla volta l'attesa prima di riportargli il bocconcino. Se si alza, guidalo di nuovo in posizione e ricomincia; ogni tanto ricordati di liberarlo.",
+        "en": "Little by little, wait longer before bringing the treat back. If they get up, lure them back into position and start again; remember to release them every now and then."
+      },
       "videoId": "0Ebe7mIzqFA",
       "startSec": 402
     },
     {
-      "text": "Non dargli ogni volta un bocconcino appena lo hai guidato in posizione: guidalo, allontana la mano, digli che è bravo e solo allora vai a premiarlo. Altrimenti senza quel primo bocconcino non resta.",
+      "text": {
+        "it": "Non dargli ogni volta un bocconcino appena lo hai guidato in posizione: guidalo, allontana la mano, digli che è bravo e solo allora vai a premiarlo. Altrimenti senza quel primo bocconcino non resta.",
+        "en": "Don't give a treat every time as soon as you have lured them into position: lure them, move your hand away, praise them and only then go and reward them. Otherwise they won't stay without that first treat."
+      },
       "videoId": "dP8KyHBjVr0",
       "startSec": 319
     },
     {
-      "text": "Trasforma il gesto in segnale con la mano: fingi di avere il bocconcino, muovi la mano allo stesso modo e premia con un bocconcino preso dopo. Il segnale vocale aggiungilo quando il cane resta 10-15 secondi, dicendolo appena prima del gesto.",
+      "text": {
+        "it": "Trasforma il gesto in segnale con la mano: fingi di avere il bocconcino, muovi la mano allo stesso modo e premia con un bocconcino preso dopo. Il segnale vocale aggiungilo quando il cane resta 10-15 secondi, dicendolo appena prima del gesto.",
+        "en": "Turn the movement into a hand signal: pretend you have a treat, move your hand the same way and reward with a treat you fetch afterwards. Add the verbal cue once your dog can stay for 10-15 seconds, saying it just before the hand signal."
+      },
       "videoId": "0Ebe7mIzqFA",
       "startSec": 429
     },
     {
-      "text": "Quando rendi più difficile una cosa tra durata, distanza e distrazioni, rendi più facili le altre: se provi una distrazione stai vicino e chiedi poca durata, se ti allontani scegli un posto tranquillo e fallo per poco.",
+      "text": {
+        "it": "Quando rendi più difficile una cosa tra durata, distanza e distrazioni, rendi più facili le altre: se provi una distrazione stai vicino e chiedi poca durata, se ti allontani scegli un posto tranquillo e fallo per poco.",
+        "en": "When you make one of duration, distance and distractions harder, make the others easier: if you try a distraction, stay close and ask for a short stay; if you move away, pick a quiet place and keep it brief."
+      },
       "videoId": "dP8KyHBjVr0",
       "startSec": 360
     }
   ],
-  "criteria": "Il cane resta in posizione per 10-15 secondi con la tua mano lontana e si alza quando dici «libero».",
+  "criteria": {
+    "it": "Il cane resta in posizione per 10-15 secondi con la tua mano lontana e si alza quando dici «libero».",
+    "en": "Your dog holds the position for 10-15 seconds with your hand away from them and gets up when you say “free”."
+  },
   "mistakes": [
-    "Dare un bocconcino dietro l'altro: il cane impara ad agitarsi quando il successivo non arriva subito. Se davanti al cibo è già agitato o troppo eccitato, lavora prima sulla calma.",
-    "Dirgli che ha sbagliato quando si alza: può collegare le distrazioni a un proprietario che punisce. Guidalo di nuovo in posizione e rendi la prova più facile prima di premiarlo.",
-    "Dimenticare di liberarlo alla fine: deve alzarsi al segnale di rilascio e ricordare qual è.",
-    "Lavorare su un pavimento scivoloso: senza presa il cane si siede e si sdraia in modo innaturale.",
-    "Lavorare solo su seduto e terra: se non capisce che cosa vuoi, il cane alterna le due posizioni. Con tre posizioni insieme fa meno confusione."
+    {
+      "it": "Dare un bocconcino dietro l'altro: il cane impara ad agitarsi quando il successivo non arriva subito. Se davanti al cibo è già agitato o troppo eccitato, lavora prima sulla calma.",
+      "en": "Feeding one treat after another: your dog learns to get worked up when the next one doesn't come right away. If they are already agitated or over-excited around food, work on calmness first."
+    },
+    {
+      "it": "Dirgli che ha sbagliato quando si alza: può collegare le distrazioni a un proprietario che punisce. Guidalo di nuovo in posizione e rendi la prova più facile prima di premiarlo.",
+      "en": "Telling them they got it wrong when they get up: they may come to associate distractions with an owner who punishes. Lure them back into position and make the exercise easier before you reward."
+    },
+    {
+      "it": "Dimenticare di liberarlo alla fine: deve alzarsi al segnale di rilascio e ricordare qual è.",
+      "en": "Forgetting to release them at the end: they should get up on the release cue and remember what it is."
+    },
+    {
+      "it": "Lavorare su un pavimento scivoloso: senza presa il cane si siede e si sdraia in modo innaturale.",
+      "en": "Working on a slippery floor: without grip your dog sits and lies down in an unnatural way."
+    },
+    {
+      "it": "Lavorare solo su seduto e terra: se non capisce che cosa vuoi, il cane alterna le due posizioni. Con tre posizioni insieme fa meno confusione.",
+      "en": "Working only on sit and down: when they don't understand what you want, your dog just switches between the two. With three positions together they get less confused."
+    }
   ],
   "videos": [
     { "videoId": "0Ebe7mIzqFA" },
     {
       "videoId": "dP8KyHBjVr0",
-      "label": "I punti chiave: calma davanti al cibo, che cosa fare se il cane si alza, tappetino come postazione, terra rilassato e terra attivo"
+      "label": {
+        "it": "I punti chiave: calma davanti al cibo, che cosa fare se il cane si alza, tappetino come postazione, terra rilassato e terra attivo",
+        "en": "The key points: calm around food, what to do if your dog gets up, a mat as a station, relaxed down versus active down"
+      }
     },
     {
       "videoId": "ksBLKi6lj1s",
-      "label": "Il resta da seduto in breve: mettere alla prova il segnale di rilascio, distanza e durata che variano invece di crescere sempre"
+      "label": {
+        "it": "Il resta da seduto in breve: mettere alla prova il segnale di rilascio, distanza e durata che variano invece di crescere sempre",
+        "en": "The sit stay in brief: proofing the release cue, varying distance and duration instead of always increasing them"
+      }
     },
     {
       "videoId": "Vk4PPcE1CqY",
-      "label": "Cambi di posizione con le zampe posteriori ferme, come togliere l'esca e passare ai segnali con la mano"
+      "label": {
+        "it": "Cambi di posizione con le zampe posteriori ferme, come togliere l'esca e passare ai segnali con la mano",
+        "en": "Position changes with the hind paws planted, how to fade the lure and move on to hand signals"
+      }
     },
     {
       "videoId": "7NHqAW66-gE",
-      "label": "Il primo video sull'argomento: distanza a passi che variano e premi sempre diversi"
+      "label": {
+        "it": "Il primo video sull'argomento: distanza a passi che variano e premi sempre diversi",
+        "en": "The first video on the topic: distance in steps of varying size and ever-changing rewards"
+      }
     },
     {
       "videoId": "A0fWfSAvan8",
       "startSec": 17,
-      "label": "Raccolta di tutti i tutorial sul resta, con l'indice dei capitoli nella descrizione"
+      "label": {
+        "it": "Raccolta di tutti i tutorial sul resta, con l'indice dei capitoli nella descrizione",
+        "en": "Compilation of all the stay tutorials, with the chapter index in the description"
+      }
     }
   ]
 }

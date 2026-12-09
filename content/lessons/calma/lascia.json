@@ -1,73 +1,154 @@
 {
   "id": "lascia",
   "moduleId": "calma",
-  "title": "Lascia",
-  "summary": "Il cane impara a distogliere lo sguardo da una distrazione, per cominciare del cibo posato a terra, e a girarsi verso di te quando sente «lascia». Si costruisce solo con il rinforzo positivo: così il segnale resta legato a un'emozione positiva e si può usare anche con cani timorosi o reattivi verso le persone.",
-  "goal": "Al segnale «lascia» il cane distoglie subito lo sguardo dalla distrazione e si gira verso di te, anche senza guinzaglio.",
+  "title": { "it": "Lascia", "en": "Leave it" },
+  "summary": {
+    "it": "Il cane impara a distogliere lo sguardo da una distrazione, per cominciare del cibo posato a terra, e a girarsi verso di te quando sente «lascia». Si costruisce solo con il rinforzo positivo: così il segnale resta legato a un'emozione positiva e si può usare anche con cani timorosi o reattivi verso le persone.",
+    "en": "Your dog learns to look away from a distraction, to begin with food placed on the floor, and to turn toward you when they hear “leave it”. It is built with positive reinforcement only: that keeps the cue tied to a positive emotion, so it can also be used with dogs who are fearful or reactive toward people."
+  },
+  "goal": {
+    "it": "Al segnale «lascia» il cane distoglie subito lo sguardo dalla distrazione e si gira verso di te, anche senza guinzaglio.",
+    "en": "On the cue “leave it” your dog immediately looks away from the distraction and turns toward you, even off leash."
+  },
   "prerequisites": [],
   "equipment": [
-    "Cibo poco gradito su un piatto, da usare come distrazione",
-    "Bocconcini molto graditi, da usare come rinforzo",
-    "Clicker o un altro marcatore",
-    "Guinzaglio",
-    "Un contenitore per alimenti, per le prove senza guinzaglio"
+    {
+      "it": "Cibo poco gradito su un piatto, da usare come distrazione",
+      "en": "Low-value food on a plate, to use as the distraction"
+    },
+    { "it": "Bocconcini molto graditi, da usare come rinforzo", "en": "High-value treats, to use as the reinforcer" },
+    { "it": "Clicker o un altro marcatore", "en": "A clicker or another marker" },
+    { "it": "Guinzaglio", "en": "Leash" },
+    {
+      "it": "Un contenitore per alimenti, per le prove senza guinzaglio",
+      "en": "A food container, for the off-leash trials"
+    }
   ],
   "steps": [
     {
-      "text": "Posa a terra un piatto di cibo poco gradito, fuori dalla portata del cane e all'inizio tra 3 e 4,5 metri da lui; mentre lo posi, fai tenere il guinzaglio a un aiutante oppure metti il cane in un'altra stanza.",
+      "text": {
+        "it": "Posa a terra un piatto di cibo poco gradito, fuori dalla portata del cane e all'inizio tra 3 e 4,5 metri da lui; mentre lo posi, fai tenere il guinzaglio a un aiutante oppure metti il cane in un'altra stanza.",
+        "en": "Put a plate of low-value food on the floor, out of your dog's reach and at first 10 to 15 feet (3 to 4.5 meters) away from them; while you set it down, have a helper hold the leash or put your dog in another room."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 43
     },
     {
-      "text": "Con il cane al guinzaglio, aspetta che noti il cibo: ogni volta che distoglie lo sguardo e torna a guardare te, usa il marcatore e dagli un bocconcino molto gradito; quando ci riesce senza fatica, avvicinati un po' al piatto.",
+      "text": {
+        "it": "Con il cane al guinzaglio, aspetta che noti il cibo: ogni volta che distoglie lo sguardo e torna a guardare te, usa il marcatore e dagli un bocconcino molto gradito; quando ci riesce senza fatica, avvicinati un po' al piatto.",
+        "en": "With your dog on leash, wait for them to notice the food: every time they look away from it and back at you, mark and give them a high-value treat; when that comes easily, move a little closer to the plate."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 66
     },
     {
-      "text": "Se non distoglie lo sguardo da solo, aiutalo con il suono d'attenzione; se non basta, la distrazione è troppo difficile: usa cibo meno gradito oppure aumenta la distanza.",
+      "text": {
+        "it": "Se non distoglie lo sguardo da solo, aiutalo con il suono d'attenzione; se non basta, la distrazione è troppo difficile: usa cibo meno gradito oppure aumenta la distanza.",
+        "en": "If they don't look away on their own, help them with the attention noise; if that is not enough, the distraction is too hard: use lower-value food or increase the distance."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 104
     },
     {
-      "text": "Dopo che ha distolto lo sguardo, usa il marcatore e premialo più volte di seguito: sentirà meno il bisogno di tornare a guardare la distrazione e sarà più facile aggiungere durata al «lascia».",
+      "text": {
+        "it": "Dopo che ha distolto lo sguardo, usa il marcatore e premialo più volte di seguito: sentirà meno il bisogno di tornare a guardare la distrazione e sarà più facile aggiungere durata al «lascia».",
+        "en": "After they have looked away, mark and reward several times in a row: they will feel less need to look back at the distraction and it will be easier to add duration to the “leave it”."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 142
     },
     {
-      "text": "Varia l'esercizio: sposta la distrazione in altri punti, usa distrazioni diverse, avvicinati e passale accanto da direzioni diverse.",
+      "text": {
+        "it": "Varia l'esercizio: sposta la distrazione in altri punti, usa distrazioni diverse, avvicinati e passale accanto da direzioni diverse.",
+        "en": "Vary the exercise: move the distraction to other spots, use different distractions, approach it and walk past it from different directions."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 153
     },
     {
-      "text": "Aggiungi il segnale quando il cane distoglie lo sguardo dalla distrazione entro 3 secondi: fagliela notare di nuovo spostandola o cambiando posizione, di' «lascia» e, quando si gira verso di te, usa il marcatore e premialo.",
+      "text": {
+        "it": "Aggiungi il segnale quando il cane distoglie lo sguardo dalla distrazione entro 3 secondi: fagliela notare di nuovo spostandola o cambiando posizione, di' «lascia» e, quando si gira verso di te, usa il marcatore e premialo.",
+        "en": "Add the cue once your dog looks away from the distraction within 3 seconds: get them to notice it again by moving it or changing your position, say “leave it” and, when they turn toward you, mark and reward."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 193
     },
     {
-      "text": "Prova senza guinzaglio ripartendo dalla distrazione più facile; puoi mettere il cibo in un contenitore e, se il cane resta ad annusarlo, mostrargli un bocconcino e guidarlo via con quello.",
+      "text": {
+        "it": "Prova senza guinzaglio ripartendo dalla distrazione più facile; puoi mettere il cibo in un contenitore e, se il cane resta ad annusarlo, mostrargli un bocconcino e guidarlo via con quello.",
+        "en": "Try it off leash, starting again from the easiest distraction; you can put the food in a container and, if your dog keeps sniffing at it, show them a treat and lure them away with it."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 256
     },
     {
-      "text": "Porta il «lascia» in esercizi diversi: allena il cane a girarsi via dalla distrazione e tornare da te, a passarle accanto e a girarle intorno insieme a te, a raggiungerti quando lo chiami passando oltre la distrazione.",
+      "text": {
+        "it": "Porta il «lascia» in esercizi diversi: allena il cane a girarsi via dalla distrazione e tornare da te, a passarle accanto e a girarle intorno insieme a te, a raggiungerti quando lo chiami passando oltre la distrazione.",
+        "en": "Take the “leave it” into different exercises: train your dog to turn away from the distraction and come back to you, to walk past it and around it with you, and to come to you when called past the distraction."
+      },
       "videoId": "Re66qOiso28",
       "startSec": 383
     }
   ],
-  "criteria": "Senza guinzaglio e con distrazioni diverse, il cane si gira verso di te appena dici «lascia», anche mentre passate accanto alla distrazione o quando lo chiami oltre.",
+  "criteria": {
+    "it": "Senza guinzaglio e con distrazioni diverse, il cane si gira verso di te appena dici «lascia», anche mentre passate accanto alla distrazione o quando lo chiami oltre.",
+    "en": "Off leash and with different distractions, your dog turns toward you as soon as you say “leave it”, even while you walk past the distraction together or when you call them past it."
+  },
   "mistakes": [
-    "Continuare a dire «lascia» quando il cane non distoglie lo sguardo: smetti di usare il segnale finché il comportamento non torna affidabile entro 3 secondi, così impara a rispondere subito e non che lo ripeti a vuoto.",
-    "Insistere quando è troppo difficile: se il cane va verso la distrazione più di tre volte di fila il criterio è troppo alto, quindi lavora da più lontano o con una distrazione più facile. Se in una situazione smette di rispondere al segnale, lì il comportamento non è stato rinforzato abbastanza: abbassa il criterio e rinforzalo.",
-    "Permettergli di prendere la distrazione con un segnale di rilascio come «prendi» nelle prime fasi: impara ad anticipare il rilascio e lo scatto verso il cibo lo eccita. Se vuoi dargliela, raccoglila e porgigliela.",
-    "Usare subito una voce forte: se ti servirà il segnale a distanza allenalo sia a voce bassa sia a voce alta, ma alza il volume solo quando il comportamento è affidabile.",
-    "Dire «lascia» con tono intimidatorio o aggiungere un «no» quando il cane guarda la distrazione: diventa più difficile legare il segnale a un'emozione positiva, e con le punizioni il cane entra in conflitto. Usa un tono neutro e rinforza il comportamento che vuoi.",
-    "Incoraggiarlo a sedersi o a sdraiarsi davanti alla distrazione: il risultato finale è che se ne allontani e torni da te. Se lo fa, usa il marcatore ma dagli il bocconcino in modo che debba alzarsi e spostarsi."
+    {
+      "it": "Continuare a dire «lascia» quando il cane non distoglie lo sguardo: smetti di usare il segnale finché il comportamento non torna affidabile entro 3 secondi, così impara a rispondere subito e non che lo ripeti a vuoto.",
+      "en": "Continuing to say “leave it” when your dog doesn't look away: stop using the cue until the behavior is reliable within 3 seconds again, so they learn to respond right away and not that you repeat it for nothing."
+    },
+    {
+      "it": "Insistere quando è troppo difficile: se il cane va verso la distrazione più di tre volte di fila il criterio è troppo alto, quindi lavora da più lontano o con una distrazione più facile. Se in una situazione smette di rispondere al segnale, lì il comportamento non è stato rinforzato abbastanza: abbassa il criterio e rinforzalo.",
+      "en": "Pushing on when it is too hard: if your dog goes for the distraction more than three times in a row, the criteria are too high, so work from farther away or with an easier distraction. If they stop responding to the cue in some situation, the behavior has not been reinforced enough there: lower the criteria and reinforce it."
+    },
+    {
+      "it": "Permettergli di prendere la distrazione con un segnale di rilascio come «prendi» nelle prime fasi: impara ad anticipare il rilascio e lo scatto verso il cibo lo eccita. Se vuoi dargliela, raccoglila e porgigliela.",
+      "en": "Letting them take the distraction on a release cue such as “get it” in the early stages: they learn to anticipate the release, and darting to the food excites them. If you want to give it to them, pick it up and hand it over."
+    },
+    {
+      "it": "Usare subito una voce forte: se ti servirà il segnale a distanza allenalo sia a voce bassa sia a voce alta, ma alza il volume solo quando il comportamento è affidabile.",
+      "en": "Using a loud voice from the start: if you will need the cue at a distance, train it in both a quiet and a loud voice, but only raise the volume once the behavior is reliable."
+    },
+    {
+      "it": "Dire «lascia» con tono intimidatorio o aggiungere un «no» quando il cane guarda la distrazione: diventa più difficile legare il segnale a un'emozione positiva, e con le punizioni il cane entra in conflitto. Usa un tono neutro e rinforza il comportamento che vuoi.",
+      "en": "Saying “leave it” in an intimidating tone or adding a “no” when your dog looks at the distraction: it becomes harder to tie the cue to a positive emotion, and punishment puts your dog in conflict. Use a neutral tone and reinforce the behavior you want."
+    },
+    {
+      "it": "Incoraggiarlo a sedersi o a sdraiarsi davanti alla distrazione: il risultato finale è che se ne allontani e torni da te. Se lo fa, usa il marcatore ma dagli il bocconcino in modo che debba alzarsi e spostarsi.",
+      "en": "Encouraging them to sit or lie down in front of the distraction: the end result is that they move away from it and come back to you. If they do, mark but deliver the treat so that they have to get up and move."
+    }
   ],
   "videos": [
     { "videoId": "Re66qOiso28" },
-    { "videoId": "pEeS2dPpPtA", "label": "Serie del 2012, parte 1: un inizio diverso, con il cibo a terra nella mano chiusa, poi coperto dalla mano e infine scoperto" },
-    { "videoId": "7My9gMIEyiE", "label": "Serie del 2012, parte 2: aggiungere durata, con un contatto visivo sempre più lungo davanti al cibo a terra" },
-    { "videoId": "D9gTe0jPJbU", "label": "Con un cucciolo: cibo sotto la mano, da ricoprire in silenzio se prova a prenderlo" },
-    { "videoId": "zNAOe1djDyc", "label": "Tutorial del 2008: non assalire la mano con il cibo, e il linguaggio del corpo di un cane che sceglie da solo di lasciare" }
+    {
+      "videoId": "pEeS2dPpPtA",
+      "label": {
+        "it": "Serie del 2012, parte 1: un inizio diverso, con il cibo a terra nella mano chiusa, poi coperto dalla mano e infine scoperto",
+        "en": "2012 series, part 1: a different start, with the food on the floor in your closed hand, then covered by your hand and finally uncovered"
+      }
+    },
+    {
+      "videoId": "7My9gMIEyiE",
+      "label": {
+        "it": "Serie del 2012, parte 2: aggiungere durata, con un contatto visivo sempre più lungo davanti al cibo a terra",
+        "en": "2012 series, part 2: adding duration, with longer and longer eye contact around food on the floor"
+      }
+    },
+    {
+      "videoId": "D9gTe0jPJbU",
+      "label": {
+        "it": "Con un cucciolo: cibo sotto la mano, da ricoprire in silenzio se prova a prenderlo",
+        "en": "With a puppy: food under your hand, to be covered again in silence if they try to take it"
+      }
+    },
+    {
+      "videoId": "zNAOe1djDyc",
+      "label": {
+        "it": "Tutorial del 2008: non assalire la mano con il cibo, e il linguaggio del corpo di un cane che sceglie da solo di lasciare",
+        "en": "2008 tutorial: no mugging the hand with the food, and the body language of a dog who chooses on their own to leave it"
+      }
+    }
   ]
 }

@@ -1,6 +1,13 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import type { DiaryEntry, LessonProgress, LessonStatus, Settings } from '../content/schema.ts'
+import {
+  LANGUAGES,
+  type DiaryEntry,
+  type Language,
+  type LessonProgress,
+  type LessonStatus,
+  type Settings,
+} from '../content/schema.ts'
 
 // localStorage è condiviso da tutti i siti dello stesso dominio (es. utente.github.io): serve un prefisso
 export const STORAGE_KEY = 'percorso-cucciolo/state'
@@ -11,6 +18,9 @@ export type AppData = {
   settings: Settings
 }
 
+// La lingua è una preferenza del dispositivo: resta fuori da backup e azzeramento
+type AppState = AppData & { language: Language }
+
 export type EntryInput = Omit<DiaryEntry, 'id' | 'createdAt'>
 
 type AppActions = {
@@ -20,12 +30,22 @@ type AppActions = {
   updateEntry: (id: string, input: EntryInput) => void
   deleteEntry: (id: string) => void
   setDogName: (dogName: string) => void
+  setLanguage: (language: Language) => void
   replaceData: (data: AppData) => void
   resetData: () => void
 }
 
 function emptyData(): AppData {
   return { progress: {}, diary: [], settings: { dogName: '' } }
+}
+
+// La prima lingua dell'app tra quelle preferite dal browser; altrimenti inglese
+export function pickLanguage(preferred: readonly string[]): Language {
+  for (const tag of preferred) {
+    const language = LANGUAGES.find((candidate) => candidate === tag.toLowerCase().split('-')[0])
+    if (language) return language
+  }
+  return 'en'
 }
 
 // crypto.randomUUID non esiste fuori da HTTPS/localhost (es. anteprima in rete locale)
@@ -39,10 +59,11 @@ function startLesson(progress: AppData['progress'], lessonId: string | undefined
   return { ...progress, [lessonId]: { status: 'in-progress', checkedSteps: progress[lessonId]?.checkedSteps ?? [] } }
 }
 
-export const useAppStore = create<AppData & AppActions>()(
+export const useAppStore = create<AppState & AppActions>()(
   persist(
     (set) => ({
       ...emptyData(),
+      language: pickLanguage(navigator.languages),
 
       setStatus: (lessonId, status) =>
         set((state) => ({
@@ -77,15 +98,20 @@ export const useAppStore = create<AppData & AppActions>()(
 
       setDogName: (dogName) => set({ settings: { dogName } }),
 
+      setLanguage: (language) => set({ language }),
+
       replaceData: (data) => set(data),
 
       resetData: () => set(emptyData()),
     }),
     {
       name: STORAGE_KEY,
-      version: 1,
+      version: 2,
       storage: createJSONStorage(() => localStorage),
-      partialize: ({ progress, diary, settings }) => ({ progress, diary, settings }),
+      partialize: ({ progress, diary, settings, language }): AppState => ({ progress, diary, settings, language }),
+      // Fino alla versione 1 l'app era solo in italiano
+      migrate: (persisted, version): AppState =>
+        version < 2 ? { ...(persisted as AppData), language: 'it' } : (persisted as AppState),
     },
   ),
 )

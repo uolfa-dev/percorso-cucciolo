@@ -7,6 +7,11 @@ const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 const text = z.string().min(1)
 const count = z.int().nonnegative()
 
+export const LANGUAGES = ['it', 'en'] as const
+
+// Testo nelle due lingue dell'app
+const localized = z.strictObject({ it: text, en: text })
+
 export const VideoSchema = z.strictObject({
   id: videoId,
   title: text,
@@ -20,8 +25,8 @@ export const VideoSchema = z.strictObject({
 
 export const ModuleSchema = z.strictObject({
   id: slug,
-  title: text,
-  description: text,
+  title: localized,
+  description: localized,
   order: z.int(),
 })
 
@@ -38,12 +43,12 @@ export const AssignmentsSchema = z.record(
 const VideoRefSchema = z.strictObject({
   videoId,
   startSec: count.optional(),
-  label: text.optional(),
+  label: localized.optional(),
 })
 
 const StepSchema = z
   .strictObject({
-    text,
+    text: localized,
     videoId: videoId.optional(),
     startSec: count.optional(),
   })
@@ -54,17 +59,17 @@ const StepSchema = z
 export const LessonSchema = z.strictObject({
   id: slug,
   moduleId: slug,
-  title: text,
-  summary: text,
-  goal: text,
+  title: localized,
+  summary: localized,
+  goal: localized,
   prerequisites: z.array(slug),
-  equipment: z.array(text),
+  equipment: z.array(localized),
   // Solo se il video indica una durata
   sessionMinutes: z.int().min(1).max(60).optional(),
   steps: z.array(StepSchema).min(3).max(8),
-  criteria: text,
-  mistakes: z.array(text),
-  safetyNote: text.optional(),
+  criteria: localized,
+  mistakes: z.array(localized),
+  safetyNote: localized.optional(),
   videos: z.array(VideoRefSchema).min(1),
   // Bozza non ancora verificata sulla trascrizione: mostrata come tale e non contata nella copertura
   draft: z.boolean().optional(),
@@ -75,8 +80,8 @@ export const PathSchema = z.strictObject({
     .array(
       z.strictObject({
         id: slug,
-        title: text,
-        description: text,
+        title: localized,
+        description: localized,
         kind: z.enum(['core', 'extra']),
         lessonIds: z.array(slug),
       }),
@@ -113,6 +118,7 @@ export const BackupSchema = z.strictObject({
   settings: SettingsSchema,
 })
 
+export type Language = (typeof LANGUAGES)[number]
 export type Video = z.infer<typeof VideoSchema>
 export type Module = z.infer<typeof ModuleSchema>
 export type Assignments = z.infer<typeof AssignmentsSchema>

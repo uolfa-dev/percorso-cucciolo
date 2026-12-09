@@ -1,68 +1,128 @@
 {
   "id": "calma-in-casa",
   "moduleId": "calma",
-  "title": "Calma in casa",
-  "summary": "Il cane che si rilassa solo nel recinto o nel trasportino impara a farlo anche quando è libero in casa. Nei casi estremi si parte dal recinto e si premia la scelta di sdraiarsi tranquillo, prima lì e poi nelle cucce sparse per casa.",
-  "goal": "Libero in casa, tra un gioco e un'esplorazione, il cane sceglie da solo di sdraiarsi e rilassarsi come fa nel recinto.",
+  "title": { "it": "Calma in casa", "en": "Calm in the house" },
+  "summary": {
+    "it": "Il cane che si rilassa solo nel recinto o nel trasportino impara a farlo anche quando è libero in casa. Nei casi estremi si parte dal recinto e si premia la scelta di sdraiarsi tranquillo, prima lì e poi nelle cucce sparse per casa.",
+    "en": "A dog who only relaxes in the pen or crate learns to do it when loose in the house too. In extreme cases you start from the pen and reward the choice to lie down quietly, first there and then on the beds placed around the house."
+  },
+  "goal": {
+    "it": "Libero in casa, tra un gioco e un'esplorazione, il cane sceglie da solo di sdraiarsi e rilassarsi come fa nel recinto.",
+    "en": "Loose in the house, between playing and exploring, your dog chooses on their own to lie down and relax as they do in the pen."
+  },
   "prerequisites": ["cattura-della-calma"],
   "equipment": [
-    "Il recinto o il trasportino in cui il cane riposa",
-    "Più cucce da mettere in giro per casa",
-    "Bocconcini; poco graditi, come una carota, se un solo bocconcino lo agita"
+    { "it": "Il recinto o il trasportino in cui il cane riposa", "en": "The pen or crate your dog rests in" },
+    { "it": "Più cucce da mettere in giro per casa", "en": "Several beds to place around the house" },
+    {
+      "it": "Bocconcini; poco graditi, come una carota, se un solo bocconcino lo agita",
+      "en": "Treats; low-value ones, such as a carrot, if a single treat winds them up"
+    }
   ],
   "steps": [
     {
-      "text": "Se da libero è frenetico, dagli più scelte: allarga per gradi lo spazio in cui resta solo, per esempio il recinto, e fai tante brevi passeggiate in cui può scegliere.",
+      "text": {
+        "it": "Se da libero è frenetico, dagli più scelte: allarga per gradi lo spazio in cui resta solo, per esempio il recinto, e fai tante brevi passeggiate in cui può scegliere.",
+        "en": "If they are frantic when loose, give them more choices: gradually enlarge the space where they are left alone, for example the pen, and take lots of short walks where they get to choose."
+      },
       "videoId": "fkU0d8ve7dc",
       "startSec": 32
     },
     {
-      "text": "Resta nella stanza del recinto e, quando lo vedi rilassarsi lì dentro, vai a premiarlo; poi allontanati e mostragli che non hai altri bocconcini.",
+      "text": {
+        "it": "Resta nella stanza del recinto e, quando lo vedi rilassarsi lì dentro, vai a premiarlo; poi allontanati e mostragli che non hai altri bocconcini.",
+        "en": "Stay in the room where the pen is and, when you see them relax in there, go and reward them; then walk away and show them you have no more treats."
+      },
       "videoId": "fkU0d8ve7dc",
       "startSec": 107
     },
     {
-      "text": "Apri il recinto: siediti prima dentro e premialo quando si rilassa, poi fuori e premialo quando sceglie di entrarci per rilassarsi.",
+      "text": {
+        "it": "Apri il recinto: siediti prima dentro e premialo quando si rilassa, poi fuori e premialo quando sceglie di entrarci per rilassarsi.",
+        "en": "Open the pen: first sit inside and reward them when they relax, then sit outside and reward them when they choose to go in to relax."
+      },
       "videoId": "fkU0d8ve7dc",
       "startSec": 128
     },
     {
-      "text": "Dopo più sessioni nel recinto, porta fuori la sua cuccia e mettine altre in giro per casa: premia la scelta di andarci e sdraiarsi con calma, senza costringerlo.",
+      "text": {
+        "it": "Dopo più sessioni nel recinto, porta fuori la sua cuccia e mettine altre in giro per casa: premia la scelta di andarci e sdraiarsi con calma, senza costringerlo.",
+        "en": "After several sessions in the pen, take their bed out and place more beds around the house: reward the choice to go there and lie down calmly, without forcing them."
+      },
       "videoId": "fkU0d8ve7dc",
       "startSec": 161
     },
     {
-      "text": "Se invece il caso non è estremo, lascialo libero sempre più a lungo, con il recinto o il trasportino aperti per i pisolini; per invogliarlo a rilassarsi siediti con un libro dove gli piace sdraiarsi.",
+      "text": {
+        "it": "Se invece il caso non è estremo, lascialo libero sempre più a lungo, con il recinto o il trasportino aperti per i pisolini; per invogliarlo a rilassarsi siediti con un libro dove gli piace sdraiarsi.",
+        "en": "If the case is not extreme, leave them loose for longer and longer, with the pen or crate open for naps; to encourage them to relax, sit with a book where they like to lie down."
+      },
       "videoId": "fkU0d8ve7dc",
       "startSec": 223
     },
     {
-      "text": "Se temi che il cane, vedendoti arrivare con il bocconcino, creda di dover lavorare per il cibo, usa un marcatore calmo, poi avvicinati lentamente e posagli il bocconcino tra le zampe.",
+      "text": {
+        "it": "Se temi che il cane, vedendoti arrivare con il bocconcino, creda di dover lavorare per il cibo, usa un marcatore calmo, poi avvicinati lentamente e posagli il bocconcino tra le zampe.",
+        "en": "If you worry that your dog, seeing you come over with a treat, will think they have to work for food, use a calm marker, then walk over slowly and place the treat between their paws."
+      },
       "videoId": "5j1OxCvtyxw",
       "startSec": 55
     },
     {
-      "text": "Puoi premiarlo anche senza cibo: quando si è sdraiato siediti accanto a lui, lodalo con voce calma e, se gli piace, massaggialo un po' sul petto o sotto il mento, poi allontanati.",
+      "text": {
+        "it": "Puoi premiarlo anche senza cibo: quando si è sdraiato siediti accanto a lui, lodalo con voce calma e, se gli piace, massaggialo un po' sul petto o sotto il mento, poi allontanati.",
+        "en": "You can also reward them without food: once they have lain down, sit next to them, praise them in a calm voice and, if they like it, give them a little massage on the chest or under the chin, then walk away."
+      },
       "videoId": "5j1OxCvtyxw",
       "startSec": 263
     },
     {
-      "text": "Se un solo bocconcino lo agita, usa bocconcini poco graditi: per esempio dagli una carota dopo cena, quando si è sdraiato, poi mostragli che non ne hai altre e torna alle tue cose.",
+      "text": {
+        "it": "Se un solo bocconcino lo agita, usa bocconcini poco graditi: per esempio dagli una carota dopo cena, quando si è sdraiato, poi mostragli che non ne hai altre e torna alle tue cose.",
+        "en": "If a single treat winds them up, use low-value treats: for example give them a carrot after dinner, once they have lain down, then show them you have no more and go back to what you were doing."
+      },
       "videoId": "5j1OxCvtyxw",
       "startSec": 480
     }
   ],
-  "criteria": "Quando è libero il cane va a sdraiarsi da solo, nel recinto aperto o in una cuccia, e in tutta la casa si comporta come nel recinto.",
+  "criteria": {
+    "it": "Quando è libero il cane va a sdraiarsi da solo, nel recinto aperto o in una cuccia, e in tutta la casa si comporta come nel recinto.",
+    "en": "When loose, your dog goes to lie down on their own, in the open pen or on a bed, and behaves all over the house as they do in the pen."
+  },
   "mistakes": [
-    "Fare dell'andare a cuccia un gioco eccitante, in cui corre, si sdraia e riparte verso di te: sulle cucce di casa deve sdraiarsi con calma. Se fai obbedienza o sport, per correre a sdraiarsi su qualcosa usa un segnale del tutto diverso, da allenare fuori casa.",
-    "Guardarlo negli occhi o dare al premio l'aria di una sessione di addestramento: deve essere chiaro che è un bocconcino isolato.",
-    "Premiare la calma spontanea proprio dove gli chiedi di restare fino al segnale di rilascio: può confondere le due cose. Nel dubbio premialo solo nelle altre cucce.",
-    "Lasciarlo solo in un trasportino dove può soltanto alzarsi e girarsi: privato di ogni scelta, quando esce è molto eccitato. L'autrice preferisce un recinto, dove può muoversi e scegliere dove stare.",
-    "Pretendere che un cucciolo sia rilassato tutto il tempo: ha bisogno di muoversi per imparare e crescere, e giocare in casa è normale."
+    {
+      "it": "Fare dell'andare a cuccia un gioco eccitante, in cui corre, si sdraia e riparte verso di te: sulle cucce di casa deve sdraiarsi con calma. Se fai obbedienza o sport, per correre a sdraiarsi su qualcosa usa un segnale del tutto diverso, da allenare fuori casa.",
+      "en": "Turning going to bed into an exciting game, where they run, lie down and dash back to you: on the beds at home they should lie down calmly. If you do obedience or sports, use a completely different cue for running to lie down on something, and train it away from home."
+    },
+    {
+      "it": "Guardarlo negli occhi o dare al premio l'aria di una sessione di addestramento: deve essere chiaro che è un bocconcino isolato.",
+      "en": "Looking them in the eyes or making the reward feel like a training session: it has to be clear that it is a one-off treat."
+    },
+    {
+      "it": "Premiare la calma spontanea proprio dove gli chiedi di restare fino al segnale di rilascio: può confondere le due cose. Nel dubbio premialo solo nelle altre cucce.",
+      "en": "Rewarding default calmness in the very spot where you ask them to stay until the release cue: they may confuse the two. When in doubt, reward them only on the other beds."
+    },
+    {
+      "it": "Lasciarlo solo in un trasportino dove può soltanto alzarsi e girarsi: privato di ogni scelta, quando esce è molto eccitato. L'autrice preferisce un recinto, dove può muoversi e scegliere dove stare.",
+      "en": "Leaving them alone in a crate where they can only stand up and turn around: deprived of any choice, they come out very excited. The author prefers a pen, where they can move around and choose where to be."
+    },
+    {
+      "it": "Pretendere che un cucciolo sia rilassato tutto il tempo: ha bisogno di muoversi per imparare e crescere, e giocare in casa è normale.",
+      "en": "Expecting a puppy to be relaxed all the time: they need to move to learn and grow, and playing in the house is normal."
+    }
   ],
-  "safetyNote": "Mentre il cucciolo è libero tienilo sempre d'occhio: se lo vedi andare verso qualcosa che non deve fare, come rosicchiare i mobili o cercare cibo sul piano della cucina, usa un suono d'attenzione e indirizzalo altrove.",
+  "safetyNote": {
+    "it": "Mentre il cucciolo è libero tienilo sempre d'occhio: se lo vedi andare verso qualcosa che non deve fare, come rosicchiare i mobili o cercare cibo sul piano della cucina, usa un suono d'attenzione e indirizzalo altrove.",
+    "en": "While your puppy is loose, always keep an eye on them: if you see them heading for something they shouldn't do, such as chewing the furniture or looking for food on the kitchen counter, use an attention noise and redirect them."
+  },
   "videos": [
     { "videoId": "fkU0d8ve7dc" },
-    { "videoId": "5j1OxCvtyxw", "label": "Domande e risposte: come premiare senza eccitarlo, anche senza cibo, e come non confondere la calma spontanea con il resta" }
+    {
+      "videoId": "5j1OxCvtyxw",
+      "label": {
+        "it": "Domande e risposte: come premiare senza eccitarlo, anche senza cibo, e come non confondere la calma spontanea con il resta",
+        "en": "Questions and answers: how to reward without exciting your dog, even without food, and how to keep default calmness separate from stay"
+      }
+    }
   ]
 }

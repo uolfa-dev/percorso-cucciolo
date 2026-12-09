@@ -1,64 +1,117 @@
 {
   "id": "lascia-in-pace-gli-altri-cani",
   "moduleId": "calma",
-  "title": "Lascia in pace gli altri cani",
-  "summary": "I cani di casa imparano a lasciarsi in pace mentre mangiano, masticano o giocano: vedere il compagno con la ciotola, un masticativo o il suo gioco diventa il segnale per lasciarlo stare. Si insegna in sessioni preparate, non intervenendo quando un cane sta già disturbando l'altro.",
-  "goal": "Quando un cane di casa mangia, mastica o gioca, gli altri lo lasciano stare senza che tu debba intervenire.",
+  "title": { "it": "Lascia in pace gli altri cani", "en": "Leave the other dogs alone" },
+  "summary": {
+    "it": "I cani di casa imparano a lasciarsi in pace mentre mangiano, masticano o giocano: vedere il compagno con la ciotola, un masticativo o il suo gioco diventa il segnale per lasciarlo stare. Si insegna in sessioni preparate, non intervenendo quando un cane sta già disturbando l'altro.",
+    "en": "The dogs in your home learn to leave each other alone while they eat, chew or play: seeing a housemate with the bowl, a chew or their toy becomes the cue to leave them be. It is taught in set-up sessions, not by stepping in when one dog is already bothering another."
+  },
+  "goal": {
+    "it": "Quando un cane di casa mangia, mastica o gioca, gli altri lo lasciano stare senza che tu debba intervenire.",
+    "en": "When one of your dogs is eating, chewing or playing, the others leave them alone without you having to step in."
+  },
   "prerequisites": ["lascia", "lascia-cani-e-persone"],
   "equipment": [
-    "Bocconcini, anche molto graditi e di tipi diversi",
-    "Masticativi",
-    "Giochi, qualcuno in più rispetto ai cani",
-    "Barriere, trasportini o stanze separate, per dividere i cani tra una sessione e l'altra"
+    {
+      "it": "Bocconcini, anche molto graditi e di tipi diversi",
+      "en": "Treats, including high-value ones of different kinds"
+    },
+    { "it": "Masticativi", "en": "Chews" },
+    { "it": "Giochi, qualcuno in più rispetto ai cani", "en": "Toys, a few more than there are dogs" },
+    {
+      "it": "Barriere, trasportini o stanze separate, per dividere i cani tra una sessione e l'altra",
+      "en": "Barriers, crates or separate rooms, to keep the dogs apart between sessions"
+    }
   ],
   "steps": [
     {
-      "text": "Insegna il «lascia» a un cane alla volta: comincia da bocconcini e giochi poco graditi, poi passa a cibo e giochi più eccitanti, sempre con un cane solo.",
+      "text": {
+        "it": "Insegna il «lascia» a un cane alla volta: comincia da bocconcini e giochi poco graditi, poi passa a cibo e giochi più eccitanti, sempre con un cane solo.",
+        "en": "Teach “leave it” to one dog at a time: start with low-value treats and toys, then move on to more exciting food and toys, still with just one dog."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 32
     },
     {
-      "text": "Quando dai i bocconcini a turno, annuncia ogni volta per chi è: «questo è per» e il nome del cane. Varia la situazione con un bocconcino lanciato o un gioco lanciato, e usa la stessa frase quando distribuisci i masticativi.",
+      "text": {
+        "it": "Quando dai i bocconcini a turno, annuncia ogni volta per chi è: «questo è per» e il nome del cane. Varia la situazione con un bocconcino lanciato o un gioco lanciato, e usa la stessa frase quando distribuisci i masticativi.",
+        "en": "When you hand out treats in turns, announce each time who it is for: “this is for” and the dog's name. Change the picture with a tossed treat or a tossed toy, and use the same phrase when you hand out chews."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 107
     },
     {
-      "text": "Se un cane assale la mano con i bocconcini, o si butta sul bocconcino destinato a un altro, lavora con lui da solo in una sessione a parte: con bocconcini molto graditi e vari, usa il marcatore e premialo spesso perché resta indietro. Quando ci riesce, rimetti insieme i cani.",
+      "text": {
+        "it": "Se un cane assale la mano con i bocconcini, o si butta sul bocconcino destinato a un altro, lavora con lui da solo in una sessione a parte: con bocconcini molto graditi e vari, usa il marcatore e premialo spesso perché resta indietro. Quando ci riesce, rimetti insieme i cani.",
+        "en": "If a dog mugs the hand with the treats, or dives for a treat meant for another dog, work with them alone in a separate session: with varied high-value treats, mark and reward often for staying back. When they can do it, put the dogs back together."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 226
     },
     {
-      "text": "Passa ai turni con i giochi: di' per chi è il gioco e poi «prendi» seguito dal nome del cane.",
+      "text": {
+        "it": "Passa ai turni con i giochi: di' per chi è il gioco e poi «prendi» seguito dal nome del cane.",
+        "en": "Move on to taking turns with toys: say who the toy is for and then “get it” followed by the dog's name."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 304
     },
     {
-      "text": "Se un cane molla il suo gioco e va a vedere quello di un altro, chiedigli «dov'è il tuo?» e indicagli un gioco libero. Un gioco che un altro cane ha in bocca o tra le zampe non è disponibile: lascia a disposizione qualche gioco in più rispetto ai cani, così ce n'è sempre uno libero a cui passare.",
+      "text": {
+        "it": "Se un cane molla il suo gioco e va a vedere quello di un altro, chiedigli «dov'è il tuo?» e indicagli un gioco libero. Un gioco che un altro cane ha in bocca o tra le zampe non è disponibile: lascia a disposizione qualche gioco in più rispetto ai cani, così ce n'è sempre uno libero a cui passare.",
+        "en": "If a dog drops their toy and goes to check out another dog's, ask “where's yours?” and point to a free toy. A toy that another dog has in their mouth or between their paws is not available: leave out a few more toys than there are dogs, so there is always a free one to switch to."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 327
     },
     {
-      "text": "Se va comunque verso l'altro cane, di' «lascia» e poi invitalo a prendere il suo gioco. Se non lo fa, mettiti in mezzo con la mano o con il corpo, senza punirlo, e convincilo a prendere il suo: così non si esercita a portare via il gioco all'altro.",
+      "text": {
+        "it": "Se va comunque verso l'altro cane, di' «lascia» e poi invitalo a prendere il suo gioco. Se non lo fa, mettiti in mezzo con la mano o con il corpo, senza punirlo, e convincilo a prendere il suo: così non si esercita a portare via il gioco all'altro.",
+        "en": "If they head for the other dog anyway, say “leave it” and then invite them to take their own toy. If they don't, get in between with your hand or body, without punishing them, and persuade them to take their own: that way they don't get to practice taking the toy from the other dog."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 425
     },
     {
-      "text": "Quando ogni cane conosce il «lascia» per conto suo, mettili insieme: di' «lascia», fai cadere del cibo a terra e premia chi non ci va. Se un cane continua ad alzarsi, per lui è troppo difficile: torna a lavorare con lui da solo prima di rimetterlo nel gruppo.",
+      "text": {
+        "it": "Quando ogni cane conosce il «lascia» per conto suo, mettili insieme: di' «lascia», fai cadere del cibo a terra e premia chi non ci va. Se un cane continua ad alzarsi, per lui è troppo difficile: torna a lavorare con lui da solo prima di rimetterlo nel gruppo.",
+        "en": "When each dog knows “leave it” on their own, put them together: say “leave it”, drop some food on the floor and reward those who don't go for it. If one dog keeps getting up, it is too hard for them: go back to working with them alone before returning them to the group."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 492
     },
     {
-      "text": "Tra una sessione e l'altra, quando i cani hanno masticativi e giochi, tienili separati se serve: con barriere, trasportini, stanze diverse, oppure uno in casa e uno fuori.",
+      "text": {
+        "it": "Tra una sessione e l'altra, quando i cani hanno masticativi e giochi, tienili separati se serve: con barriere, trasportini, stanze diverse, oppure uno in casa e uno fuori.",
+        "en": "Between sessions, when the dogs have chews and toys, keep them apart if needed: with barriers, crates, different rooms, or one indoors and one outside."
+      },
       "videoId": "lABx8vmxNJU",
       "startSec": 691
     }
   ],
-  "criteria": "Con i cani insieme, ognuno prende solo ciò che gli assegni e lascia stare chi ha un masticativo o un gioco, senza che tu debba interromperlo di continuo.",
+  "criteria": {
+    "it": "Con i cani insieme, ognuno prende solo ciò che gli assegni e lascia stare chi ha un masticativo o un gioco, senza che tu debba interromperlo di continuo.",
+    "en": "With the dogs together, each one takes only what you assign to them and leaves alone whoever has a chew or a toy, without you having to interrupt all the time."
+  },
   "mistakes": [
-    "Allenare subito tutti i cani insieme: prima ogni cane deve avere comportamenti affidabili da solo. Chi sbaglia nel gruppo non si sta comportando male: ha ricevuto meno rinforzi per quell'esercizio.",
-    "Contare sull'interrompere il cane e mandarlo al suo gioco: così non impara a lasciare in pace l'altro, perché prima ha comunque fatto ciò che non volevi. Il lavoro vero sono le sessioni in cui lo premi perché lascia stare gli altri con cibo e giochi; se lo interrompi spesso, abbassa il criterio.",
-    "Bloccare con la mano o con il corpo un cane che ne è intimidito: prima abitualo con il rinforzo positivo, mettendogli la mano davanti al muso e dandogli un bocconcino, perché non lo viva come un'intimidazione."
+    {
+      "it": "Allenare subito tutti i cani insieme: prima ogni cane deve avere comportamenti affidabili da solo. Chi sbaglia nel gruppo non si sta comportando male: ha ricevuto meno rinforzi per quell'esercizio.",
+      "en": "Training all the dogs together from the start: each dog needs reliable behaviors on their own first. A dog who gets it wrong in the group is not misbehaving: they have had less reinforcement for that exercise."
+    },
+    {
+      "it": "Contare sull'interrompere il cane e mandarlo al suo gioco: così non impara a lasciare in pace l'altro, perché prima ha comunque fatto ciò che non volevi. Il lavoro vero sono le sessioni in cui lo premi perché lascia stare gli altri con cibo e giochi; se lo interrompi spesso, abbassa il criterio.",
+      "en": "Relying on interrupting your dog and sending them to their own toy: they don't learn to leave the other dog alone that way, because they have already done what you didn't want. The real work is in the sessions where you reward them for leaving the others alone around food and toys; if you interrupt often, lower the criteria."
+    },
+    {
+      "it": "Bloccare con la mano o con il corpo un cane che ne è intimidito: prima abitualo con il rinforzo positivo, mettendogli la mano davanti al muso e dandogli un bocconcino, perché non lo viva come un'intimidazione.",
+      "en": "Blocking with your hand or body a dog who is intimidated by it: first get them used to it with positive reinforcement, putting your hand in front of their nose and giving a treat, so they don't experience it as intimidation."
+    }
   ],
-  "safetyNote": "Se un cane è imprevedibile o potrebbe difendere cibo, giochi o spazi, se non hai mai lavorato con i tuoi cani davanti a cibo e giochi, o se non sai a quale distanza stanno a loro agio, fatti aiutare da un professionista che usi il rinforzo positivo e nessuna forma di intimidazione: potresti non riconoscere i loro segnali di disagio. In questi casi comincia con i cani fuori portata l'uno dell'altro: con guinzaglio e pettorina, nel trasportino o dietro una barriera sicura. L'autrice non lascia in giro giochi lunghi da tira e molla quando ci sono molti cani, soprattutto piccoli: scuotendoli, un cane può colpire l'altro in un occhio.",
-  "videos": [{ "videoId": "lABx8vmxNJU" }]
+  "safetyNote": {
+    "it": "Se un cane è imprevedibile o potrebbe difendere cibo, giochi o spazi, se non hai mai lavorato con i tuoi cani davanti a cibo e giochi, o se non sai a quale distanza stanno a loro agio, fatti aiutare da un professionista che usi il rinforzo positivo e nessuna forma di intimidazione: potresti non riconoscere i loro segnali di disagio. In questi casi comincia con i cani fuori portata l'uno dell'altro: con guinzaglio e pettorina, nel trasportino o dietro una barriera sicura. L'autrice non lascia in giro giochi lunghi da tira e molla quando ci sono molti cani, soprattutto piccoli: scuotendoli, un cane può colpire l'altro in un occhio.",
+    "en": "If a dog is unpredictable or might guard food, toys or space, if you have never worked with your dogs around food and toys, or if you don't know at what distance they are comfortable, get help from a professional who uses positive reinforcement and no form of intimidation: you might not recognize their signs of discomfort. In these cases start with the dogs out of reach of each other: on leash and harness, in a crate or behind a secure barrier. The author doesn't leave long tug toys lying around when there are many dogs, especially small ones: by shaking them, one dog can hit another in the eye."
+  },
+  "videos": [
+    { "videoId": "lABx8vmxNJU" }
+  ]
 }

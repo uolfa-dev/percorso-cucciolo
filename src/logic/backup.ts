@@ -12,15 +12,16 @@ export function createBackup(data: AppData, now = new Date()): Backup {
   }
 }
 
-export function parseBackup(text: string): { ok: true; data: AppData } | { ok: false; error: string } {
+// details: null se il file non è nemmeno JSON
+export function parseBackup(text: string): { ok: true; data: AppData } | { ok: false; details: string | null } {
   let json: unknown
   try {
     json = JSON.parse(text)
   } catch {
-    return { ok: false, error: 'Il file non è un JSON valido.' }
+    return { ok: false, details: null }
   }
   const result = BackupSchema.safeParse(json)
-  if (!result.success) return { ok: false, error: z.prettifyError(result.error) }
+  if (!result.success) return { ok: false, details: z.prettifyError(result.error) }
   const { progress, diary, settings } = result.data
   return { ok: true, data: { progress, diary, settings } }
 }

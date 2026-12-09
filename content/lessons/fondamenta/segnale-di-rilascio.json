@@ -1,70 +1,118 @@
 {
   "id": "segnale-di-rilascio",
   "moduleId": "fondamenta",
-  "title": "Segnale di rilascio",
-  "summary": "Il cane impara che può lasciare una posizione solo quando sente «libero», qualunque cosa tu faccia o dica nel frattempo. Insegnato per primo, questo segnale rende più facile e più rapido aumentare poi durata, distanza e distrazioni.",
-  "goal": "Il cane si alza appena sente il segnale di rilascio e, finché non lo sente, resta in posizione anche davanti a movimenti, parole, cibo e giochi.",
+  "title": { "it": "Segnale di rilascio", "en": "Release cue" },
+  "summary": {
+    "it": "Il cane impara che può lasciare una posizione solo quando sente «libero», qualunque cosa tu faccia o dica nel frattempo. Insegnato per primo, questo segnale rende più facile e più rapido aumentare poi durata, distanza e distrazioni.",
+    "en": "Your dog learns they can leave a position only when they hear “free”, whatever you do or say in the meantime. Taught first, this cue makes it easier and quicker to add duration, distance and distractions later."
+  },
+  "goal": {
+    "it": "Il cane si alza appena sente il segnale di rilascio e, finché non lo sente, resta in posizione anche davanti a movimenti, parole, cibo e giochi.",
+    "en": "Your dog gets up as soon as they hear the release cue and, until they hear it, stays in position even around movement, words, food and toys."
+  },
   "prerequisites": ["resta"],
   "equipment": [
-    "Bocconcini, anche nel loro sacchetto",
-    "Clicker",
-    "Giochi, anche uno che suona",
-    "Pettorina e guinzaglio, anche lungo, perché il cane non possa raggiungere le distrazioni"
+    { "it": "Bocconcini, anche nel loro sacchetto", "en": "Treats, including the bag they come in" },
+    { "it": "Clicker", "en": "Clicker" },
+    { "it": "Giochi, anche uno che suona", "en": "Toys, including a squeaky one" },
+    {
+      "it": "Pettorina e guinzaglio, anche lungo, perché il cane non possa raggiungere le distrazioni",
+      "en": "Harness and leash, a long one works too, so your dog can't reach the distractions"
+    }
   ],
   "steps": [
     {
-      "text": "Con il cane in posizione, per esempio a terra, di' «libero» e solo dopo muoviti per invogliarlo ad alzarsi e a venire verso di te: usa il marcatore mentre si alza.",
+      "text": {
+        "it": "Con il cane in posizione, per esempio a terra, di' «libero» e solo dopo muoviti per invogliarlo ad alzarsi e a venire verso di te: usa il marcatore mentre si alza.",
+        "en": "With your dog in a position, for example a down, say “free” and only then move to entice them to get up and come toward you: mark as they get up."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 0
     },
     {
-      "text": "Insegnagli che nient'altro vuol dire alzarsi: mentre è a terra fai una distrazione facile, come un movimento o una parola qualsiasi, e usa il marcatore in quell'istante.",
+      "text": {
+        "it": "Insegnagli che nient'altro vuol dire alzarsi: mentre è a terra fai una distrazione facile, come un movimento o una parola qualsiasi, e usa il marcatore in quell'istante.",
+        "en": "Teach them that nothing else means get up: while they are in the down, do an easy distraction, such as a movement or a random word, and mark at that instant."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 70
     },
     {
-      "text": "Quando ha capito, fai più distrazioni di seguito e usa il marcatore solo per quella difficile.",
+      "text": {
+        "it": "Quando ha capito, fai più distrazioni di seguito e usa il marcatore solo per quella difficile.",
+        "en": "Once they get it, do several distractions in a row and mark only the hard one."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 126
     },
     {
-      "text": "Se si alza, guidalo subito di nuovo nello stesso punto e nella stessa posizione, senza dargli il bocconcino per esserci tornato, poi rendi la distrazione un po' più facile.",
+      "text": {
+        "it": "Se si alza, guidalo subito di nuovo nello stesso punto e nella stessa posizione, senza dargli il bocconcino per esserci tornato, poi rendi la distrazione un po' più facile.",
+        "en": "If they get up, lure them right back to the same spot and the same position, without giving them the treat for getting back there, then make the distraction a little easier."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 143
     },
     {
-      "text": "Aggiungi il cibo: usa il marcatore nell'istante in cui agiti il sacchetto dei bocconcini, poi mentre lo lasci cadere.",
+      "text": {
+        "it": "Aggiungi il cibo: usa il marcatore nell'istante in cui agiti il sacchetto dei bocconcini, poi mentre lo lasci cadere.",
+        "en": "Add food: mark the instant you shake the bag of treats, then as you drop it."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 256
     },
     {
-      "text": "Con i giochi procedi per gradi: usa il marcatore per la sola presenza del gioco, poi quando lo tocchi, quando lo muovi appena e infine quando lo lanci; se i giochi lo attirano più del cibo, comincia da un oggetto che non gli interessa, come un sasso.",
+      "text": {
+        "it": "Con i giochi procedi per gradi: usa il marcatore per la sola presenza del gioco, poi quando lo tocchi, quando lo muovi appena e infine quando lo lanci; se i giochi lo attirano più del cibo, comincia da un oggetto che non gli interessa, come un sasso.",
+        "en": "With toys, go step by step: mark for the mere presence of the toy, then when you touch it, when you barely move it and finally when you throw it; if toys attract them more than food, start with an object they don't care about, such as a rock."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 308
     },
     {
-      "text": "Se il cane è più veloce di te, legalo con pettorina e guinzaglio a qualcosa di stabile e tieni le distrazioni appena fuori dalla sua portata: così non può premiarsi da solo alzandosi.",
+      "text": {
+        "it": "Se il cane è più veloce di te, legalo con pettorina e guinzaglio a qualcosa di stabile e tieni le distrazioni appena fuori dalla sua portata: così non può premiarsi da solo alzandosi.",
+        "en": "If your dog is faster than you, tether them by harness and leash to something sturdy and keep the distractions just out of their reach: that way they can't reward themselves by getting up."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 387
     },
     {
-      "text": "Alza il criterio combinando distrazioni, distanza e durata, senza farti prevedere: liberalo a volte quando gli sei accanto e a volte da lontano, dopo attese brevi e dopo attese lunghe, e cambia i premi.",
+      "text": {
+        "it": "Alza il criterio combinando distrazioni, distanza e durata, senza farti prevedere: liberalo a volte quando gli sei accanto e a volte da lontano, dopo attese brevi e dopo attese lunghe, e cambia i premi.",
+        "en": "Raise criteria by combining distractions, distance and duration, without becoming predictable: release them sometimes when you are next to them and sometimes from far away, after short waits and after long ones, and vary the rewards."
+      },
       "videoId": "tKHTYneseaw",
       "startSec": 455
     }
   ],
-  "criteria": "Il cane si alza subito quando sente «libero» e mai senza: non si alza per altre parole o altri stimoli, e al segnale non fa altro che alzarsi.",
+  "criteria": {
+    "it": "Il cane si alza subito quando sente «libero» e mai senza: non si alza per altre parole o altri stimoli, e al segnale non fa altro che alzarsi.",
+    "en": "Your dog gets up right away when they hear “free” and never without it: they don't get up for other words or other triggers, and on the cue they do nothing but get up."
+  },
   "mistakes": [
-    "Scegliere «ok» come segnale di rilascio: capita spesso nei discorsi di tutti i giorni.",
-    "Proseguire anche se il cane si alza spesso: l'obiettivo è che non si alzi mai, quindi torna a un livello in cui riesce.",
-    "Farlo restare davanti a distrazioni che lo stressano, come cani o bambini che girano liberi: in quei casi liberalo e allontanati."
+    {
+      "it": "Scegliere «ok» come segnale di rilascio: capita spesso nei discorsi di tutti i giorni.",
+      "en": "Choosing “okay” as the release cue: it comes up all the time in everyday conversation."
+    },
+    {
+      "it": "Proseguire anche se il cane si alza spesso: l'obiettivo è che non si alzi mai, quindi torna a un livello in cui riesce.",
+      "en": "Carrying on even though your dog often gets up: the goal is that they never get up, so go back to a level where they succeed."
+    },
+    {
+      "it": "Farlo restare davanti a distrazioni che lo stressano, come cani o bambini che girano liberi: in quei casi liberalo e allontanati.",
+      "en": "Making them stay around distractions that stress them, such as dogs or children running loose: in those cases release them and move away."
+    }
   ],
   "videos": [
     { "videoId": "tKHTYneseaw" },
     {
       "videoId": "Vk4PPcE1CqY",
       "startSec": 540,
-      "label": "Il tutorial sul resta da cui è tratto questo video: il segnale di rilascio comincia da qui"
+      "label": {
+        "it": "Il tutorial sul resta da cui è tratto questo video: il segnale di rilascio comincia da qui",
+        "en": "The stay tutorial this video is taken from: the release cue starts here"
+      }
     }
   ]
 }

@@ -2,15 +2,21 @@
   "stages": [
     {
       "id": "basi",
-      "title": "Ripartire dalle basi giuste",
-      "description": "Marcatore e rinforzi come ripasso, attenzione al nome, cattura della calma, resta e segnale di rilascio.",
+      "title": { "it": "Ripartire dalle basi giuste", "en": "Starting again from solid basics" },
+      "description": {
+        "it": "Marcatore e rinforzi come ripasso, attenzione al nome, cattura della calma, resta e segnale di rilascio.",
+        "en": "A refresher on markers and reinforcers, attention to the name, capturing calmness, stay and the release cue."
+      },
       "kind": "core",
       "lessonIds": ["cattura-della-calma", "marcatore-calmo", "calma-davanti-al-cibo", "resta", "segnale-di-rilascio"]
     },
     {
       "id": "calma-in-casa",
-      "title": "Calma in casa",
-      "description": "Tappetino e relax, lascia di base, saluti senza saltare, mordicchiare e masticazione.",
+      "title": { "it": "Calma in casa", "en": "Calm at home" },
+      "description": {
+        "it": "Tappetino e relax, lascia di base, saluti senza saltare, mordicchiare e masticazione.",
+        "en": "Mat and settle, basic leave it, greetings without jumping, puppy biting and chewing."
+      },
       "kind": "core",
       "lessonIds": [
         "relax",
@@ -24,169 +30,229 @@
     },
     {
       "id": "fuori-insieme",
-      "title": "Fuori insieme",
-      "description": "Guinzaglio lento di base, attenzione all'aperto, richiamo di base, auto e bici a distanza.",
+      "title": { "it": "Fuori insieme", "en": "Out together" },
+      "description": {
+        "it": "Guinzaglio lento di base, attenzione all'aperto, richiamo di base, auto e bici a distanza.",
+        "en": "Basic loose leash walking, attention outdoors, basic recall, cars and bikes at a distance."
+      },
       "kind": "core",
       "lessonIds": ["relax-con-distrazioni", "inseguire-le-auto"]
     },
     {
       "id": "autocontrollo-in-movimento",
-      "title": "Autocontrollo in movimento",
-      "description": "Lascia avanzato, resta con distrazioni, richiamo con distrazioni, protocollo per l'inseguimento.",
+      "title": { "it": "Autocontrollo in movimento", "en": "Impulse control on the move" },
+      "description": {
+        "it": "Lascia avanzato, resta con distrazioni, richiamo con distrazioni, protocollo per l'inseguimento.",
+        "en": "Advanced leave it, stay with distractions, recall with distractions, a plan for chasing."
+      },
       "kind": "core",
-      "lessonIds": ["gioco-del-resta", "resta-con-distrazioni", "aspetta", "lascia-in-passeggiata", "lascia-cani-e-persone"]
+      "lessonIds": [
+        "gioco-del-resta",
+        "resta-con-distrazioni",
+        "aspetta",
+        "lascia-in-passeggiata",
+        "lascia-cani-e-persone"
+      ]
     },
     {
       "id": "da-solo-e-tranquillo",
-      "title": "Da solo e tranquillo",
-      "description": "Separazione graduale, abbaio ai rumori e per attenzione.",
+      "title": { "it": "Da solo e tranquillo", "en": "Alone and relaxed" },
+      "description": {
+        "it": "Separazione graduale, abbaio ai rumori e per attenzione.",
+        "en": "Gradual separation, barking at noises and for attention."
+      },
       "kind": "core",
       "lessonIds": []
     },
     {
       "id": "mondo-reale",
-      "title": "Mondo reale",
-      "description": "Reattività verso cani e persone, guinzaglio in ambienti difficili, richiamo d'emergenza.",
+      "title": { "it": "Mondo reale", "en": "Real world" },
+      "description": {
+        "it": "Reattività verso cani e persone, guinzaglio in ambienti difficili, richiamo d'emergenza.",
+        "en": "Reactivity toward dogs and people, leash walking in difficult places, emergency recall."
+      },
       "kind": "core",
       "lessonIds": ["resta-di-sicurezza"]
     },
     {
       "id": "extra-fondamenta",
-      "title": "Fondamenta",
-      "description": "Altre lezioni sulle basi dell'addestramento.",
+      "title": { "it": "Fondamenta", "en": "Foundations" },
+      "description": {
+        "it": "Altre lezioni sulle basi dell'addestramento.",
+        "en": "More lessons on the foundations of training."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-attenzione",
-      "title": "Attenzione e ascolto",
-      "description": "Altre lezioni su attenzione, nome e contatto visivo.",
+      "title": { "it": "Attenzione e ascolto", "en": "Attention and listening" },
+      "description": {
+        "it": "Altre lezioni su attenzione, nome e contatto visivo.",
+        "en": "More lessons on attention, name and eye contact."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-metodo",
-      "title": "Metodo e principi",
-      "description": "Come affrontare i comportamenti indesiderati e perché farlo senza intimidazione.",
+      "title": { "it": "Metodo e principi", "en": "Method and principles" },
+      "description": {
+        "it": "Come affrontare i comportamenti indesiderati e perché farlo senza intimidazione.",
+        "en": "How to deal with unwanted behavior, and why to do it without intimidation."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-calma",
-      "title": "Calma e autocontrollo",
-      "description": "Altre lezioni su calma e autocontrollo.",
+      "title": { "it": "Calma e autocontrollo", "en": "Calmness and impulse control" },
+      "description": {
+        "it": "Altre lezioni su calma e autocontrollo.",
+        "en": "More lessons on calmness and impulse control."
+      },
       "kind": "extra",
       "lessonIds": ["lascia-in-pace-gli-altri-cani"]
     },
     {
       "id": "extra-posizioni",
-      "title": "Posizioni e condotta",
-      "description": "Posizioni, lavoro a distanza e condotta di precisione.",
+      "title": { "it": "Posizioni e condotta", "en": "Positions and heelwork" },
+      "description": {
+        "it": "Posizioni, lavoro a distanza e condotta di precisione.",
+        "en": "Positions, distance work and precise heeling."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-guinzaglio",
-      "title": "Guinzaglio e passeggiata",
-      "description": "Altre lezioni sulla passeggiata al guinzaglio.",
+      "title": { "it": "Guinzaglio e passeggiata", "en": "Leash and walks" },
+      "description": { "it": "Altre lezioni sulla passeggiata al guinzaglio.", "en": "More lessons on leash walking." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-richiamo",
-      "title": "Richiamo",
-      "description": "Altre lezioni sul richiamo.",
+      "title": { "it": "Richiamo", "en": "Recall" },
+      "description": { "it": "Altre lezioni sul richiamo.", "en": "More lessons on recall." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-inseguimento",
-      "title": "Inseguire e radunare",
-      "description": "Altre lezioni su inseguimento e istinto di radunare.",
+      "title": { "it": "Inseguire e radunare", "en": "Chasing and herding" },
+      "description": {
+        "it": "Altre lezioni su inseguimento e istinto di radunare.",
+        "en": "More lessons on chasing and the herding instinct."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-abbaio",
-      "title": "Abbaio",
-      "description": "Altre lezioni sull'abbaio.",
+      "title": { "it": "Abbaio", "en": "Barking" },
+      "description": { "it": "Altre lezioni sull'abbaio.", "en": "More lessons on barking." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-saluti-morsi",
-      "title": "Saluti e morsi",
-      "description": "Altre lezioni su saluti, morsi e masticazione.",
+      "title": { "it": "Saluti e morsi", "en": "Greetings and biting" },
+      "description": {
+        "it": "Altre lezioni su saluti, morsi e masticazione.",
+        "en": "More lessons on greetings, biting and chewing."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-solitudine",
-      "title": "Restare da solo",
-      "description": "Altre lezioni sul restare da solo.",
+      "title": { "it": "Restare da solo", "en": "Being alone" },
+      "description": { "it": "Altre lezioni sul restare da solo.", "en": "More lessons on being left alone." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-reattivita",
-      "title": "Reattività e paure",
-      "description": "Altre lezioni su reattività, paure e timidezza.",
+      "title": { "it": "Reattività e paure", "en": "Reactivity and fears" },
+      "description": {
+        "it": "Altre lezioni su reattività, paure e timidezza.",
+        "en": "More lessons on reactivity, fears and shyness."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-socializzazione",
-      "title": "Socializzazione e altri cani",
-      "description": "Socializzazione, presentazioni e gioco tra cani.",
+      "title": { "it": "Socializzazione e altri cani", "en": "Socialization and other dogs" },
+      "description": {
+        "it": "Socializzazione, presentazioni e gioco tra cani.",
+        "en": "Socialization, introductions and play between dogs."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-risorse",
-      "title": "Difesa delle risorse",
-      "description": "Prevenire e affrontare la difesa di cibo, giochi e posti.",
+      "title": { "it": "Difesa delle risorse", "en": "Resource guarding" },
+      "description": {
+        "it": "Prevenire e affrontare la difesa di cibo, giochi e posti.",
+        "en": "Preventing and working on guarding of food, toys and places."
+      },
       "kind": "extra",
       "lessonIds": ["rilascio-da-cuccia-e-divano"]
     },
     {
       "id": "extra-gioco",
-      "title": "Gioco e riporto",
-      "description": "Tira e molla, riporto e gioco come rinforzo.",
+      "title": { "it": "Gioco e riporto", "en": "Play and fetch" },
+      "description": {
+        "it": "Tira e molla, riporto e gioco come rinforzo.",
+        "en": "Tug, fetch and play as a reinforcer."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-trick",
-      "title": "Trick e giochi mentali",
-      "description": "Altri trick e giochi.",
+      "title": { "it": "Trick e giochi mentali", "en": "Tricks and brain games" },
+      "description": { "it": "Altri trick e giochi.", "en": "More tricks and games." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-cura",
-      "title": "Manipolazione e cure",
-      "description": "Altre lezioni su manipolazione e cure.",
+      "title": { "it": "Manipolazione e cure", "en": "Handling and grooming" },
+      "description": { "it": "Altre lezioni su manipolazione e cure.", "en": "More lessons on handling and grooming." },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-vita-quotidiana",
-      "title": "Casa e vita quotidiana",
-      "description": "Bisogni, trasportino, recinto e regole di casa.",
+      "title": { "it": "Casa e vita quotidiana", "en": "Home and everyday life" },
+      "description": {
+        "it": "Bisogni, trasportino, recinto e regole di casa.",
+        "en": "House training, crate, pen and house rules."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-cucciolo",
-      "title": "Cucciolo e nuovo arrivo",
-      "description": "I primi giorni con un cucciolo o un cane appena arrivato.",
+      "title": { "it": "Cucciolo e nuovo arrivo", "en": "Puppies and new arrivals" },
+      "description": {
+        "it": "I primi giorni con un cucciolo o un cane appena arrivato.",
+        "en": "The first days with a puppy or a newly arrived dog."
+      },
       "kind": "extra",
       "lessonIds": []
     },
     {
       "id": "extra-assistenza",
-      "title": "Cani da assistenza e luoghi pubblici",
-      "description": "Negozi, locali e compiti dei cani da assistenza.",
+      "title": { "it": "Cani da assistenza e luoghi pubblici", "en": "Service dogs and public places" },
+      "description": {
+        "it": "Negozi, locali e compiti dei cani da assistenza.",
+        "en": "Shops, cafés and service dog tasks."
+      },
       "kind": "extra",
       "lessonIds": []
     }

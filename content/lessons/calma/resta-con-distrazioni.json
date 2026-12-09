@@ -1,68 +1,125 @@
 {
   "id": "resta-con-distrazioni",
   "moduleId": "calma",
-  "title": "Resta con distrazioni",
-  "summary": "Il cane impara a restare in posizione mentre gli metti davanti prima del cibo e poi dei giochi, per gradi così piccoli che non gli viene nemmeno in mente di alzarsi. Impara anche a guardare te invece di fissare la distrazione.",
-  "goal": "Il cane resta a terra, seduto o in piedi mentre posi o lanci cibo e giochi, e si alza solo al segnale di rilascio.",
+  "title": { "it": "Resta con distrazioni", "en": "Stay with distractions" },
+  "summary": {
+    "it": "Il cane impara a restare in posizione mentre gli metti davanti prima del cibo e poi dei giochi, per gradi così piccoli che non gli viene nemmeno in mente di alzarsi. Impara anche a guardare te invece di fissare la distrazione.",
+    "en": "Your dog learns to stay in position while you put first food and then toys in front of them, in steps so small that getting up doesn't even cross their mind. They also learn to look at you instead of staring at the distraction."
+  },
+  "goal": {
+    "it": "Il cane resta a terra, seduto o in piedi mentre posi o lanci cibo e giochi, e si alza solo al segnale di rilascio.",
+    "en": "Your dog stays in a down, sit or stand while you put down or toss food and toys, and gets up only on the release cue."
+  },
   "prerequisites": ["resta"],
   "equipment": [
-    "Bocconcini",
-    "Clicker o una parola come marcatore",
-    "Un gioco poco eccitante, o un paio di calzini vecchi, e poi un gioco che suona",
-    "Un aiutante, se il cane è fissato con i giochi"
+    { "it": "Bocconcini", "en": "Treats" },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" },
+    {
+      "it": "Un gioco poco eccitante, o un paio di calzini vecchi, e poi un gioco che suona",
+      "en": "A not very exciting toy, or an old pair of socks, and later a squeaky toy"
+    },
+    { "it": "Un aiutante, se il cane è fissato con i giochi", "en": "A helper, if your dog is obsessed with toys" }
   ],
   "steps": [
     {
-      "text": "Comincia dalla posizione che al cane riesce meglio, per esempio il terra. Tieni un bocconcino in mano, lontano da lui: usa il marcatore mentre lo tieni lì e poi daglielo.",
+      "text": {
+        "it": "Comincia dalla posizione che al cane riesce meglio, per esempio il terra. Tieni un bocconcino in mano, lontano da lui: usa il marcatore mentre lo tieni lì e poi daglielo.",
+        "en": "Start with the position your dog is best at, for example the down. Hold a treat in your hand, away from them: mark while you hold it there and then give it to them."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 11
     },
     {
-      "text": "Abbassa la mano con il bocconcino verso terra; le prime volte muovila su e giù senza arrivare in fondo. Quando resta fermo mentre il bocconcino tocca terra, posalo un attimo, riprendilo e daglielo.",
+      "text": {
+        "it": "Abbassa la mano con il bocconcino verso terra; le prime volte muovila su e giù senza arrivare in fondo. Quando resta fermo mentre il bocconcino tocca terra, posalo un attimo, riprendilo e daglielo.",
+        "en": "Lower the hand with the treat toward the floor; the first few times move it up and down without going all the way. When they stay still as the treat touches the floor, set it down for a moment, pick it up again and give it to them."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 56
     },
     {
-      "text": "Lascia il bocconcino a terra e allontana la mano. Se il cane va a prenderlo, raccoglilo in fretta, guidalo di nuovo in posizione e torna al passo in cui lo posavi e lo riprendevi subito.",
+      "text": {
+        "it": "Lascia il bocconcino a terra e allontana la mano. Se il cane va a prenderlo, raccoglilo in fretta, guidalo di nuovo in posizione e torna al passo in cui lo posavi e lo riprendevi subito.",
+        "en": "Leave the treat on the floor and move your hand away. If your dog goes for it, pick it up quickly, lure them back into position and go back to the step where you set it down and picked it right back up."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 101
     },
     {
-      "text": "Con il bocconcino a terra, usa il marcatore quando il cane guarda te invece di fissarlo. Se non ci pensa, fai uno schiocco con le labbra o un soffio e usa il marcatore appena si volta verso di te.",
+      "text": {
+        "it": "Con il bocconcino a terra, usa il marcatore quando il cane guarda te invece di fissarlo. Se non ci pensa, fai uno schiocco con le labbra o un soffio e usa il marcatore appena si volta verso di te.",
+        "en": "With the treat on the floor, mark when your dog looks at you instead of staring at it. If they don't think of it, make a kissy noise or a little blowing sound and mark as soon as they turn toward you."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 121
     },
     {
-      "text": "Liberalo con il segnale di rilascio e premialo perché si alza: dopo tante distrazioni alcuni cani esitano. Se serve indietreggia e battiti le mani sulle gambe, in modo che si alzi entro 2-3 secondi dal segnale.",
+      "text": {
+        "it": "Liberalo con il segnale di rilascio e premialo perché si alza: dopo tante distrazioni alcuni cani esitano. Se serve indietreggia e battiti le mani sulle gambe, in modo che si alzi entro 2-3 secondi dal segnale.",
+        "en": "Release them with the release cue and reward them for getting up: after so many distractions some dogs hesitate. If needed, back away and pat your legs, so that they get up within 2-3 seconds of the cue."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 158
     },
     {
-      "text": "Ripeti il gioco stando in piedi: per il cane la situazione è cambiata, quindi riparti dal bocconcino tenuto lontano, poi posalo a terra e infine lascialo cadere. Usa il marcatore mentre lo lanci; quando migliora, lanciane più d'uno prima del marcatore.",
+      "text": {
+        "it": "Ripeti il gioco stando in piedi: per il cane la situazione è cambiata, quindi riparti dal bocconcino tenuto lontano, poi posalo a terra e infine lascialo cadere. Usa il marcatore mentre lo lanci; quando migliora, lanciane più d'uno prima del marcatore.",
+        "en": "Repeat the game standing up: for your dog the picture has changed, so start again from the treat held away, then set it on the floor and finally drop it. Mark as you toss it; as they improve, toss more than one before the marker."
+      },
       "videoId": "5tZMyzSY4JI",
       "startSec": 203
     },
     {
-      "text": "Passa ai giochi con la stessa progressione: mostra il gioco tenendolo fermo, senza renderlo eccitante, e usa il marcatore mentre lo mostri. Poi posalo più volte prima del marcatore, aspetta che il cane guardi te e infine lancialo, con il marcatore nell'istante del lancio.",
+      "text": {
+        "it": "Passa ai giochi con la stessa progressione: mostra il gioco tenendolo fermo, senza renderlo eccitante, e usa il marcatore mentre lo mostri. Poi posalo più volte prima del marcatore, aspetta che il cane guardi te e infine lancialo, con il marcatore nell'istante del lancio.",
+        "en": "Move on to toys with the same progression: show the toy holding it still, without making it exciting, and mark while you show it. Then set it down several times before the marker, wait for your dog to look at you and finally toss it, marking at the instant of the toss."
+      },
       "videoId": "G0Z3SFT8U0g",
       "startSec": 11
     },
     {
-      "text": "Con un gioco che suona, che per molti cani è tra le distrazioni più difficili, dai il bocconcino mentre lo fai suonare e solo in seguito subito dopo, tenendo il gioco con aria distratta. Poi fallo suonare a lungo muovendolo, poi stando in piedi accanto al cane e infine da più lontano.",
+      "text": {
+        "it": "Con un gioco che suona, che per molti cani è tra le distrazioni più difficili, dai il bocconcino mentre lo fai suonare e solo in seguito subito dopo, tenendo il gioco con aria distratta. Poi fallo suonare a lungo muovendolo, poi stando in piedi accanto al cane e infine da più lontano.",
+        "en": "With a squeaky toy, which for many dogs is among the hardest distractions, give the treat while you squeak it and only later right after, holding the toy in an offhand way. Then squeak it for longer while moving it, then while standing next to your dog and finally from farther away."
+      },
       "videoId": "G0Z3SFT8U0g",
       "startSec": 194
     }
   ],
-  "criteria": "Il cane non accenna ad alzarsi mentre posi o lanci cibo e giochi, anche quelli che suonano, guarda te invece della distrazione e si alza solo al segnale di rilascio.",
+  "criteria": {
+    "it": "Il cane non accenna ad alzarsi mentre posi o lanci cibo e giochi, anche quelli che suonano, guarda te invece della distrazione e si alza solo al segnale di rilascio.",
+    "en": "Your dog makes no move to get up while you put down or toss food and toys, squeaky ones included, looks at you instead of the distraction and gets up only on the release cue."
+  },
   "mistakes": [
-    "Posare il bocconcino e poi dire «prendi»: il cane comincia ad aspettarsi che il cibo a terra annunci il permesso di prenderlo, e dove quel permesso non arriva si innervosisce. Porta tu la distrazione al cane, oppure premialo con quello che hai in mano.",
-    "Dargli il bocconcino perché è tornato in posizione dopo essersi alzato: guidalo giù senza darglielo, usa il marcatore mentre allontani la mano e premialo allora.",
-    "Proseguire quando si alza più volte di fila (l'autrice indica due o tre): il criterio è troppo alto. Torna a qualcosa di molto facile, per esempio il gioco tenuto fermo in modo noioso.",
-    "Passare ai giochi troppo presto: prima il cane deve restare in posizione 20-30 secondi senza distrazioni e, se vuoi allontanarti con il gioco in mano, reggere il tuo allontanarti senza gioco.",
-    "Usare un gioco troppo eccitante: se quando lo tiri fuori il cane smette di mangiare, scegline uno meno gradito oppure comincia con un paio di calzini vecchi. Se è fissato con i giochi, fai tenere il gioco a un aiutante dall'altra parte della stanza e premialo perché lo vede da lì."
+    {
+      "it": "Posare il bocconcino e poi dire «prendi»: il cane comincia ad aspettarsi che il cibo a terra annunci il permesso di prenderlo, e dove quel permesso non arriva si innervosisce. Porta tu la distrazione al cane, oppure premialo con quello che hai in mano.",
+      "en": "Putting the treat down and then saying “get it”: your dog starts to expect that food on the floor predicts permission to take it, and gets frustrated wherever that permission doesn't come. Bring the distraction to your dog yourself, or reward with what you have in your hand."
+    },
+    {
+      "it": "Dargli il bocconcino perché è tornato in posizione dopo essersi alzato: guidalo giù senza darglielo, usa il marcatore mentre allontani la mano e premialo allora.",
+      "en": "Giving the treat for getting back into position after getting up: lure them down without giving it, mark as you move your hand away and reward then."
+    },
+    {
+      "it": "Proseguire quando si alza più volte di fila (l'autrice indica due o tre): il criterio è troppo alto. Torna a qualcosa di molto facile, per esempio il gioco tenuto fermo in modo noioso.",
+      "en": "Carrying on when they get up several times in a row (the author says two or three): the criteria are too high. Go back to something very easy, for example the toy held still in a boring way."
+    },
+    {
+      "it": "Passare ai giochi troppo presto: prima il cane deve restare in posizione 20-30 secondi senza distrazioni e, se vuoi allontanarti con il gioco in mano, reggere il tuo allontanarti senza gioco.",
+      "en": "Moving on to toys too soon: first your dog should be able to stay in position for 20-30 seconds with no distractions and, if you want to walk away holding the toy, to cope with you walking away without it."
+    },
+    {
+      "it": "Usare un gioco troppo eccitante: se quando lo tiri fuori il cane smette di mangiare, scegline uno meno gradito oppure comincia con un paio di calzini vecchi. Se è fissato con i giochi, fai tenere il gioco a un aiutante dall'altra parte della stanza e premialo perché lo vede da lì.",
+      "en": "Using a toy that is too exciting: if your dog stops eating when you bring it out, choose a lower-value one or start with an old pair of socks. If they are obsessed with toys, have a helper hold the toy on the other side of the room and reward your dog for seeing it from there."
+    }
   ],
   "videos": [
     { "videoId": "5tZMyzSY4JI" },
-    { "videoId": "G0Z3SFT8U0g", "label": "Le distrazioni con i giochi: gioco mostrato, posato, lanciato, e il gioco che suona" }
+    {
+      "videoId": "G0Z3SFT8U0g",
+      "label": {
+        "it": "Le distrazioni con i giochi: gioco mostrato, posato, lanciato, e il gioco che suona",
+        "en": "Distractions with toys: the toy shown, set down, tossed, and the squeaky toy"
+      }
+    }
   ]
 }

@@ -1,63 +1,110 @@
 {
   "id": "marcatore-calmo",
   "moduleId": "calma",
-  "title": "Marcatore calmo",
-  "summary": "Il cane impara una parola che annuncia un rinforzo portato fino a lui con lentezza: sentirla lo calma, e lo rende più tranquillo anche verso il bocconcino o il gioco che sta per ricevere. Serve per usare cibo e giochi nell'addestramento senza che eccitazione e frustrazione lo intralcino.",
-  "goal": "Quando sente il marcatore calmo il cane resta tranquillo e aspetta che il rinforzo arrivi da lui, invece di scattare per prenderlo.",
+  "title": { "it": "Marcatore calmo", "en": "Calm marker" },
+  "summary": {
+    "it": "Il cane impara una parola che annuncia un rinforzo portato fino a lui con lentezza: sentirla lo calma, e lo rende più tranquillo anche verso il bocconcino o il gioco che sta per ricevere. Serve per usare cibo e giochi nell'addestramento senza che eccitazione e frustrazione lo intralcino.",
+    "en": "Your dog learns a word that announces a reinforcer brought slowly all the way to them: hearing it calms them down, and also makes them calmer about the treat or toy they are about to get. It lets you use food and toys in training without excitement and frustration getting in the way."
+  },
+  "goal": {
+    "it": "Quando sente il marcatore calmo il cane resta tranquillo e aspetta che il rinforzo arrivi da lui, invece di scattare per prenderlo.",
+    "en": "When they hear the calm marker, your dog stays calm and waits for the reinforcer to come to them, instead of darting to grab it."
+  },
   "prerequisites": [],
-  "equipment": ["Bocconcini poco graditi"],
+  "equipment": [
+    { "it": "Bocconcini poco graditi", "en": "Low-value treats" }
+  ],
   "steps": [
     {
-      "text": "Scegli un momento della giornata in cui il cane è calmo e usa bocconcini poco graditi. Di' il marcatore calmo, per esempio «bene», e poi porta lentamente il bocconcino fino a lui.",
+      "text": {
+        "it": "Scegli un momento della giornata in cui il cane è calmo e usa bocconcini poco graditi. Di' il marcatore calmo, per esempio «bene», e poi porta lentamente il bocconcino fino a lui.",
+        "en": "Pick a time of day when your dog is calm and use low-value treats. Say the calm marker, for example “good”, then slowly bring the treat all the way to them."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 119
     },
     {
-      "text": "Dopo qualche ripetizione chiedigli un comportamento calmo che conosce già, come il terra o il relax: di' il marcatore e portagli lentamente il bocconcino.",
+      "text": {
+        "it": "Dopo qualche ripetizione chiedigli un comportamento calmo che conosce già, come il terra o il relax: di' il marcatore e portagli lentamente il bocconcino.",
+        "en": "After a few repetitions, ask for a calm behavior they already know, such as a down or a settle: say the marker and slowly bring them the treat."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 130
     },
     {
-      "text": "Fai un gioco di autocontrollo: tieni un bocconcino poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando il cane ti guarda negli occhi, di' il marcatore e portagliene lentamente uno; se lo prende con troppa foga, posalo a terra.",
+      "text": {
+        "it": "Fai un gioco di autocontrollo: tieni un bocconcino poco gradito in ciascuna mano, con le braccia aperte ai lati. Quando il cane ti guarda negli occhi, di' il marcatore e portagliene lentamente uno; se lo prende con troppa foga, posalo a terra.",
+        "en": "Play an impulse control game: hold a low-value treat in each hand, with your arms out to the sides. When your dog looks you in the eyes, say the marker and slowly bring them one; if they take it too eagerly, put it on the floor."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 153
     },
     {
-      "text": "Usalo per costruire la durata senza frustrazione, per esempio con il cane che tiene la testa contro la tua gamba: tieni più bocconcini in mano e dagliene uno alla volta, con il marcatore e poi la mano che si muove piano. Quando regge, sposta lontano da lui la mano con i bocconcini: se si gira a guardarli, chiedigli di nuovo di toccare la gamba.",
+      "text": {
+        "it": "Usalo per costruire la durata senza frustrazione, per esempio con il cane che tiene la testa contro la tua gamba: tieni più bocconcini in mano e dagliene uno alla volta, con il marcatore e poi la mano che si muove piano. Quando regge, sposta lontano da lui la mano con i bocconcini: se si gira a guardarli, chiedigli di nuovo di toccare la gamba.",
+        "en": "Use it to build duration without frustration, for example while your dog keeps their head against your leg: hold several treats in your hand and give them one at a time, with the marker first and then your hand moving slowly. When they can hold it, move the hand with the treats away from them: if they turn to look at it, ask them to touch your leg again."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 196
     },
     {
-      "text": "Se durante una sessione si eccita troppo per il cibo, fai una pausa finché si calma, oppure lavora solo su comportamenti calmi, come il terra, il relax sul tappetino o la manipolazione, con il marcatore calmo e il bocconcino portato fino a lui. Aiutalo anche con il corpo: sospira, sbatti le palpebre, muoviti piano.",
+      "text": {
+        "it": "Se durante una sessione si eccita troppo per il cibo, fai una pausa finché si calma, oppure lavora solo su comportamenti calmi, come il terra, il relax sul tappetino o la manipolazione, con il marcatore calmo e il bocconcino portato fino a lui. Aiutalo anche con il corpo: sospira, sbatti le palpebre, muoviti piano.",
+        "en": "If they get too excited about the food during a session, take a break until they calm down, or work only on calm behaviors, such as a down, settling on a mat or handling, with the calm marker and the treat brought to them. Help them with your body too: sigh, blink, move slowly."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 419
     },
     {
-      "text": "Se non stacca gli occhi dalla mano con il cibo, aspetta che ti guardi negli occhi prima di dire il marcatore. Se dopo torna subito a guardare il cibo, è ancora molto eccitato.",
+      "text": {
+        "it": "Se non stacca gli occhi dalla mano con il cibo, aspetta che ti guardi negli occhi prima di dire il marcatore. Se dopo torna subito a guardare il cibo, è ancora molto eccitato.",
+        "en": "If they can't take their eyes off the hand with the food, wait for them to look you in the eyes before you say the marker. If they go straight back to looking at the food afterwards, they are still very excited."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 495
     },
     {
-      "text": "Comincia i comportamenti nuovi con il cane calmo e il marcatore calmo: velocità ed entusiasmo si aggiungono dopo. Se un comportamento allenato a lungo in situazioni eccitanti ora lo agita, torna a premiarlo con consegne lente.",
+      "text": {
+        "it": "Comincia i comportamenti nuovi con il cane calmo e il marcatore calmo: velocità ed entusiasmo si aggiungono dopo. Se un comportamento allenato a lungo in situazioni eccitanti ora lo agita, torna a premiarlo con consegne lente.",
+        "en": "Start new behaviors with a calm dog and the calm marker: speed and enthusiasm can be added later. If a behavior that was trained for a long time in exciting situations now winds them up, go back to rewarding it with slow deliveries."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 538
     }
   ],
-  "criteria": "Al marcatore calmo il cane resta fermo e tranquillo mentre il bocconcino arriva, anche dentro un comportamento di durata.",
+  "criteria": {
+    "it": "Al marcatore calmo il cane resta fermo e tranquillo mentre il bocconcino arriva, anche dentro un comportamento di durata.",
+    "en": "At the calm marker your dog stays still and calm while the treat arrives, even in the middle of a duration behavior."
+  },
   "mistakes": [
-    "Allontanare il rinforzo dal cane o lanciarlo: il movimento che si allontana lo eccita, quello lento che va verso di lui lo calma.",
-    "Usare lo stesso marcatore per la calma e per le attività eccitanti: ogni marcatore finisce per suscitare un'emozione. Per i cani dell'autrice il clicker e «yes» sono marcatori eccitanti, seguiti da un bocconcino che si allontana.",
-    "Voler eccitare per forza ogni cane: con alcuni non serve mai, e si lavora soltanto sulla calma."
+    {
+      "it": "Allontanare il rinforzo dal cane o lanciarlo: il movimento che si allontana lo eccita, quello lento che va verso di lui lo calma.",
+      "en": "Moving the reinforcer away from your dog or tossing it: movement away from them excites them, slow movement toward them calms them."
+    },
+    {
+      "it": "Usare lo stesso marcatore per la calma e per le attività eccitanti: ogni marcatore finisce per suscitare un'emozione. Per i cani dell'autrice il clicker e «yes» sono marcatori eccitanti, seguiti da un bocconcino che si allontana.",
+      "en": "Using the same marker for calmness and for exciting activities: every marker ends up triggering an emotion. For the author's dogs the clicker and “yes” are exciting markers, followed by a treat that moves away."
+    },
+    {
+      "it": "Voler eccitare per forza ogni cane: con alcuni non serve mai, e si lavora soltanto sulla calma.",
+      "en": "Feeling you have to get every dog excited: with some dogs it is never needed, and you only work on calmness."
+    }
   ],
   "videos": [
     { "videoId": "zmEzQpyJosY" },
     {
       "videoId": "Is3CVqvfOn8",
-      "label": "Consiglio da un seminario, 2014: perché tenere distinti i marcatori calmi da quelli eccitanti"
+      "label": {
+        "it": "Consiglio da un seminario, 2014: perché tenere distinti i marcatori calmi da quelli eccitanti",
+        "en": "Tip from a 2014 seminar: why calm markers should be kept separate from exciting ones"
+      }
     },
     {
       "videoId": "xRo8FOO7liM",
-      "label": "Estratto da una conferenza: lo stesso bocconcino calma o eccita a seconda di come ti muovi"
+      "label": {
+        "it": "Estratto da una conferenza: lo stesso bocconcino calma o eccita a seconda di come ti muovi",
+        "en": "Clip from a conference talk: the same treat calms or excites depending on how you move"
+      }
     }
   ]
 }

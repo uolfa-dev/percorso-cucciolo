@@ -1,11 +1,13 @@
 import { describe, expect, it } from 'vitest'
-import type { Lesson, Video } from '../../src/content/schema.ts'
+import type { Lesson, Stage, Video } from '../../src/content/schema.ts'
 import { checkContent, type RawContent } from './content-checks.ts'
 import { computeCoverage } from './coverage.ts'
 
 const V1 = 'aaaaaaaaaa1'
 const V2 = 'aaaaaaaaaa2'
 const SHORT = 'ssssssssss1'
+
+const both = (text: string) => ({ it: text, en: text })
 
 function video(id: string, extra: Partial<Video> = {}): Video {
   return { id, title: `Video ${id}`, publishedAt: null, durationSec: 300, kind: 'tutorial', playlists: [], hasTranscript: false, ...extra }
@@ -15,30 +17,29 @@ function lesson(id: string, extra: Partial<Lesson> = {}): Lesson {
   return {
     id,
     moduleId: 'calma',
-    title: 'Titolo',
-    summary: 'Riassunto',
-    goal: 'Obiettivo',
+    title: both('Titolo'),
+    summary: both('Riassunto'),
+    goal: both('Obiettivo'),
     prerequisites: [],
     equipment: [],
     sessionMinutes: 5,
-    steps: [{ text: 'uno' }, { text: 'due' }, { text: 'tre', videoId: V1, startSec: 10 }],
-    criteria: 'Criterio',
+    steps: [{ text: both('uno') }, { text: both('due') }, { text: both('tre'), videoId: V1, startSec: 10 }],
+    criteria: both('Criterio'),
     mistakes: [],
     videos: [{ videoId: V1 }],
     ...extra,
   }
 }
 
+function stage(id: string, kind: Stage['kind'], lessonIds: string[]): Stage {
+  return { id, title: both(id), description: both('Tappa'), kind, lessonIds }
+}
+
 function raw(lessons: Lesson[], extra: Partial<RawContent> = {}): RawContent {
   return {
     videos: [video(V1), video(V2), video(SHORT, { kind: 'short', durationSec: null })],
-    modules: [{ id: 'calma', title: 'Calma', description: 'Descrizione', order: 1 }],
-    path: {
-      stages: [
-        { id: 'uno', title: 'Uno', description: 'Prima tappa', kind: 'core', lessonIds: lessons.map((l) => l.id) },
-        { id: 'extra', title: 'Extra', description: 'Approfondimenti', kind: 'extra', lessonIds: [] },
-      ],
-    },
+    modules: [{ id: 'calma', title: both('Calma'), description: both('Descrizione'), order: 1 }],
+    path: { stages: [stage('uno', 'core', lessons.map((l) => l.id)), stage('extra', 'extra', [])] },
     assignments: {},
     lessonFiles: lessons.map((l) => ({ file: `${l.moduleId}/${l.id}.json`, json: l })),
     ...extra,
@@ -57,12 +58,20 @@ describe('checkContent', () => {
   })
 
   it('segnala gli errori di schema della singola lezione', () => {
-    expect(errorsOf(raw([lesson('a', { steps: [{ text: 'solo uno' }] })]))).toContain('lessons/calma/a.json')
-    expect(errorsOf(raw([lesson('a', { steps: [{ text: 'uno' }, { text: 'due' }, { text: 'tre', startSec: 5 }] })]))).toContain(
-      'startSec richiede videoId',
-    )
+    expect(errorsOf(raw([lesson('a', { steps: [{ text: both('solo uno') }] })]))).toContain('lessons/calma/a.json')
+    const stepWithoutVideo = [{ text: both('uno') }, { text: both('due') }, { text: both('tre'), startSec: 5 }]
+    expect(errorsOf(raw([lesson('a', { steps: stepWithoutVideo })]))).toContain('startSec richiede videoId')
     const withTypo = { ...lesson('a'), prerequisite: [] }
     expect(errorsOf(raw([lesson('a')], { lessonFiles: [{ file: 'calma/a.json', json: withTypo }] }))).toContain('prerequisite')
+  })
+
+  it('richiede ogni testo nelle due lingue: lezioni, moduli e tappe', () => {
+    const onlyItalian = { ...lesson('a'), criteria: { it: 'Criterio' } }
+    expect(errorsOf(raw([lesson('a')], { lessonFiles: [{ file: 'calma/a.json', json: onlyItalian }] }))).toContain('criteria.en')
+    const modules = [{ id: 'calma', title: 'Calma', description: both('Descrizione'), order: 1 }]
+    expect(errorsOf(raw([lesson('a')], { modules }))).toContain('modules.json')
+    const stages = [{ ...stage('uno', 'core', ['a']), description: { it: 'Tappa', en: '' } }]
+    expect(errorsOf(raw([lesson('a')], { path: { stages } }))).toContain('stages[0].description.en')
   })
 
   it('richiede che il file si chiami come la lezione e stia nella cartella del modulo', () => {
@@ -77,16 +86,11 @@ describe('checkContent', () => {
 
   it('richiede ogni lezione in una sola tappa', () => {
     const none = raw([lesson('a')])
-    none.path = { stages: [{ id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: [] }] }
+    none.path = { stages: [stage('uno', 'core', [])] }
     expect(errorsOf(none)).toContain('una sola tappa di path.json (trovate: 0)')
 
     const twice = raw([lesson('a')])
-    twice.path = {
-      stages: [
-        { id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: ['a'] },
-        { id: 'due', title: 'Due', description: 'Tappa', kind: 'extra', lessonIds: ['a', 'fantasma'] },
-      ],
-    }
+    twice.path = { stages: [stage('uno', 'core', ['a']), stage('due', 'extra', ['a', 'fantasma'])] }
     expect(errorsOf(twice)).toContain('una sola tappa di path.json (trovate: 2)')
     expect(errorsOf(twice)).toContain('lezione inesistente fantasma')
   })
@@ -98,12 +102,7 @@ describe('checkContent', () => {
     )
 
     const coreNeedsExtra = raw([lesson('a', { prerequisites: ['b'] }), lesson('b')])
-    coreNeedsExtra.path = {
-      stages: [
-        { id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: ['a'] },
-        { id: 'due', title: 'Due', description: 'Tappa', kind: 'extra', lessonIds: ['b'] },
-      ],
-    }
+    coreNeedsExtra.path = { stages: [stage('uno', 'core', ['a']), stage('due', 'extra', ['b'])] }
     expect(errorsOf(coreNeedsExtra)).toContain('prerequisito fuori dal percorso core (b)')
   })
 
@@ -138,7 +137,7 @@ describe('checkContent', () => {
 
   it('in modalità parziale controlla le lezioni caricate senza percorso né prerequisiti', () => {
     const content = raw([lesson('a', { prerequisites: ['non-caricata'], videos: [{ videoId: V1, startSec: 300 }] })])
-    content.path = { stages: [{ id: 'uno', title: 'Uno', description: 'Tappa', kind: 'core', lessonIds: ['altra'] }] }
+    content.path = { stages: [stage('uno', 'core', ['altra'])] }
     expect(checkContent(content, { partial: true }).errors).toEqual([
       `lessons/calma/a.json: startSec 300 oltre la durata di ${V1} (300 s)`,
     ])
@@ -147,8 +146,9 @@ describe('checkContent', () => {
 
 describe('computeCoverage', () => {
   it('conta coperti, esclusi e in sospeso, ignorando Shorts e bozze', () => {
+    const draft = lesson('b', { draft: true, videos: [{ videoId: V2 }], steps: [{ text: both('uno') }, { text: both('due') }, { text: both('tre') }] })
     const { content } = checkContent(
-      raw([lesson('a'), lesson('b', { draft: true, videos: [{ videoId: V2 }], steps: [{ text: 'uno' }, { text: 'due' }, { text: 'tre' }] })], {
+      raw([lesson('a'), draft], {
         videos: [video(V1), video(V2), video('cccccccccc3'), video(SHORT, { kind: 'short' })],
         assignments: { [V2]: { module: 'calma' }, cccccccccc3: { exclude: 'promo' } },
       }),

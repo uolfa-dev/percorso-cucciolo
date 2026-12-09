@@ -1,63 +1,110 @@
 {
   "id": "lascia-cani-e-persone",
   "moduleId": "calma",
-  "title": "Lascia cani e persone",
-  "summary": "Il cane impara che «lascia» vale anche per le persone e per gli altri cani: al segnale si gira via e ti segue. Se è stato insegnato solo con il rinforzo positivo, è utile con i cani reattivi e con quelli troppo socievoli: ogni volta che lo usi leghi la persona o il cane a un segnale che per lui è piacevole.",
-  "goal": "Al segnale «lascia» il cane si gira via da una persona o da un altro cane e si allontana con te.",
+  "title": { "it": "Lascia cani e persone", "en": "Leave it: dogs and people" },
+  "summary": {
+    "it": "Il cane impara che «lascia» vale anche per le persone e per gli altri cani: al segnale si gira via e ti segue. Se è stato insegnato solo con il rinforzo positivo, è utile con i cani reattivi e con quelli troppo socievoli: ogni volta che lo usi leghi la persona o il cane a un segnale che per lui è piacevole.",
+    "en": "Your dog learns that “leave it” also applies to people and other dogs: on the cue they turn away and follow you. If it has been taught with positive reinforcement only, it is useful with reactive dogs and with overly social ones: every time you use it, you pair the person or dog with a cue that feels good to them."
+  },
+  "goal": {
+    "it": "Al segnale «lascia» il cane si gira via da una persona o da un altro cane e si allontana con te.",
+    "en": "On the cue “leave it” your dog turns away from a person or another dog and moves off with you."
+  },
   "prerequisites": ["lascia"],
   "equipment": [
-    "Bocconcini",
-    "Clicker o un altro marcatore",
-    "Guinzaglio e pettorina",
-    "Un aiutante, prima con del cibo in mano e poi con un cane con cui il tuo è a suo agio"
+    { "it": "Bocconcini", "en": "Treats" },
+    { "it": "Clicker o un altro marcatore", "en": "A clicker or another marker" },
+    { "it": "Guinzaglio e pettorina", "en": "Leash and harness" },
+    {
+      "it": "Un aiutante, prima con del cibo in mano e poi con un cane con cui il tuo è a suo agio",
+      "en": "A helper, first holding food and then with a dog yours is comfortable with"
+    }
   ],
   "steps": [
     {
-      "text": "Ripassa il «lascia» davanti al cibo, poi esercitalo davanti a una persona che tiene del cibo in mano.",
+      "text": {
+        "it": "Ripassa il «lascia» davanti al cibo, poi esercitalo davanti a una persona che tiene del cibo in mano.",
+        "en": "Review “leave it” with food, then practice it with a person holding food in their hand."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 23
     },
     {
-      "text": "Se il cane ha paura delle persone, comincia con una persona che gli piace e poi esercitati con altre persone, a distanza.",
+      "text": {
+        "it": "Se il cane ha paura delle persone, comincia con una persona che gli piace e poi esercitati con altre persone, a distanza.",
+        "en": "If your dog is afraid of people, start with a person they like and then practice with other people, at a distance."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 48
     },
     {
-      "text": "Se non si gira quando dici «lascia», incoraggialo con la voce, oppure cammina all'indietro allontanandoti dalla distrazione, con il cane al guinzaglio e con la pettorina. Se continua a succedere, lavora da più lontano e poi riavvicinati.",
+      "text": {
+        "it": "Se non si gira quando dici «lascia», incoraggialo con la voce, oppure cammina all'indietro allontanandoti dalla distrazione, con il cane al guinzaglio e con la pettorina. Se continua a succedere, lavora da più lontano e poi riavvicinati.",
+        "en": "If they don't turn when you say “leave it”, encourage them with your voice, or walk backward away from the distraction, with your dog on leash and wearing a harness. If it keeps happening, work from farther away and then move closer again."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 58
     },
     {
-      "text": "Passa a una persona che non ha nulla in mano.",
+      "text": {
+        "it": "Passa a una persona che non ha nulla in mano.",
+        "en": "Move on to a person with nothing in their hands."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 79
     },
     {
-      "text": "Passa a una persona con un cane. Nelle prime sessioni scegli il cane con cui il tuo è più a suo agio, uno con cui vive o un suo amico; se non lo è con nessuno, lavora alla distanza a cui resta tranquillo, anche 9 metri o più.",
+      "text": {
+        "it": "Passa a una persona con un cane. Nelle prime sessioni scegli il cane con cui il tuo è più a suo agio, uno con cui vive o un suo amico; se non lo è con nessuno, lavora alla distanza a cui resta tranquillo, anche 9 metri o più.",
+        "en": "Move on to a person with a dog. In the first sessions choose the dog yours is most comfortable with, one they live with or a friend of theirs; if they are not comfortable with any dog, work at the distance where they stay calm, even 30 feet (9 meters) or more."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 91
     },
     {
-      "text": "Se è a suo agio con l'altro cane, cammina dritto verso di lui, di' «lascia» e torna nella direzione opposta. Usa il marcatore e premia anche quando cammina con il guinzaglio lento e quando sceglie da solo di lasciar perdere l'altro cane.",
+      "text": {
+        "it": "Se è a suo agio con l'altro cane, cammina dritto verso di lui, di' «lascia» e torna nella direzione opposta. Usa il marcatore e premia anche quando cammina con il guinzaglio lento e quando sceglie da solo di lasciar perdere l'altro cane.",
+        "en": "If they are comfortable with the other dog, walk straight toward that dog, say “leave it” and turn back the other way. Also mark and reward when they walk on a loose leash and when they choose on their own to ignore the other dog."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 123
     },
     {
-      "text": "Quando va bene, alza il criterio: chiedi più durata, aggiungi distrazioni come un cane che abbaia e infine prova senza guinzaglio.",
+      "text": {
+        "it": "Quando va bene, alza il criterio: chiedi più durata, aggiungi distrazioni come un cane che abbaia e infine prova senza guinzaglio.",
+        "en": "When that goes well, raise criteria: ask for more duration, add distractions such as a barking dog and finally try it off leash."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 147
     },
     {
-      "text": "Con un cane troppo socievole, usa «lascia» per allontanarlo da una persona che lo eccita troppo. Se la persona e il cane gli piacciono molto, puoi premiare il buon comportamento dandogli il permesso di andare a salutare.",
+      "text": {
+        "it": "Con un cane troppo socievole, usa «lascia» per allontanarlo da una persona che lo eccita troppo. Se la persona e il cane gli piacciono molto, puoi premiare il buon comportamento dandogli il permesso di andare a salutare.",
+        "en": "With an overly social dog, use “leave it” to move them away from a person who gets them too excited. If they really like the person and the dog, you can reward good behavior by giving them permission to go and say hello."
+      },
       "videoId": "6jYfKK17ZBs",
       "startSec": 241
     }
   ],
-  "criteria": "Il cane si gira via da persone e cani appena dici «lascia» e continua a lasciarli stare, anche se l'altro cane abbaia e anche senza guinzaglio.",
+  "criteria": {
+    "it": "Il cane si gira via da persone e cani appena dici «lascia» e continua a lasciarli stare, anche se l'altro cane abbaia e anche senza guinzaglio.",
+    "en": "Your dog turns away from people and dogs as soon as you say “leave it” and keeps leaving them alone, even if the other dog barks and even off leash."
+  },
   "mistakes": [
-    "Insegnare a lasciare con l'intimidazione, per esempio con un «no» o con uno strattone al guinzaglio: il cane prova verso il segnale un'emozione simile a quella della punizione e finisce per associarla anche al cane o alla persona davanti a cui lo usi. Questo ostacola il lavoro per renderlo più socievole e a suo agio con persone e cani.",
-    "Credere che la punizione funzioni perché il cane smette: paura e reattività sono gli effetti di un problema che sta sotto, e così ne sopprimi i sintomi senza affrontare la causa."
+    {
+      "it": "Insegnare a lasciare con l'intimidazione, per esempio con un «no» o con uno strattone al guinzaglio: il cane prova verso il segnale un'emozione simile a quella della punizione e finisce per associarla anche al cane o alla persona davanti a cui lo usi. Questo ostacola il lavoro per renderlo più socievole e a suo agio con persone e cani.",
+      "en": "Teaching leave it through intimidation, for example with a “no” or a leash jerk: your dog comes to feel about the cue much as they feel about the punishment, and ends up associating that feeling with the dog or person you use it around. That gets in the way of helping them become more social and comfortable with people and dogs."
+    },
+    {
+      "it": "Credere che la punizione funzioni perché il cane smette: paura e reattività sono gli effetti di un problema che sta sotto, e così ne sopprimi i sintomi senza affrontare la causa.",
+      "en": "Believing punishment works because your dog stops: fear and reactivity are the effects of an underlying problem, and this way you suppress the symptoms without addressing the cause."
+    }
   ],
-  "safetyNote": "Se temi che il cane possa mordere l'altro cane o la persona, resta a una distanza da cui non può raggiungerli e mettigli per precauzione una museruola sicura. Se è reattivo o difende cibo o spazi, non avvicinarti fino al punto in cui reagisce: esercita il segnale alla distanza a cui resta tranquillo.",
-  "videos": [{ "videoId": "6jYfKK17ZBs" }]
+  "safetyNote": {
+    "it": "Se temi che il cane possa mordere l'altro cane o la persona, resta a una distanza da cui non può raggiungerli e mettigli per precauzione una museruola sicura. Se è reattivo o difende cibo o spazi, non avvicinarti fino al punto in cui reagisce: esercita il segnale alla distanza a cui resta tranquillo.",
+    "en": "If you worry that your dog might bite the other dog or the person, stay at a distance from which they can't reach them and, as a precaution, have your dog wear a safe muzzle. If they are reactive or guard food or space, don't get so close that they react: practice the cue at the distance where they stay calm."
+  },
+  "videos": [
+    { "videoId": "6jYfKK17ZBs" }
+  ]
 }

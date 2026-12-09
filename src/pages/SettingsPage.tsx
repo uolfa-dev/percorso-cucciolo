@@ -1,12 +1,17 @@
 import { useRef, useState, type ChangeEvent } from 'react'
+import { LANGUAGES } from '../content/schema.ts'
+import { LANGUAGE_NAMES } from '../i18n/strings.ts'
+import { useI18n } from '../i18n/useI18n.ts'
 import { createBackup, parseBackup } from '../logic/backup.ts'
 import { toLocalIsoDate } from '../logic/format.ts'
 import { useAppStore } from '../store/useAppStore.ts'
 import ui from '../ui.module.css'
 
 export function SettingsPage() {
+  const { language, t } = useI18n()
   const dogName = useAppStore((state) => state.settings.dogName)
   const setDogName = useAppStore((state) => state.setDogName)
+  const setLanguage = useAppStore((state) => state.setLanguage)
   const replaceData = useAppStore((state) => state.replaceData)
   const resetData = useAppStore((state) => state.resetData)
   const fileInputRef = useRef<HTMLInputElement>(null)
@@ -31,32 +36,40 @@ export function SettingsPage() {
     if (!file) return
     const result = parseBackup(await file.text())
     if (!result.ok) {
-      setMessage({ error: true, text: `Backup non valido, nessun dato modificato.\n${result.error}` })
+      setMessage({ error: true, text: `${t.settings.invalid}\n${result.details ?? t.settings.notJson}` })
       return
     }
     const { diary, progress } = result.data
-    const summary = `voci di diario: ${diary.length}, lezioni con progressi: ${Object.keys(progress).length}`
-    if (!window.confirm(`Sostituire tutti i dati di questo dispositivo con il backup (${summary})?`)) return
+    const summary = t.settings.summary(diary.length, Object.keys(progress).length)
+    if (!window.confirm(t.settings.confirmImport(summary))) return
     replaceData(result.data)
-    setMessage({ error: false, text: `Backup importato (${summary}).` })
+    setMessage({ error: false, text: t.settings.imported(summary) })
   }
 
   function reset() {
-    if (!window.confirm('Cancellare progressi, diario e impostazioni da questo dispositivo? Non si può annullare.')) return
+    if (!window.confirm(t.settings.confirmReset)) return
     resetData()
-    setMessage({ error: false, text: 'Dati azzerati.' })
+    setMessage({ error: false, text: t.settings.resetDone })
+  }
+
+  function changeLanguage(event: ChangeEvent<HTMLSelectElement>) {
+    const next = LANGUAGES.find((code) => code === event.target.value)
+    if (!next) return
+    setLanguage(next)
+    // Il messaggio mostrato è scritto nella lingua precedente
+    setMessage(null)
   }
 
   return (
     <div className={ui.page}>
-      <h1 className={ui.title}>Impostazioni</h1>
+      <h1 className={ui.title}>{t.settings.title}</h1>
 
       <section className={ui.card} aria-labelledby="settings-dog">
         <h2 id="settings-dog" className={ui.sectionTitle}>
-          Il tuo cane
+          {t.settings.dog}
         </h2>
         <label className={ui.field}>
-          Nome
+          {t.settings.name}
           <input
             className={ui.input}
             type="text"
@@ -68,23 +81,33 @@ export function SettingsPage() {
         </label>
       </section>
 
+      <section className={ui.card} aria-labelledby="settings-language">
+        <h2 id="settings-language" className={ui.sectionTitle}>
+          {t.settings.language}
+        </h2>
+        <select className={ui.input} aria-labelledby="settings-language" value={language} onChange={changeLanguage}>
+          {LANGUAGES.map((code) => (
+            <option key={code} value={code} lang={code}>
+              {LANGUAGE_NAMES[code]}
+            </option>
+          ))}
+        </select>
+      </section>
+
       <section className={ui.card} aria-labelledby="settings-data">
         <h2 id="settings-data" className={ui.sectionTitle}>
-          Dati
+          {t.settings.data}
         </h2>
-        <p className={ui.muted}>
-          Progressi e diario restano solo su questo dispositivo. Esporta un backup ogni tanto: serve anche per portare
-          i dati su un altro telefono.
-        </p>
+        <p className={ui.muted}>{t.settings.dataIntro}</p>
         <div className={ui.row}>
           <button type="button" className={ui.button} onClick={exportBackup}>
-            Esporta backup
+            {t.settings.exportBackup}
           </button>
           <button type="button" className={ui.button} onClick={() => fileInputRef.current?.click()}>
-            Importa backup
+            {t.settings.importBackup}
           </button>
           <button type="button" className={ui.buttonDanger} onClick={reset}>
-            Azzera dati
+            {t.settings.reset}
           </button>
           <input ref={fileInputRef} type="file" accept="application/json,.json" hidden onChange={importBackup} />
         </div>
@@ -97,22 +120,20 @@ export function SettingsPage() {
 
       <section className={ui.card} aria-labelledby="settings-credits">
         <h2 id="settings-credits" className={ui.sectionTitle}>
-          Crediti
+          {t.settings.credits}
         </h2>
         <p>
-          Le lezioni sono riassunti originali dei video gratuiti del canale YouTube{' '}
+          {t.settings.creditsText.before}
           <a href="https://www.youtube.com/@kikopup" target="_blank" rel="noopener noreferrer">
             Kikopup
-          </a>{' '}
-          di Emily Larlham (
+          </a>
+          {t.settings.creditsText.middle}
           <a href="https://dogmantics.com/" target="_blank" rel="noopener noreferrer">
             Dogmantics
           </a>
-          ). Ogni lezione rimanda ai video da cui è tratta.
+          {t.settings.creditsText.after}
         </p>
-        <p className={ui.muted}>
-          Progetto personale non ufficiale, non affiliato a Emily Larlham né a Dogmantics.
-        </p>
+        <p className={ui.muted}>{t.settings.disclaimer}</p>
       </section>
     </div>
   )

@@ -1,70 +1,126 @@
 {
   "id": "relax",
   "moduleId": "calma",
-  "title": "Relax",
-  "summary": "Il cane impara a sdraiarsi su un tappetino e a rilassarsi davvero, anche quando hai del cibo con te. Serve quando ti siedi al bar o ti fermi a parlare con qualcuno, e rende più facile insegnare le posizioni da tenere a lungo.",
-  "goal": "Il cane si sdraia sul tappetino e si rilassa ai tuoi piedi quando ti siedi o resti fermo, senza fissare il cibo.",
+  "title": { "it": "Relax", "en": "Settle" },
+  "summary": {
+    "it": "Il cane impara a sdraiarsi su un tappetino e a rilassarsi davvero, anche quando hai del cibo con te. Serve quando ti siedi al bar o ti fermi a parlare con qualcuno, e rende più facile insegnare le posizioni da tenere a lungo.",
+    "en": "Your dog learns to lie down on a mat and truly relax, even when you have food on you. It is useful when you sit at a café or stop to talk to someone, and it makes it easier to teach positions that have to be held for a long time."
+  },
+  "goal": {
+    "it": "Il cane si sdraia sul tappetino e si rilassa ai tuoi piedi quando ti siedi o resti fermo, senza fissare il cibo.",
+    "en": "Your dog lies down on the mat and relaxes at your feet when you sit or stand still, without staring at the food."
+  },
   "prerequisites": ["cattura-della-calma"],
-  "equipment": ["Bocconcini", "Un tappetino", "Guinzaglio e pettorina", "Una sedia"],
+  "equipment": [
+    { "it": "Bocconcini", "en": "Treats" },
+    { "it": "Un tappetino", "en": "A mat" },
+    { "it": "Guinzaglio e pettorina", "en": "Leash and harness" },
+    { "it": "Una sedia", "en": "A chair" }
+  ],
   "steps": [
     {
-      "text": "Prima di usare il tappetino, per qualche giorno premia soltanto i momenti in cui il cane si sdraia tranquillo in casa, senza altro addestramento: ad alcuni clienti l'autrice consiglia almeno cinque giorni.",
+      "text": {
+        "it": "Prima di usare il tappetino, per qualche giorno premia soltanto i momenti in cui il cane si sdraia tranquillo in casa, senza altro addestramento: ad alcuni clienti l'autrice consiglia almeno cinque giorni.",
+        "en": "Before using the mat, for a few days only reward the moments when your dog lies down quietly around the house, with no other training: the author advises some clients to do this for at least five days."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 192
     },
     {
-      "text": "Guida il cane con il bocconcino sul tappetino e poi nella posizione a terra, e lascia il bocconcino con calma tra le sue zampe.",
+      "text": {
+        "it": "Guida il cane con il bocconcino sul tappetino e poi nella posizione a terra, e lascia il bocconcino con calma tra le sue zampe.",
+        "en": "Lure your dog onto the mat with a treat and then into a down, and calmly leave the treat between their paws."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 301
     },
     {
-      "text": "Finché resta rilassato sul tappetino, continua a posargli con calma un bocconcino tra le zampe; per farlo alzare puoi usare un segnale di rilascio come «libero».",
+      "text": {
+        "it": "Finché resta rilassato sul tappetino, continua a posargli con calma un bocconcino tra le zampe; per farlo alzare puoi usare un segnale di rilascio come «libero».",
+        "en": "As long as they stay relaxed on the mat, keep calmly placing a treat between their paws; to get them up you can use a release cue such as “free”."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 324
     },
     {
-      "text": "Scegli il segnale: un segnale vocale detto quando il cane si rilassa sul tappetino (l'autrice usa «vai al tappetino»), oppure la situazione stessa, cioè tu che resti a lungo fermo, in piedi o seduto, con il cane al guinzaglio.",
+      "text": {
+        "it": "Scegli il segnale: un segnale vocale detto quando il cane si rilassa sul tappetino (l'autrice usa «vai al tappetino»), oppure la situazione stessa, cioè tu che resti a lungo fermo, in piedi o seduto, con il cane al guinzaglio.",
+        "en": "Choose the cue: a verbal cue said when your dog relaxes on the mat (the author uses “go to your mat”), or the situation itself, meaning you standing or sitting still for a long time with your dog on leash."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 409
     },
     {
-      "text": "Metti il tappetino sotto una sedia e il cane al guinzaglio con la pettorina: cammina verso la sedia e, quando arriva sul tappetino, dagli il segnale «terra». Dopo più ripetizioni non darlo e guarda se si sdraia da solo.",
+      "text": {
+        "it": "Metti il tappetino sotto una sedia e il cane al guinzaglio con la pettorina: cammina verso la sedia e, quando arriva sul tappetino, dagli il segnale «terra». Dopo più ripetizioni non darlo e guarda se si sdraia da solo.",
+        "en": "Put the mat under a chair and your dog on leash with a harness: walk toward the chair and, when they get onto the mat, give the cue “down”. After several repetitions, don't give it and see whether they lie down on their own."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 451
     },
     {
-      "text": "Quando si sdraia sul tappetino da solo o al tuo segnale, siediti sulla sedia con il tappetino ai tuoi piedi: ogni volta che lo vedi rilassato, e non fissa il cibo, usa il marcatore calmo e posagli un bocconcino tra le zampe.",
+      "text": {
+        "it": "Quando si sdraia sul tappetino da solo o al tuo segnale, siediti sulla sedia con il tappetino ai tuoi piedi: ogni volta che lo vedi rilassato, e non fissa il cibo, usa il marcatore calmo e posagli un bocconcino tra le zampe.",
+        "en": "When they lie down on the mat on their own or on your cue, sit on the chair with the mat at your feet: every time you see them relaxed, and not staring at the food, use the calm marker and place a treat between their paws."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 496
     },
     {
-      "text": "Fai questo passo all'aperto, in un posto non troppo eccitante, per esempio il giardino di casa: usa il marcatore quando il cane si volta verso un rumore o un odore, perché in quel momento non sta pensando al cibo.",
+      "text": {
+        "it": "Fai questo passo all'aperto, in un posto non troppo eccitante, per esempio il giardino di casa: usa il marcatore quando il cane si volta verso un rumore o un odore, perché in quel momento non sta pensando al cibo.",
+        "en": "Do this step outdoors, somewhere not too exciting, for example your own yard: mark when your dog turns toward a sound or a smell, because at that moment they are not thinking about food."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 538
     },
     {
-      "text": "In un posto nuovo, per esempio al bar, se non riesce a rilassarsi torna a guidarlo in posizione con il bocconcino, poi usa il marcatore ogni volta che nota una distrazione; se lo aiuta, accarezzalo con la mano ferma o molto lenta.",
+      "text": {
+        "it": "In un posto nuovo, per esempio al bar, se non riesce a rilassarsi torna a guidarlo in posizione con il bocconcino, poi usa il marcatore ogni volta che nota una distrazione; se lo aiuta, accarezzalo con la mano ferma o molto lenta.",
+        "en": "In a new place, for example a café, if they can't relax go back to luring them into position with a treat, then mark every time they notice a distraction; if it helps them, pet them with a still or very slow hand."
+      },
       "videoId": "yr1olzgidMw",
       "startSec": 629
     }
   ],
-  "criteria": "Con guinzaglio e pettorina il cane sceglie da solo di sdraiarsi ai tuoi piedi e resta rilassato, con i muscoli sciolti, anche senza ricevere bocconcini di continuo.",
+  "criteria": {
+    "it": "Con guinzaglio e pettorina il cane sceglie da solo di sdraiarsi ai tuoi piedi e resta rilassato, con i muscoli sciolti, anche senza ricevere bocconcini di continuo.",
+    "en": "On leash and harness, your dog chooses on their own to lie down at your feet and stays relaxed, with loose muscles, even without a constant stream of treats."
+  },
   "mistakes": [
-    "Lanciare i bocconcini, anche solo per far ripartire il cane: lo eccitano, mentre qui vanno dati piano e con calma.",
-    "Premiare i piccoli gesti che il cane offre per avere il bocconcino, come guardare di lato o battere il mento a terra: sembra rilassato, ma sta pensando al cibo.",
-    "Usare il clicker con un cane abituato a lavorarci: quel suono lo porta a chiedersi che cosa fare per avere il prossimo bocconcino.",
-    "Accarezzarlo in fretta, come viene da fare quando si è in ansia per il suo comportamento: per calmarlo la mano resta ferma o si muove molto piano."
+    {
+      "it": "Lanciare i bocconcini, anche solo per far ripartire il cane: lo eccitano, mentre qui vanno dati piano e con calma.",
+      "en": "Tossing treats, even just to reset your dog: it excites them, whereas here treats are delivered slowly and calmly."
+    },
+    {
+      "it": "Premiare i piccoli gesti che il cane offre per avere il bocconcino, come guardare di lato o battere il mento a terra: sembra rilassato, ma sta pensando al cibo.",
+      "en": "Rewarding the little behaviors your dog offers to get the treat, such as looking to the side or tapping their chin on the floor: they look relaxed, but they are thinking about food."
+    },
+    {
+      "it": "Usare il clicker con un cane abituato a lavorarci: quel suono lo porta a chiedersi che cosa fare per avere il prossimo bocconcino.",
+      "en": "Using the clicker with a dog who is used to working with it: that sound makes them wonder what to do to earn the next treat."
+    },
+    {
+      "it": "Accarezzarlo in fretta, come viene da fare quando si è in ansia per il suo comportamento: per calmarlo la mano resta ferma o si muove molto piano.",
+      "en": "Petting them fast, as people tend to do when they are anxious about their dog's behavior: to calm them, your hand stays still or moves very slowly."
+    }
   ],
   "videos": [
     { "videoId": "yr1olzgidMw" },
     {
       "videoId": "_2oeOUZ8kls",
-      "label": "Versione del 2008: il relax ai tuoi piedi insegnato con la sola cattura, senza tappetino e senza «terra»"
+      "label": {
+        "it": "Versione del 2008: il relax ai tuoi piedi insegnato con la sola cattura, senza tappetino e senza «terra»",
+        "en": "2008 version: settling at your feet taught by capturing alone, with no mat and no “down”"
+      }
     },
     {
       "videoId": "wesm2OpE_2c",
       "startSec": 86,
-      "label": "La parte sul relax spontaneo del video del 2010: stesso metodo con la cattura, più le distrazioni"
+      "label": {
+        "it": "La parte sul relax spontaneo del video del 2010: stesso metodo con la cattura, più le distrazioni",
+        "en": "The part on the default settle from the 2010 video: the same method with capturing, plus distractions"
+      }
     }
   ]
 }

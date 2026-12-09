@@ -1,45 +1,80 @@
 {
   "id": "rilascio-da-cuccia-e-divano",
   "moduleId": "risorse",
-  "title": "Scendere da cuccia e divano al segnale",
-  "summary": "Per il cane che difende cuccia, divano o trasportino: chi difende un posto vuole restarci, e farlo spostare può creare un conflitto. Qui il segnale di rilascio viene legato a un'emozione positiva lontano da quei posti, finché il cane scende volentieri quando lo sente.",
-  "goal": "Il cane lascia volentieri cuccia, divano o trasportino appena sente il segnale di rilascio.",
+  "title": { "it": "Scendere da cuccia e divano al segnale", "en": "Getting off the bed or couch on cue" },
+  "summary": {
+    "it": "Per il cane che difende cuccia, divano o trasportino: chi difende un posto vuole restarci, e farlo spostare può creare un conflitto. Qui il segnale di rilascio viene legato a un'emozione positiva lontano da quei posti, finché il cane scende volentieri quando lo sente.",
+    "en": "For the dog who guards the bed, couch or crate: a dog guarding a place wants to stay there, and making them move can create conflict. Here the release cue is tied to a positive emotion away from those places, until your dog is happy to get off when they hear it."
+  },
+  "goal": {
+    "it": "Il cane lascia volentieri cuccia, divano o trasportino appena sente il segnale di rilascio.",
+    "en": "Your dog willingly leaves the bed, couch or crate as soon as they hear the release cue."
+  },
   "prerequisites": ["resta", "vai-a-cuccia"],
   "equipment": [
-    "Bocconcini",
-    "Una cuccia nuova, un tappetino o una coperta piegata, che il cane non ha ancora motivo di difendere"
+    { "it": "Bocconcini", "en": "Treats" },
+    {
+      "it": "Una cuccia nuova, un tappetino o una coperta piegata, che il cane non ha ancora motivo di difendere",
+      "en": "A new bed, a mat or a folded blanket, which your dog has no reason to guard yet"
+    }
   ],
   "steps": [
     {
-      "text": "Insegna il segnale di rilascio in un posto neutro, lontano da cucce e divani: chiedi al cane di restare, di' «libero», usa il marcatore e premialo perché viene verso di te.",
+      "text": {
+        "it": "Insegna il segnale di rilascio in un posto neutro, lontano da cucce e divani: chiedi al cane di restare, di' «libero», usa il marcatore e premialo perché viene verso di te.",
+        "en": "Teach the release cue in a neutral place, away from beds and couches: ask your dog to stay, say “free”, mark and reward them for coming toward you."
+      },
       "videoId": "n1wUoUrWXdg",
       "startSec": 85
     },
     {
-      "text": "Quando si libera bene da posizioni diverse, dove non ha nulla da difendere, passa a oggetti neutri: una cuccia nuova, un tappetino nuovo, una coperta piegata. Solo dopo lavora sulla sua cuccia.",
+      "text": {
+        "it": "Quando si libera bene da posizioni diverse, dove non ha nulla da difendere, passa a oggetti neutri: una cuccia nuova, un tappetino nuovo, una coperta piegata. Solo dopo lavora sulla sua cuccia.",
+        "en": "Once they release well from different positions, where they have nothing to guard, move on to neutral objects: a new bed, a new mat, a folded blanket. Only then work on their own bed."
+      },
       "videoId": "n1wUoUrWXdg",
       "startSec": 141
     },
     {
-      "text": "Esercitati in situazioni di ogni tipo, per esempio con la cuccia appoggiata sul divano.",
+      "text": {
+        "it": "Esercitati in situazioni di ogni tipo, per esempio con la cuccia appoggiata sul divano.",
+        "en": "Practice in all kinds of situations, for example with the bed placed on the couch."
+      },
       "videoId": "n1wUoUrWXdg",
       "startSec": 161
     },
     {
-      "text": "Comincia dalle situazioni facili. Se il cane difende di più un posto dopo esserci rimasto a lungo, per esempio mezz'ora, non allenarlo in quel momento: fallo salire sulla cuccia e chiedigli subito di scendere.",
+      "text": {
+        "it": "Comincia dalle situazioni facili. Se il cane difende di più un posto dopo esserci rimasto a lungo, per esempio mezz'ora, non allenarlo in quel momento: fallo salire sulla cuccia e chiedigli subito di scendere.",
+        "en": "Start with easy situations. If your dog guards a place more after being there for a long time, for example half an hour, don't train at that moment: have them get on the bed and ask them to get off right away."
+      },
       "videoId": "n1wUoUrWXdg",
       "startSec": 204
     },
     {
-      "text": "Se non vuoi che venga verso di te, soprattutto quando è teso, invece di «libero» mandalo altrove con «vai a cuccia» o «vai nel trasportino»: così ti tieni lontano da ciò che potrebbe difendere.",
+      "text": {
+        "it": "Se non vuoi che venga verso di te, soprattutto quando è teso, invece di «libero» mandalo altrove con «vai a cuccia» o «vai nel trasportino»: così ti tieni lontano da ciò che potrebbe difendere.",
+        "en": "If you don't want them to come toward you, especially when they are tense, instead of “free” send them somewhere else with “go to your bed” or “go to your crate”: that keeps you away from what they might guard."
+      },
       "videoId": "n1wUoUrWXdg",
       "startSec": 225
     }
   ],
-  "criteria": "Il cane lascia il posto appena sente il segnale e lo fa volentieri, anche da una cuccia comoda in cui stava dormendo e anche se non hai bocconcini con te.",
+  "criteria": {
+    "it": "Il cane lascia il posto appena sente il segnale e lo fa volentieri, anche da una cuccia comoda in cui stava dormendo e anche se non hai bocconcini con te.",
+    "en": "Your dog leaves the place as soon as they hear the cue and does so willingly, even from a comfy bed they were sleeping on and even if you have no treats on you."
+  },
   "mistakes": [
-    "Premiare solo il resta e dare per scontato che essere libero sia già un premio: va premiato proprio il movimento con cui il cane lascia il posto."
+    {
+      "it": "Premiare solo il resta e dare per scontato che essere libero sia già un premio: va premiato proprio il movimento con cui il cane lascia il posto.",
+      "en": "Rewarding only the stay and assuming that being released is a reward in itself: what needs rewarding is the very movement of leaving the place."
+    }
   ],
-  "safetyNote": "Se il problema è serio o il cane può diventare aggressivo, fatti aiutare da un professionista che non usi alcuna forma di intimidazione fisica o psicologica. Sulla difesa delle risorse l'autrice ha anche un protocollo scritto, sul sito dogmantics.com.",
-  "videos": [{ "videoId": "n1wUoUrWXdg" }]
+  "safetyNote": {
+    "it": "Se il problema è serio o il cane può diventare aggressivo, fatti aiutare da un professionista che non usi alcuna forma di intimidazione fisica o psicologica. Sulla difesa delle risorse l'autrice ha anche un protocollo scritto, sul sito dogmantics.com.",
+    "en": "If the problem is serious or your dog may become aggressive, get help from a professional who uses no form of physical or psychological intimidation. The author also has a written protocol on resource guarding, on the dogmantics.com website."
+  },
+  "videos": [
+    { "videoId": "n1wUoUrWXdg" }
+  ]
 }

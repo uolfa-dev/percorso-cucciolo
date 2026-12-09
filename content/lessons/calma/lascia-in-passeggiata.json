@@ -1,72 +1,129 @@
 {
   "id": "lascia-in-passeggiata",
   "moduleId": "calma",
-  "title": "Lascia in passeggiata",
-  "summary": "Il cane impara che cibo e rifiuti trovati a terra in passeggiata vanno lasciati, a meno che tu non gli dica che può prenderli: è la situazione a fargli da segnale, senza che tu dica «lascia». Si insegna in sessioni preparate, a casa e poi fuori, in cui sai dove sono le distrazioni, e non durante la passeggiata quando ha già trovato qualcosa.",
-  "goal": "In passeggiata il cane passa accanto a cibo e rifiuti a terra senza andare ad annusarli né raccoglierli, anche se non gli dici nulla.",
+  "title": { "it": "Lascia in passeggiata", "en": "Leave it on walks" },
+  "summary": {
+    "it": "Il cane impara che cibo e rifiuti trovati a terra in passeggiata vanno lasciati, a meno che tu non gli dica che può prenderli: è la situazione a fargli da segnale, senza che tu dica «lascia». Si insegna in sessioni preparate, a casa e poi fuori, in cui sai dove sono le distrazioni, e non durante la passeggiata quando ha già trovato qualcosa.",
+    "en": "Your dog learns that food and trash found on the ground on walks are to be left alone, unless you tell them they can have them: the situation itself is the cue, without you saying “leave it”. It is taught in set-up sessions, at home and then outdoors, where you know where the distractions are, and not during a walk when they have already found something."
+  },
+  "goal": {
+    "it": "In passeggiata il cane passa accanto a cibo e rifiuti a terra senza andare ad annusarli né raccoglierli, anche se non gli dici nulla.",
+    "en": "On walks your dog passes food and trash on the ground without going to sniff them or pick them up, even if you say nothing."
+  },
   "prerequisites": ["lascia"],
   "equipment": [
-    "Contenitori di plastica per frutta e verdura; con un cane molto goloso, un contenitore rigido per alimenti o un recipiente di vetro spesso",
-    "Un piatto",
-    "Cibo poco gradito, da usare come distrazione; con un cane molto goloso, carote o broccoli crudi",
-    "Bocconcini più graditi, da usare come rinforzo",
-    "Guinzaglio",
-    "Un sacchetto, se vuoi usare come distrazione gli escrementi di coniglio"
+    {
+      "it": "Contenitori di plastica per frutta e verdura; con un cane molto goloso, un contenitore rigido per alimenti o un recipiente di vetro spesso",
+      "en": "Plastic fruit and vegetable containers; with a very food-driven dog, a rigid food container or a thick glass one"
+    },
+    { "it": "Un piatto", "en": "A plate" },
+    {
+      "it": "Cibo poco gradito, da usare come distrazione; con un cane molto goloso, carote o broccoli crudi",
+      "en": "Low-value food, to use as the distraction; with a very food-driven dog, raw carrots or broccoli"
+    },
+    { "it": "Bocconcini più graditi, da usare come rinforzo", "en": "Higher-value treats, to use as the reinforcer" },
+    { "it": "Guinzaglio", "en": "Leash" },
+    {
+      "it": "Un sacchetto, se vuoi usare come distrazione gli escrementi di coniglio",
+      "en": "A bag, if you want to use rabbit poop as the distraction"
+    }
   ],
   "steps": [
     {
-      "text": "Prepara l'esercizio a casa: metti del cibo poco gradito in un contenitore di plastica per frutta e verdura, da cui il cane fatica a tirarlo fuori. Se è molto goloso, usa carote o broccoli crudi, scegli un contenitore più robusto e comincia tenendolo al guinzaglio, fuori portata.",
+      "text": {
+        "it": "Prepara l'esercizio a casa: metti del cibo poco gradito in un contenitore di plastica per frutta e verdura, da cui il cane fatica a tirarlo fuori. Se è molto goloso, usa carote o broccoli crudi, scegli un contenitore più robusto e comincia tenendolo al guinzaglio, fuori portata.",
+        "en": "Set up the exercise at home: put some low-value food in a plastic fruit and vegetable container, which makes it hard for your dog to get it out. If they are very food-driven, use raw carrots or broccoli, choose a sturdier container and start with them on leash, out of reach."
+      },
       "videoId": "qMqP8XgYGNU",
       "startSec": 0
     },
     {
-      "text": "Scalda il cane con qualche gioco di attenzione o di richiamo, prima senza distrazioni e poi con il contenitore a terra.",
+      "text": {
+        "it": "Scalda il cane con qualche gioco di attenzione o di richiamo, prima senza distrazioni e poi con il contenitore a terra.",
+        "en": "Warm your dog up with a few attention or recall games, first without distractions and then with the container on the floor."
+      },
       "videoId": "PLuKnrVYmQs",
       "startSec": 306
     },
     {
-      "text": "Passa accanto al contenitore: di' «lascia» e premia il cane perché non ci va, con un bocconcino più gradito del cibo nel contenitore. Dai il segnale anche se comincia a guardarlo o va ad annusarlo: alla fine non deve guardarlo affatto.",
+      "text": {
+        "it": "Passa accanto al contenitore: di' «lascia» e premia il cane perché non ci va, con un bocconcino più gradito del cibo nel contenitore. Dai il segnale anche se comincia a guardarlo o va ad annusarlo: alla fine non deve guardarlo affatto.",
+        "en": "Walk past the container: say “leave it” and reward your dog for not going to it, with a treat of higher value than the food in the container. Give the cue even if they start to look at it or go to sniff it: in the end they should not look at it at all."
+      },
       "videoId": "qMqP8XgYGNU",
       "startSec": 87
     },
     {
-      "text": "Quando ci riesce bene, sostituisci il contenitore con un piatto; dopo il piatto, posa il cibo sul pavimento. Scegli un cibo che si distingua dal pavimento, perché il cane lo veda prima di passarci sopra, e di' «lascia» mentre lo posi, così non lo prende per un bocconcino destinato a lui.",
+      "text": {
+        "it": "Quando ci riesce bene, sostituisci il contenitore con un piatto; dopo il piatto, posa il cibo sul pavimento. Scegli un cibo che si distingua dal pavimento, perché il cane lo veda prima di passarci sopra, e di' «lascia» mentre lo posi, così non lo prende per un bocconcino destinato a lui.",
+        "en": "Once they do it well, replace the container with a plate; after the plate, put the food on the floor. Choose a food that stands out against the floor, so your dog sees it before walking over it, and say “leave it” as you set it down, so they don't take it for a treat meant for them."
+      },
       "videoId": "qMqP8XgYGNU",
       "startSec": 108
     },
     {
-      "text": "Varia le situazioni, con il cibo nei contenitori e fuori: chiama il cane facendolo passare oltre il cibo, cammina con lui al tuo fianco lì accanto, chiedigli comportamenti e trick lì vicino. Lavora per arrivare a non dire più «lascia»: deve bastargli la situazione.",
+      "text": {
+        "it": "Varia le situazioni, con il cibo nei contenitori e fuori: chiama il cane facendolo passare oltre il cibo, cammina con lui al tuo fianco lì accanto, chiedigli comportamenti e trick lì vicino. Lavora per arrivare a non dire più «lascia»: deve bastargli la situazione.",
+        "en": "Vary the situations, with the food in containers and out of them: call your dog past the food, walk with them at your side right by it, ask for behaviors and tricks close to it. Work toward no longer saying “leave it”: the situation should be enough for them."
+      },
       "videoId": "PLuKnrVYmQs",
       "startSec": 330
     },
     {
-      "text": "Ripeti il gioco fuori casa con distrazioni messe da te, per esempio pezzetti di formaggio su un davanzale: prima di' «lascia», poi usa il marcatore e premia il cane quando passa oltre senza che tu dica nulla.",
+      "text": {
+        "it": "Ripeti il gioco fuori casa con distrazioni messe da te, per esempio pezzetti di formaggio su un davanzale: prima di' «lascia», poi usa il marcatore e premia il cane quando passa oltre senza che tu dica nulla.",
+        "en": "Repeat the game outdoors with distractions you have planted, for example bits of cheese on a windowsill: at first say “leave it”, then mark and reward your dog when they walk past without you saying anything."
+      },
       "videoId": "PLuKnrVYmQs",
       "startSec": 416
     },
     {
-      "text": "Se in passeggiata il cane va verso qualcosa di' «lascia», e se l'ha già raccolto di' «molla», ma non dargli subito un bocconcino: aspetta un po', magari una trentina di secondi, poi chiedigli un comportamento che sa fare bene e premia quello. Al ritorno puoi ripassare accanto a quella cosa come esercizio del «lascia».",
+      "text": {
+        "it": "Se in passeggiata il cane va verso qualcosa di' «lascia», e se l'ha già raccolto di' «molla», ma non dargli subito un bocconcino: aspetta un po', magari una trentina di secondi, poi chiedigli un comportamento che sa fare bene e premia quello. Al ritorno puoi ripassare accanto a quella cosa come esercizio del «lascia».",
+        "en": "If on a walk your dog heads for something, say “leave it”, and if they have already picked it up say “drop it”, but don't give a treat right away: wait a little, maybe thirty seconds or so, then ask for a behavior they do well and reward that. On the way back you can walk past that thing again as a “leave it” exercise."
+      },
       "videoId": "PLuKnrVYmQs",
       "startSec": 211
     },
     {
-      "text": "Per gli escrementi di coniglio, raccoglili con un sacchetto e mettili in un contenitore già usato per questi esercizi: sono così piccoli e poco visibili che il cane potrebbe mangiarne uno in un attimo. In seguito spargili nell'erba e chiedigli dei comportamenti lì vicino, compreso il terra, tra i più difficili perché ha il muso lì accanto.",
+      "text": {
+        "it": "Per gli escrementi di coniglio, raccoglili con un sacchetto e mettili in un contenitore già usato per questi esercizi: sono così piccoli e poco visibili che il cane potrebbe mangiarne uno in un attimo. In seguito spargili nell'erba e chiedigli dei comportamenti lì vicino, compreso il terra, tra i più difficili perché ha il muso lì accanto.",
+        "en": "For rabbit poop, pick it up with a bag and put it in a container you have already used for these exercises: the pieces are so small and hard to see that your dog could eat one in a flash. Later, scatter them in the grass and ask for behaviors close by, including the down, one of the hardest because their nose is right next to them."
+      },
       "videoId": "PLuKnrVYmQs",
       "startSec": 436
     }
   ],
-  "criteria": "Il cane passa accanto al cibo a terra senza guardarlo e senza che tu dica «lascia», con e senza guinzaglio, anche quando lo chiami oltre o gli chiedi un comportamento lì vicino.",
+  "criteria": {
+    "it": "Il cane passa accanto al cibo a terra senza guardarlo e senza che tu dica «lascia», con e senza guinzaglio, anche quando lo chiami oltre o gli chiedi un comportamento lì vicino.",
+    "en": "Your dog walks past food on the ground without looking at it and without you saying “leave it”, on and off leash, even when you call them past it or ask for a behavior close to it."
+  },
   "mistakes": [
-    "Dare un bocconcino appena il cane molla o lascia qualcosa che era già andato a cercare: può imparare a raccogliere rifiuti per poi mollarli e avere il premio, soprattutto se nel resto della passeggiata non viene mai premiato.",
-    "Allenarlo solo durante la passeggiata, dove non vedi che cosa c'è nell'erba: il cane fa prima ciò che non vuoi, cioè andare verso la cosa per annusarla o raccoglierla, e tu puoi solo interromperlo.",
-    "Dirgli di andare a prendere da terra la distrazione a fine esercizio: impara ad aspettarsi di raccogliere cose da terra. Se vuoi dargliela, digli che è bravo e dagliela tu.",
-    "Lasciare che tra una sessione e l'altra continui a mangiare escrementi di coniglio dove lo fa di solito, per esempio da solo in giardino: quel posto e quel momento sono per lui il segnale per cercarli. Finché lo addestri, lì serve la gestione dell'ambiente."
+    {
+      "it": "Dare un bocconcino appena il cane molla o lascia qualcosa che era già andato a cercare: può imparare a raccogliere rifiuti per poi mollarli e avere il premio, soprattutto se nel resto della passeggiata non viene mai premiato.",
+      "en": "Giving a treat as soon as your dog drops or leaves something they had already gone looking for: they may learn to pick up trash in order to drop it and get the reward, especially if they are never rewarded during the rest of the walk."
+    },
+    {
+      "it": "Allenarlo solo durante la passeggiata, dove non vedi che cosa c'è nell'erba: il cane fa prima ciò che non vuoi, cioè andare verso la cosa per annusarla o raccoglierla, e tu puoi solo interromperlo.",
+      "en": "Training only during walks, where you can't see what is in the grass: your dog first does what you don't want, that is, going toward the thing to sniff it or pick it up, and all you can do is interrupt them."
+    },
+    {
+      "it": "Dirgli di andare a prendere da terra la distrazione a fine esercizio: impara ad aspettarsi di raccogliere cose da terra. Se vuoi dargliela, digli che è bravo e dagliela tu.",
+      "en": "Telling them to go and take the distraction off the ground at the end of the exercise: they learn to expect to pick things up off the ground. If you want to give it to them, praise them and hand it over yourself."
+    },
+    {
+      "it": "Lasciare che tra una sessione e l'altra continui a mangiare escrementi di coniglio dove lo fa di solito, per esempio da solo in giardino: quel posto e quel momento sono per lui il segnale per cercarli. Finché lo addestri, lì serve la gestione dell'ambiente.",
+      "en": "Letting them keep eating rabbit poop between sessions where they usually do, for example alone in the yard: that place and that moment are their cue to look for it. While you are training, that is where you need management."
+    }
   ],
   "videos": [
     { "videoId": "PLuKnrVYmQs" },
     {
       "videoId": "qMqP8XgYGNU",
-      "label": "Consiglio del 2026: mettere alla prova il «lascia» in casa, dal contenitore al piatto e poi al cibo posato sul pavimento"
+      "label": {
+        "it": "Consiglio del 2026: mettere alla prova il «lascia» in casa, dal contenitore al piatto e poi al cibo posato sul pavimento",
+        "en": "2026 tip: proofing “leave it” at home, from the container to the plate and then to food placed on the floor"
+      }
     }
   ]
 }

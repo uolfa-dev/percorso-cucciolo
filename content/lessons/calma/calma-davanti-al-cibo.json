@@ -1,75 +1,132 @@
 {
   "id": "calma-davanti-al-cibo",
   "moduleId": "calma",
-  "title": "Calma davanti al cibo",
-  "summary": "Per il cane che si agita appena compaiono i bocconcini: prima di usarli per insegnargli altro, si lavora sulla sua eccitazione. Il cibo è poco gradito, arriva quando non se lo aspetta e gli viene portato lentamente.",
-  "goal": "Il cane resta calmo quando hai del cibo con te e lo prende con tranquillità, così puoi usarlo per insegnargli altro.",
+  "title": { "it": "Calma davanti al cibo", "en": "Calm around food" },
+  "summary": {
+    "it": "Per il cane che si agita appena compaiono i bocconcini: prima di usarli per insegnargli altro, si lavora sulla sua eccitazione. Il cibo è poco gradito, arriva quando non se lo aspetta e gli viene portato lentamente.",
+    "en": "For the dog who gets worked up as soon as treats appear: before using them to teach anything else, you work on the excitement itself. The food is low value, comes when they don't expect it and is brought to them slowly."
+  },
+  "goal": {
+    "it": "Il cane resta calmo quando hai del cibo con te e lo prende con tranquillità, così puoi usarlo per insegnargli altro.",
+    "en": "Your dog stays calm when you have food on you and takes it gently, so you can use it to teach other things."
+  },
   "prerequisites": ["cattura-della-calma"],
   "equipment": [
-    "Bocconcini poco graditi: per molti cani le loro crocchette, o qualcosa di secco e poco saporito",
-    "Un marsupio per i bocconcini",
-    "Un barattolo in cui tenere il cibo"
+    {
+      "it": "Bocconcini poco graditi: per molti cani le loro crocchette, o qualcosa di secco e poco saporito",
+      "en": "Low-value treats: for many dogs their own kibble, or something dry and bland"
+    },
+    { "it": "Un marsupio per i bocconcini", "en": "A treat bag" },
+    { "it": "Un barattolo in cui tenere il cibo", "en": "A jar to keep the food in" }
   ],
   "steps": [
     {
-      "text": "Scegli bocconcini poco graditi: per molti cani sono le loro crocchette, oppure qualcosa di secco e poco saporito. Non esagerare con il cibo che non fa parte della sua dieta.",
+      "text": {
+        "it": "Scegli bocconcini poco graditi: per molti cani sono le loro crocchette, oppure qualcosa di secco e poco saporito. Non esagerare con il cibo che non fa parte della sua dieta.",
+        "en": "Choose low-value treats: for many dogs that means their own kibble, or something dry and bland. Don't overdo food that is not part of their regular diet."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 1339
     },
     {
-      "text": "Per cinque giorni gira per casa con il marsupio pieno di quei bocconcini e fai la cattura della calma: quando il cane è rilassato e non pensa al cibo, avvicinati con calma e posagliene uno tra le zampe. Quando va bene, passa a bocconcini più graditi.",
+      "text": {
+        "it": "Per cinque giorni gira per casa con il marsupio pieno di quei bocconcini e fai la cattura della calma: quando il cane è rilassato e non pensa al cibo, avvicinati con calma e posagliene uno tra le zampe. Quando va bene, passa a bocconcini più graditi.",
+        "en": "For five days, walk around the house with the treat bag full of those treats and capture calmness: when your dog is relaxed and not thinking about food, walk over calmly and place one between their paws. Once that goes well, move on to higher-value treats."
+      },
       "videoId": "DR831Q2fv-U",
       "startSec": 71
     },
     {
-      "text": "Togli l'attesa, che è ciò che lo agita: tieni il cibo in un barattolo, dagli un solo bocconcino quando si rilassa e poi mostragli che non ne hai altri.",
+      "text": {
+        "it": "Togli l'attesa, che è ciò che lo agita: tieni il cibo in un barattolo, dagli un solo bocconcino quando si rilassa e poi mostragli che non ne hai altri.",
+        "en": "Take away the anticipation, which is what winds them up: keep the food in a jar, give them a single treat when they relax, then show them you have no more."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 1426
     },
     {
-      "text": "Fai lo stesso con i pasti: prepara la ciotola quando non può accorgersene, per esempio mentre qualcuno lo porta fuori, e dagliela quando non ci sta pensando, anche una ventina di minuti prima del solito.",
+      "text": {
+        "it": "Fai lo stesso con i pasti: prepara la ciotola quando non può accorgersene, per esempio mentre qualcuno lo porta fuori, e dagliela quando non ci sta pensando, anche una ventina di minuti prima del solito.",
+        "en": "Do the same with meals: prepare the bowl when they can't notice, for example while someone takes them out, and give it to them when they are not thinking about it, even twenty minutes or so earlier than usual."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 1469
     },
     {
-      "text": "In passeggiata dagli un bocconcino quando non lo aspetta, per esempio quando nota qualcosa intorno o va ad annusare un cespuglio. Se poi resta a fissarti, diglielo con un segnale come «finito, vai ad annusare» e mostragli che non ne hai altri.",
+      "text": {
+        "it": "In passeggiata dagli un bocconcino quando non lo aspetta, per esempio quando nota qualcosa intorno o va ad annusare un cespuglio. Se poi resta a fissarti, diglielo con un segnale come «finito, vai ad annusare» e mostragli che non ne hai altri.",
+        "en": "On walks, give them a treat when they don't expect it, for example when they notice something around them or go to sniff a bush. If they then keep staring at you, tell them with a cue such as “all done, go sniff” and show them you have no more."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 1520
     },
     {
-      "text": "Cura il modo in cui gli dai il bocconcino: niente mano veloce, niente bocconcini agitati o lanciati. Portaglielo lentamente; se lo strappa di mano, posalo a terra.",
+      "text": {
+        "it": "Cura il modo in cui gli dai il bocconcino: niente mano veloce, niente bocconcini agitati o lanciati. Portaglielo lentamente; se lo strappa di mano, posalo a terra.",
+        "en": "Pay attention to how you deliver the treat: no fast hand, no waving or tossing treats. Bring it to them slowly; if they snatch it from your hand, put it on the floor."
+      },
       "videoId": "DR831Q2fv-U",
       "startSec": 128
     },
     {
-      "text": "Scegli l'orario: prima dei pasti il cibo lo eccita di più, quindi all'inizio allenalo dopo una colazione o una cena abbondante, e solo su comportamenti calmi.",
+      "text": {
+        "it": "Scegli l'orario: prima dei pasti il cibo lo eccita di più, quindi all'inizio allenalo dopo una colazione o una cena abbondante, e solo su comportamenti calmi.",
+        "en": "Choose the time of day: before meals food excites them more, so at first train after a big breakfast or dinner, and only calm behaviors."
+      },
       "videoId": "zmEzQpyJosY",
       "startSec": 1660
     },
     {
-      "text": "Prima di usare il bocconcino come esca per insegnargli un comportamento, insegnagli a seguirlo con calma: tienilo sopra di lui, a distanza, e usa il marcatore quando lo segue a bocca chiusa.",
+      "text": {
+        "it": "Prima di usare il bocconcino come esca per insegnargli un comportamento, insegnagli a seguirlo con calma: tienilo sopra di lui, a distanza, e usa il marcatore quando lo segue a bocca chiusa.",
+        "en": "Before using a treat as a lure to teach a behavior, teach them to follow it calmly: hold it above them, at a distance, and mark when they follow it with their mouth closed."
+      },
       "videoId": "DR831Q2fv-U",
       "startSec": 193
     }
   ],
-  "criteria": "Il cane resta rilassato quando giri con il marsupio, prende il bocconcino senza foga e non si agita in attesa del successivo, anche con bocconcini più graditi.",
+  "criteria": {
+    "it": "Il cane resta rilassato quando giri con il marsupio, prende il bocconcino senza foga e non si agita in attesa del successivo, anche con bocconcini più graditi.",
+    "en": "Your dog stays relaxed while you walk around with the treat bag, takes the treat gently and doesn't get worked up waiting for the next one, even with higher-value treats."
+  },
   "mistakes": [
-    "Ignorare l'eccitazione sperando che passi: qualche cane si abitua, ma i più restano eccitati o lo diventano sempre di più. E i comportamenti imparati da troppo eccitato continuano ad agitarlo: appena sente il segnale può uggiolare o abbaiare.",
-    "Dargli la ciotola mentre salta e abbaia: quel grande rinforzo, ogni giorno, costruisce proprio l'eccitazione.",
-    "Allontanare il cibo dal cane: il movimento che si allontana fa crescere l'eccitazione. Con un cane così il cibo deve arrivare da lui, senza che debba fare nulla per averlo.",
-    "Agitargli il bocconcino davanti al muso per guidarlo: si eccita all'istante e cerca di mordere o leccare la mano."
+    {
+      "it": "Ignorare l'eccitazione sperando che passi: qualche cane si abitua, ma i più restano eccitati o lo diventano sempre di più. E i comportamenti imparati da troppo eccitato continuano ad agitarlo: appena sente il segnale può uggiolare o abbaiare.",
+      "en": "Ignoring the excitement and hoping it goes away: a few dogs get used to it, but most stay excited or get more and more so. And behaviors learned while over-excited keep winding them up: as soon as they hear the cue they may whine or bark."
+    },
+    {
+      "it": "Dargli la ciotola mentre salta e abbaia: quel grande rinforzo, ogni giorno, costruisce proprio l'eccitazione.",
+      "en": "Giving them the bowl while they jump and bark: that big reinforcer, every day, builds exactly that excitement."
+    },
+    {
+      "it": "Allontanare il cibo dal cane: il movimento che si allontana fa crescere l'eccitazione. Con un cane così il cibo deve arrivare da lui, senza che debba fare nulla per averlo.",
+      "en": "Moving food away from your dog: movement away builds excitement. With a dog like this the food has to come to them, without them having to do anything to get it."
+    },
+    {
+      "it": "Agitargli il bocconcino davanti al muso per guidarlo: si eccita all'istante e cerca di mordere o leccare la mano.",
+      "en": "Waving the treat in front of their nose to lure them: they get excited instantly and try to bite or lick your hand."
+    }
   ],
-  "safetyNote": "Dopo un pasto abbondante evita i movimenti veloci e gli esercizi in cui il cane si rotola o si alza sulle zampe posteriori: l'autrice li esclude per prevenire la torsione dello stomaco.",
+  "safetyNote": {
+    "it": "Dopo un pasto abbondante evita i movimenti veloci e gli esercizi in cui il cane si rotola o si alza sulle zampe posteriori: l'autrice li esclude per prevenire la torsione dello stomaco.",
+    "en": "After a big meal, avoid fast movements and exercises where your dog rolls over or stands up on their hind legs: the author rules them out to prevent bloat (a twisted stomach)."
+  },
   "videos": [
     { "videoId": "DR831Q2fv-U" },
     {
       "videoId": "zmEzQpyJosY",
       "startSec": 1143,
-      "label": "Dalla raccolta del 2021: come cresce e come si abbassa l'eccitazione per il cibo, pasti e passeggiate compresi"
+      "label": {
+        "it": "Dalla raccolta del 2021: come cresce e come si abbassa l'eccitazione per il cibo, pasti e passeggiate compresi",
+        "en": "From the 2021 compilation: how excitement about food builds and how to lower it, including meals and walks"
+      }
     },
     {
       "videoId": "6UCMlpe8uMQ",
-      "label": "Consiglio del 2009: la ciotola preparata prima e data quando il cane è sdraiato tranquillo"
+      "label": {
+        "it": "Consiglio del 2009: la ciotola preparata prima e data quando il cane è sdraiato tranquillo",
+        "en": "Tip from 2009: the bowl prepared in advance and given when the dog is lying down quietly"
+      }
     }
   ]
 }

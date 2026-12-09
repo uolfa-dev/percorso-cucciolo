@@ -29,7 +29,7 @@ const groups: { title: string; rows: CoverageRow[] }[] = [
   ...content.modules
     .toSorted((a, b) => a.order - b.order)
     .map((module) => ({
-      title: `${module.id} (${module.title})`,
+      title: `${module.id} (${module.title.it})`,
       rows: rows.filter((r) => r.moduleId === module.id && r.status !== 'escluso'),
     })),
   { title: '(non assegnati)', rows: rows.filter((r) => r.moduleId === null && r.status !== 'escluso') },

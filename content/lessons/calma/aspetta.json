@@ -1,59 +1,100 @@
 {
   "id": "aspetta",
   "moduleId": "calma",
-  "title": "Aspetta",
-  "summary": "Il cane impara a fermarsi dov'è quando sente «aspetta» e a non muoversi finché non gli dici che cosa fare. È utile quando è senza guinzaglio e deve bloccarsi all'improvviso, per esempio davanti a un serpente, a una strada o a un fiume.",
-  "goal": "Al segnale «aspetta» il cane si ferma subito dov'è e attende tranquillo il segnale successivo, anche senza pedana.",
+  "title": { "it": "Aspetta", "en": "Wait" },
+  "summary": {
+    "it": "Il cane impara a fermarsi dov'è quando sente «aspetta» e a non muoversi finché non gli dici che cosa fare. È utile quando è senza guinzaglio e deve bloccarsi all'improvviso, per esempio davanti a un serpente, a una strada o a un fiume.",
+    "en": "Your dog learns to stop where they are when they hear “wait” and not to move until you tell them what to do. It is useful when they are off leash and have to stop suddenly, for example before a snake, a road or a river."
+  },
+  "goal": {
+    "it": "Al segnale «aspetta» il cane si ferma subito dov'è e attende tranquillo il segnale successivo, anche senza pedana.",
+    "en": "On the cue “wait” your dog stops right where they are and calmly waits for the next cue, even without a platform."
+  },
   "prerequisites": ["segnale-di-rilascio"],
   "equipment": [
-    "Bocconcini",
-    "Una pedana; in casa vanno bene anche un gradino o il bordo di un tappeto, dove la superficie cambia"
+    { "it": "Bocconcini", "en": "Treats" },
+    {
+      "it": "Una pedana; in casa vanno bene anche un gradino o il bordo di un tappeto, dove la superficie cambia",
+      "en": "A platform; at home a step or the edge of a carpet, where the surface changes, works too"
+    }
   ],
   "steps": [
     {
-      "text": "Scegli un segnale di rilascio tranquillo: per esempio «andiamo» se il cane ti cammina vicino senza guinzaglio, oppure un richiamo se vuoi che venga da te.",
+      "text": {
+        "it": "Scegli un segnale di rilascio tranquillo: per esempio «andiamo» se il cane ti cammina vicino senza guinzaglio, oppure un richiamo se vuoi che venga da te.",
+        "en": "Choose a low-key release cue: for example “let's go” if your dog is walking near you off leash, or a recall if you want them to come to you."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 10
     },
     {
-      "text": "Insegnagli a fermarsi su una pedana: cammina in avanti con lui, fermati quando arriva al bordo e dagli ogni volta un bocconcino in quel punto, poi liberalo.",
+      "text": {
+        "it": "Insegnagli a fermarsi su una pedana: cammina in avanti con lui, fermati quando arriva al bordo e dagli ogni volta un bocconcino in quel punto, poi liberalo.",
+        "en": "Teach them to stop on a platform: walk forward with them, stop when they reach the edge and give them a treat at that spot every time, then release them."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 53
     },
     {
-      "text": "Aggiungi il segnale: mentre camminate, quando arrivate al bordo di' «aspetta», poi usa il marcatore, dagli più bocconcini e liberalo.",
+      "text": {
+        "it": "Aggiungi il segnale: mentre camminate, quando arrivate al bordo di' «aspetta», poi usa il marcatore, dagli più bocconcini e liberalo.",
+        "en": "Add the cue: as you walk, when you reach the edge say “wait”, then mark, give several treats and release them."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 74
     },
     {
-      "text": "Comincia ad allontanarti mentre resta fermo e premialo perché rimane sulla pedana; se accenna a muoversi, fai solo un piccolo passo prima di premiarlo e liberarlo.",
+      "text": {
+        "it": "Comincia ad allontanarti mentre resta fermo e premialo perché rimane sulla pedana; se accenna a muoversi, fai solo un piccolo passo prima di premiarlo e liberarlo.",
+        "en": "Start moving away while they stay put and reward them for remaining on the platform; if they look like moving, take just one small step before you reward and release."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 107
     },
     {
-      "text": "Cambia la situazione: lancia un bocconcino lontano dalla pedana e premia il cane quando torna e si ferma lì sopra; quando lo fa con regolarità, aggiungi anche qui «aspetta».",
+      "text": {
+        "it": "Cambia la situazione: lancia un bocconcino lontano dalla pedana e premia il cane quando torna e si ferma lì sopra; quando lo fa con regolarità, aggiungi anche qui «aspetta».",
+        "en": "Change the picture: toss a treat away from the platform and reward your dog when they come back and stop on it; once they do it reliably, add “wait” here too."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 139
     },
     {
-      "text": "Premialo in posizione, poi di' «prendi» e lancia un bocconcino dietro di lui: se sa che il premio può arrivare anche da dietro, non anticipa lo scatto in avanti.",
+      "text": {
+        "it": "Premialo in posizione, poi di' «prendi» e lancia un bocconcino dietro di lui: se sa che il premio può arrivare anche da dietro, non anticipa lo scatto in avanti.",
+        "en": "Reward them in position, then say “get it” and toss a treat behind them: if they know the reward may also come from behind, they won't anticipate dashing forward."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 173
     },
     {
-      "text": "Puoi usare anche un segnale con la mano, utile con un cane sordo: alza la mano con un bocconcino tra le dita, come per lanciarlo, poi lancialo dietro al cane.",
+      "text": {
+        "it": "Puoi usare anche un segnale con la mano, utile con un cane sordo: alza la mano con un bocconcino tra le dita, come per lanciarlo, poi lancialo dietro al cane.",
+        "en": "You can also use a hand signal, handy with a deaf dog: raise your hand with a treat between your fingers, as if to toss it, then toss it behind your dog."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 196
     },
     {
-      "text": "Dopo più sessioni togli la pedana: cammina con il cane e premialo molto quando si ferma al tuo fianco al segnale «aspetta», oppure usa il segnale con la mano.",
+      "text": {
+        "it": "Dopo più sessioni togli la pedana: cammina con il cane e premialo molto quando si ferma al tuo fianco al segnale «aspetta», oppure usa il segnale con la mano.",
+        "en": "After several sessions, remove the platform: walk with your dog and reward generously when they stop at your side on the cue “wait”, or use the hand signal."
+      },
       "videoId": "xnTtiSmq6Fs",
       "startSec": 221
     }
   ],
-  "criteria": "Senza pedana, il cane si ferma al tuo fianco appena dici «aspetta» e attende tranquillo che tu gli dica che cosa fare.",
+  "criteria": {
+    "it": "Senza pedana, il cane si ferma al tuo fianco appena dici «aspetta» e attende tranquillo che tu gli dica che cosa fare.",
+    "en": "Without the platform, your dog stops at your side as soon as you say “wait” and calmly waits for you to tell them what to do."
+  },
   "mistakes": [
-    "Liberarlo con un segnale di rilascio molto eccitante (l'autrice sconsiglia «ok»): il cane aspetta già pronto a scattare, mentre un buon «aspetta» è un'attesa tranquilla."
+    {
+      "it": "Liberarlo con un segnale di rilascio molto eccitante (l'autrice sconsiglia «ok»): il cane aspetta già pronto a scattare, mentre un buon «aspetta» è un'attesa tranquilla.",
+      "en": "Releasing them with a very exciting release cue (the author advises against “okay”): your dog waits ready to bolt, whereas a good “wait” is a calm wait."
+    }
   ],
-  "videos": [{ "videoId": "xnTtiSmq6Fs" }]
+  "videos": [
+    { "videoId": "xnTtiSmq6Fs" }
+  ]
 }
