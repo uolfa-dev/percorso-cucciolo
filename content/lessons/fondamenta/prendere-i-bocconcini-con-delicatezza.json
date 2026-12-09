@@ -1,0 +1,118 @@
+{
+  "id": "prendere-i-bocconcini-con-delicatezza",
+  "moduleId": "fondamenta",
+  "title": { "it": "Prendere i bocconcini con delicatezza", "en": "Taking treats gently" },
+  "summary": {
+    "it": "Il cane impara a prendere il cibo dalla mano con labbra e lingua, senza denti e senza foga. Si allena in sessioni a parte, quando è rilassato; nel frattempo gli dai i bocconcini in modi che non gli permettono di morderti la mano.",
+    "en": "Your dog learns to take food from your hand with lips and tongue, without teeth and without grabbing. You train it in separate sessions, when they are relaxed; in the meantime you deliver treats in ways that don't let them bite your hand."
+  },
+  "goal": {
+    "it": "Il cane prende il bocconcino dalla mano con la bocca morbida, anche dopo il clic e con bocconcini molto graditi.",
+    "en": "Your dog takes the treat from your hand with a soft mouth, even after the click and with high-value treats."
+  },
+  "prerequisites": ["iniziare-con-il-clicker"],
+  "equipment": [
+    {
+      "it": "Bocconcini poco graditi, tagliati un po' più grandi del solito e che non si sbriciolano; poi bocconcini più graditi",
+      "en": "Low-value treats, cut a little bigger than usual and not crumbly; later, higher-value treats"
+    },
+    { "it": "Clicker o una parola come marcatore, per l'ultima fase", "en": "A clicker or a marker word, for the last stage" },
+    {
+      "it": "Un cucchiaio con un velo di burro di arachidi, se il cane non pensa a leccare",
+      "en": "A spoon with a thin layer of peanut butter, if your dog doesn't think to lick"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Scegli un momento in cui il cane è rilassato, anche un po' assonnato. Taglia i bocconcini un po' più grandi del solito e usa quelli che non si sbriciolano: se morde e gli restano in bocca delle briciole, viene premiato per aver preso con forza.",
+        "en": "Choose a time when your dog is relaxed, even a bit sleepy. Cut the treats a little bigger than usual and use ones that don't crumble: if they bite and end up with crumbs in their mouth, they get rewarded for taking hard."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 33
+    },
+    {
+      "text": {
+        "it": "Se il cibo lo eccita molto, lavora prima sulla cattura della calma. Poi comincia con qualcosa che non gli piace granché, come un pezzo di carota: lo prende senza foga e subito dopo riceve il bocconcino che voleva.",
+        "en": "If food gets them very excited, work on capturing calmness first. Then start with something they don't care for much, such as a piece of carrot: they take it without grabbing and right afterwards get the treat they wanted."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 85
+    },
+    {
+      "text": {
+        "it": "Primo gioco: porta lentamente il bocconcino a terra tra le sue zampe, sotto il mento. Se tocca la mano per prenderlo, non lasciarlo e ritira la mano con calma; se aspetta, lascialo e allontana la mano piano.",
+        "en": "Game one: slowly bring the treat down to the floor between their paws, under their chin. If they touch your hand to get it, don't let go and calmly move your hand back; if they wait, release it and slowly take your hand away."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 150
+    },
+    {
+      "text": {
+        "it": "Secondo gioco: avvicina la mano molto lentamente fino al muso, così non deve allungarsi per afferrare, e lascia il bocconcino solo se senti labbra e lingua, o denti molto morbidi. Se senti i denti, tienilo stretto oppure ritira piano la mano e ripresentalo.",
+        "en": "Game two: move your hand very slowly all the way to their face, so they don't have to stretch out to snatch it, and release the treat only if you feel lips and tongue, or very soft teeth. If you feel teeth, hold on to it or slowly take your hand away and present it again."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 268
+    },
+    {
+      "text": {
+        "it": "Quando ci riesce con i bocconcini poco graditi, passa a quelli più graditi. Poi esercitati con il cane in posizioni diverse rispetto a te e dopo una consegna eccitante, come un bocconcino lanciato.",
+        "en": "Once they succeed with low-value treats, move on to higher-value ones. Then practice with your dog in different positions relative to you and after an exciting delivery, such as a tossed treat."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 294
+    },
+    {
+      "text": {
+        "it": "Terzo gioco, solo per i cani che prendono con molta forza: tieni il bocconcino tra le dita in modo da non perderlo e lascialo quando senti la lingua che lecca. Quando lecca cinque volte di fila, di' «lecca» prima di presentare il bocconcino.",
+        "en": "Game three, only for dogs who take very hard: hold the treat between your fingers so you can't lose it and release it when you feel their tongue licking. Once they lick five times in a row, say “lick” before you present the treat."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 351
+    },
+    {
+      "text": {
+        "it": "Aggiungi il marcatore: controlla che stia prendendo piano, poi fai clic e muovi lentamente la mano per dargli il bocconcino. Il clic lo eccita: torna ai bocconcini poco graditi e, se prende con forza, non lasciare il bocconcino.",
+        "en": "Add the marker: check that they are taking gently, then click and slowly move your hand to give the treat. The click excites them: go back to low-value treats and, if they take hard, don't let go of the treat."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 427
+    },
+    {
+      "text": {
+        "it": "Finché non ha imparato, nelle sessioni in cui insegni altro dagli il bocconcino in modo che non possa morderti: sul palmo aperto portato sotto il mento, come con un cavallo, oppure posato a terra. Lancialo solo per i comportamenti in cui vuoi entusiasmo, perché lo eccita.",
+        "en": "Until they have learned it, in sessions where you teach other things deliver the treat so they can't bite you: on a flat palm brought under their chin, as with a horse, or placed on the floor. Toss it only for behaviors where you want enthusiasm, because it excites them."
+      },
+      "videoId": "KXDWbtx44b8",
+      "startSec": 604
+    }
+  ],
+  "criteria": {
+    "it": "Il cane prende il bocconcino con labbra e lingua, senza che tu senta i denti, in posizioni diverse, con bocconcini graditi e anche dopo il marcatore.",
+    "en": "Your dog takes the treat with lips and tongue, without you feeling teeth, in different positions, with high-value treats and even after the marker."
+  },
+  "mistakes": [
+    {
+      "it": "Muoversi in fretta: per calmare il cane davanti al cibo la mano va sempre piano, e si ritira con calma, non di scatto e non per fargli un dispetto.",
+      "en": "Moving fast: to calm your dog around food your hand always moves slowly, and withdraws calmly, not abruptly and not to tease them."
+    },
+    {
+      "it": "Dire «piano» ogni volta che temi che prenda con forza, cioè quando è eccitato: il segnale va aggiunto quando è calmo e sta già prendendo con delicatezza.",
+      "en": "Saying “gentle” every time you fear they will take hard, which is when they are excited: the cue should be added when they are calm and already taking gently."
+    },
+    {
+      "it": "Cominciare una lezione sul prendere piano nel mezzo di una sessione, perché ti ha appena morso le dita: può imparare che mordere rende il gioco più facile. Chiudi la sessione o cambia il modo di dargli il bocconcino, e ripassa più tardi, quando è rilassato.",
+      "en": "Starting a lesson on taking gently in the middle of a session, because they have just bitten your fingers: they may learn that biting makes the game easier. End the session or change how you deliver the treat, and brush up later, when they are relaxed."
+    },
+    {
+      "it": "Usare il palmo aperto con un cane che gratta la mano con i denti o ci sbatte contro il muso: per lui è meglio il bocconcino posato a terra.",
+      "en": "Using a flat palm with a dog who scrapes your hand with their teeth or slams their face into it: for them a treat placed on the floor is better."
+    },
+    {
+      "it": "Non dare peso a un cambiamento: se all'improvviso prende i bocconcini con forza, è eccitato o stressato, e può essere il momento di rivedere il programma.",
+      "en": "Brushing off a change: if they suddenly start taking treats hard, they are excited or stressed, and it may be time to rethink your plan."
+    }
+  ],
+  "videos": [{ "videoId": "KXDWbtx44b8" }]
+}

@@ -33,6 +33,8 @@
   { "en": "platform", "it": "pedana" },
   { "en": "positive interrupter, attention noise", "it": "interruttore positivo, suono d'attenzione", "note": "Suono associato a cose piacevoli, usato per riavere l'attenzione del cane senza intimidirlo." },
   { "en": "mugging", "it": "assalire la mano", "note": "Cercare di prendere da sé il cibo dalla mano o dalla borsa." },
+  { "en": "soft mouth, hard mouth", "it": "bocca morbida, bocca dura", "note": "Come il cane prende il cibo dalla mano: con labbra e lingua, oppure con i denti e con foga." },
+  { "en": "lick, gentle", "it": "«lecca», «piano»", "note": "Segnali per prendere il bocconcino dalla mano senza usare i denti." },
   { "en": "management", "it": "gestione dell'ambiente", "note": "Organizzare l'ambiente perché il cane non possa ripetere il comportamento indesiderato." },
   { "en": "counter conditioning", "it": "controcondizionamento", "note": "Cambiare l'emozione verso uno stimolo associandolo a qualcosa di piacevole." },
   { "en": "threshold", "it": "soglia", "note": "Distanza o intensità oltre la quale il cane non riesce più a restare calmo e a imparare." },

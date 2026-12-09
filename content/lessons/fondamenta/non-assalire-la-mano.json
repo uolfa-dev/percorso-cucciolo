@@ -1,0 +1,109 @@
+{
+  "id": "non-assalire-la-mano",
+  "moduleId": "fondamenta",
+  "title": { "it": "Non assalire la mano", "en": "No mugging" },
+  "summary": {
+    "it": "Prima di usare il cibo per insegnargli altro, il cane impara che cercare di prendersi i bocconcini dalla mano o dal marsupio non funziona: arrivano quando resta indietro. È un «lascia» spontaneo, senza segnale.",
+    "en": "Before you use food to teach anything else, your dog learns that trying to help themselves to treats from your hand or treat bag doesn't work: the treats come when they stay back. It is a default “leave it”, with no cue."
+  },
+  "goal": {
+    "it": "Quando hai del cibo in mano o nel marsupio, il cane resta indietro tranquillo e guarda te invece del cibo.",
+    "en": "When you have food in your hand or treat bag, your dog stays back calmly and looks at you instead of the food."
+  },
+  "prerequisites": ["iniziare-con-il-clicker"],
+  "equipment": [
+    { "it": "Bocconcini; una carota o delle crocchette, se il cibo eccita molto il cane", "en": "Treats; a carrot or some kibble, if food gets your dog very excited" },
+    { "it": "Clicker o una parola come marcatore", "en": "A clicker or a marker word" },
+    { "it": "Il marsupio o i contenitori che usi per i bocconcini", "en": "The treat bag or containers you use for treats" }
+  ],
+  "steps": [
+    {
+      "text": {
+        "it": "Se il cane si eccita molto per il cibo o prende i bocconcini con forza, comincia tenendo in mano qualcosa che gli interessa poco, come una carota o una crocchetta.",
+        "en": "If your dog gets very aroused by food or takes treats hard, start by holding something they have little interest in, such as a carrot or a piece of kibble."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 212
+    },
+    {
+      "text": {
+        "it": "Tieni i bocconcini nella mano chiusa e lascia che il cane provi a prenderli, con il muso e con le zampe, senza dire nulla e senza spostare la mano. Fermati solo se ti fa davvero male.",
+        "en": "Hold the treats in your closed hand and let your dog try to get them, with nose and paws, without saying anything and without moving your hand. Stop only if it really hurts."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 20
+    },
+    {
+      "text": {
+        "it": "Nell'istante in cui rinuncia e si scosta dalla mano, usa il marcatore e dagli un bocconcino: ottiene ciò che vuole proprio quando smette di provarci.",
+        "en": "The instant they give up and back away from your hand, mark and give a treat: they get what they want precisely when they stop trying."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 30
+    },
+    {
+      "text": {
+        "it": "Subito dopo, premialo perché resta indietro: usa il marcatore più volte mentre sta lontano dalla mano, tranquillo, anche mentre infili la mano nel marsupio.",
+        "en": "Right after that, reward them for staying back: mark several times while they keep away from your hand, calm, even while you reach into your treat bag."
+      },
+      "videoId": "C4IzTn-kMU0",
+      "startSec": 24
+    },
+    {
+      "text": {
+        "it": "Premia i momenti in cui smette di pensare al cibo che hai in mano, per esempio quando si sdraia.",
+        "en": "Reward the moments when they stop thinking about the food in your hand, for example when they lie down."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 87
+    },
+    {
+      "text": {
+        "it": "Chiedi il contatto visivo: aspetta che guardi i tuoi occhi invece della mano, e usa il marcatore in quel momento.",
+        "en": "Ask for eye contact: wait for them to look at your eyes instead of your hand, and mark at that moment."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 110
+    },
+    {
+      "text": {
+        "it": "Sposta la mano in un altro punto e ricomincia: in una situazione nuova il cane riprova tutto da capo. Servono un paio di sessioni prima che capisca davvero.",
+        "en": "Move your hand somewhere else and start again: in a new situation your dog tries everything all over again. It takes a couple of sessions before they really get it."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 143
+    },
+    {
+      "text": {
+        "it": "Fai lo stesso esercizio con il marsupio e con i contenitori dei bocconcini: usa il marcatore quando il cane resta indietro e non prova a infilarci il naso.",
+        "en": "Do the same exercise with your treat bag and treat containers: mark when your dog stays back and doesn't try to stick their nose in."
+      },
+      "videoId": "PRT6r6d79OU",
+      "startSec": 168
+    }
+  ],
+  "criteria": {
+    "it": "Il cane resta indietro e tranquillo mentre hai del cibo in mano o infili la mano nel marsupio, e ti guarda negli occhi invece di fissare il cibo.",
+    "en": "Your dog stays back and calm while you have food in your hand or reach into your treat bag, and looks at your eyes instead of staring at the food."
+  },
+  "mistakes": [
+    {
+      "it": "Dire «no», sgridarlo o impedirgli di arrivare al cibo: deve scoprire da solo che provarci non serve. Se ti limiti a girarti, impara a riprovarci appena sei distratto.",
+      "en": "Saying “no”, telling them off or blocking their access to the food: they have to find out for themselves that trying doesn't work. If you just turn away, they learn to try again as soon as you are distracted."
+    },
+    {
+      "it": "Premiarlo solo quando si scosta dopo aver assalito la mano: nasce una catena in cui prima la assale e poi si scosta. Va premiata l'assenza del comportamento, cioè il restare indietro.",
+      "en": "Rewarding only when they back off after mugging your hand: you build a chain of mugging and then backing away. What needs rewarding is the absence of the behavior, that is, staying back."
+    }
+  ],
+  "videos": [
+    { "videoId": "PRT6r6d79OU" },
+    {
+      "videoId": "C4IzTn-kMU0",
+      "label": {
+        "it": "Versione breve del 2012: premiare il restare indietro, poi il contatto visivo",
+        "en": "Short 2012 version: rewarding staying back, then eye contact"
+      }
+    }
+  ]
+}
